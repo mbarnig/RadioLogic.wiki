@@ -1,8 +1,8 @@
 #### Welcome to the RadioLogic Help Book & Tutorial
 ## Contents
 ### History
-* Orthanc Milestones
-* RadioLogic Milestones
+* [Orthanc Milestones](https://github.com/mbarnig/RadioLogic/wiki/Orthanc-Milestones)
+* [RadioLogic Milestones](https://github.com/mbarnig/RadioLogic/wiki/RadioLogic-Milestones)
 * OFUR
 * RadioLogicCreator for Mac
 
