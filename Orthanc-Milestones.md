@@ -1,5 +1,3 @@
-# Orthanc milestones
-
 * July 2012 : first release (0.1.0)
 * September 2012 : renaming to Orthanc (0.2.0)
 * October 2012 : default HTTP port 8042 (0.2.3)
