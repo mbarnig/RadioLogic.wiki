@@ -1,5 +1,3 @@
-# RadioLogic milestones
-
 * March 2015 : request for a clinical cases teaching tool from a professor of radiology at the CHU Strasbourg
 * June 3, 2015 : concept of OFUR (outil de formation universitaire radiologique)
 * June 2015 : first prototype of OFUR-lite (viewer)
