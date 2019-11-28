@@ -2,6 +2,7 @@
 ## Contents
 ### History
 * [Orthanc Milestones](https://github.com/mbarnig/RadioLogic/wiki/Orthanc-Milestones)
+* Evolution of the Plugin code
 * [RadioLogic Milestones](https://github.com/mbarnig/RadioLogic/wiki/RadioLogic-Milestones)
 * OFUR
 * RadioLogicCreator for Mac
