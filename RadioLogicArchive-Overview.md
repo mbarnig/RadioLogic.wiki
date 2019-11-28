@@ -1,4 +1,3 @@
-# RadioLogicArchive Overview
 RadioLogicArchive is the heart of the system, based on the Orthanc server and running in a Docker container on my Synology disk-station DS918+.
 
 ![diskstation](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/ds918.jpg)
