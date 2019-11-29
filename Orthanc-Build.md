@@ -124,4 +124,4 @@ In the next step we will copy the *libServeFolders.so* file to the shared folder
 
 We use the file *libServeFolders.so.mainline* as source because the *libServeFolders.so* file is an alias. We can check with the Synology File Station that the file has been copied as expected into the */RadioLogicArchive/plugins* folder.
 
-We have now a stopped Docker container **debian-container** which contains the needed executables to launch the RadioLogicArchive. In the next lesson we will commit a [snapshot image](https://github.com/mbarnig/RadioLogic/wiki/Commit-Image) from this container.
+We have now a stopped Docker container **debian-container** which contains the needed executables to launch the RadioLogicArchive. In the next lesson we will commit a [snapshot image](https://github.com/mbarnig/RadioLogic/wiki/Commit-Docker-Image) from this container.
