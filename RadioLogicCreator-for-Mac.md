@@ -1,8 +1,8 @@
-The RadioLogicCreator tool for Mac was developed in the second half of 2016 to automate the creation process of clinical cases. The programming was done with the [Swift 3](https://en.wikipedia.org/wiki/Swift_(programming_language) programming language.
+The RadioLogicCreator tool for Mac was developed in the second half of 2016 to automate the creation process of clinical cases. The programming was done with the [Swift 3](https://en.wikipedia.org/wiki/Swift_(programming_language)) programming language.
 
 The tool created a clinical case in four steps. 
 
-[radiologiccreator-for-mac](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/radiologiccreator-a.png)
+![radiologiccreator-for-mac](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/radiologiccreator-a.png)
 
 First the collection of all related DICOM file was done recursively from a folder. The files were anonymized, cleaned, compressed and scaled. In the second step the patient name was replaced with the name of the clinical case and a description was added. In the third step the Observation and Answer pictures were read, the possible diagnoses were entered and the radio-button for the correct diagnosis was selected. After the validation of all text entries two DICOM files were created, embedding the pictures as DICOM images and the text as private tags. In the last step the modified and new created DICOM files were uploaded to the DICOM archive.
 
