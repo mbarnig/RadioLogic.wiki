@@ -10,7 +10,7 @@ In parallel to the development of OrthancPi, the usage of a MacBook as Orthanc s
 
 ![orthanc-xcode-gui](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/orthanc_xcode_gui.jpg)
 
-Four operational modes were considered for the macBook Orthanc server:
+Four operational modes were considered for the MacBook Orthanc server:
 
 * The server is used also as standalone client, without Internet connection
 * The server is used also as standalone client, with an Internet connection through a Wi-Fi router
