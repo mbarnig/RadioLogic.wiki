@@ -10,7 +10,7 @@ During his leisure, Marco Barnig continued to follow the progress of the new adv
 
 After his retirement in mid 2013, he was asked by his son in law, [Guillaume Bierry](https://www.linkedin.com/in/guillaume-bierry-62bb9ab6/), who is professor of radiology at the university hospital in Strasbourg ([CHRU](http://www.chru-strasbourg.fr)), if it is possible to create a radiology teaching tool for medical students, based on real clinical cases. As an example he showed the iPad application about prostate cancer imaging developped by professor Philippe Puech from Lille.
 
-figure
+![imagerie-prostate](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/imagerie-prostate.png)
 
 After doing some searches on Google, Marco Barnig discovered several outstanding open-source radiology projects :
 
