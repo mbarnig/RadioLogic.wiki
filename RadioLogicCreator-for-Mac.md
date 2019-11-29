@@ -18,4 +18,4 @@ From the beginning the RadioLogicCreator tool running on Mac was a continuous so
 * Due to the severe security restrictions of Apple, the deployment of the RadioLogicCreator application on a Mac was difficult, despite the fact that the developer was identified and that the app was signed.
 * At each change of the OS X, it was necessary to adapt the application to new rules. The initial OS X was Yosemite, followed by El Capitan (end 2015), Sierra (end 2016), High-Sierra (end 2017), Mojave (end 2018) and now Catalina (2019).
 * The processing of DICOM files in four steps was synchronous and it took some waiting time before the creation of a clinical case was finished.
-* The connection between the MAC computer running the RadioLogicCreator tool and the Orthanc server working as a DICOM archive with an integrated reversed nginx proxy in a local network was recurrently the source of failures.
+* The connection between the Mac computer running the RadioLogicCreator tool and the Orthanc server working as a DICOM archive with an integrated reversed nginx proxy in a local network was recurrently the source of failures.
