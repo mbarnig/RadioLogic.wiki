@@ -34,15 +34,15 @@
 
 ### RadioLogicTutor
 * RadioLogicTutor Overview
-* Login/Logout
-* About & Settings
-* Cases
-* Observations
-* Images
-* Diagnosis
-* Answer
-* Results
-* Help
+* [Login/Logout](https://github.com/mbarnig/RadioLogic/wiki/Login)
+* [About & Settings](https://github.com/mbarnig/RadioLogic/wiki/About&Settings)
+* [Cases](https://github.com/mbarnig/RadioLogic/wiki/Cases)
+* [Observations](https://github.com/mbarnig/RadioLogic/wiki/Observations)
+* [Images](https://github.com/mbarnig/RadioLogic/wiki/Images)
+* [Diagnosis](https://github.com/mbarnig/RadioLogic/wiki/Diagnosis)
+* [Answer](https://github.com/mbarnig/RadioLogic/wiki/Answer)
+* [Results](https://github.com/mbarnig/RadioLogic/wiki/Results)
+* [Help](https://github.com/mbarnig/RadioLogic/wiki/Help)
 
 ### Orthanc Plugin Development
 * Technical Background
