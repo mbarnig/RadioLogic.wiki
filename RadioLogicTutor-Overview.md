@@ -1,0 +1,3 @@
+RadioLogicTutor is a RadioLogic viewer for medical images. It's a web application composed of ten modules which can be accessed by the navigation menu at the top of the screen. The different menus are enabled or disabled depending on the user context. For example a user can only view the correct diagnosis when he has submitted his own diagnosis. Before submitting a diagnosis the user must view the DICOM images and before accessing the viewer he must select a session and a related clinical case.
+
+The RadioLogicTutor uses the [jQuery Mobile framework](https://jquerymobile.com) to display the content.
