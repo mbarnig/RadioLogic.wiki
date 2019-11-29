@@ -12,6 +12,7 @@ The milestones ot the Orthanc project are listed hereafter:
 * September 2012 : renaming to Orthanc (0.2.0)
 * October 2012 : default HTTP port 8042 (0.2.3)
 * January 2013 : support of private tags (0.5.0)
+* April 2013 : launch of the Google groups [Orthanc forum](https://groups.google.com/forum/#!forum/orthanc-users)
 * July 2013 : access to metadata (0.6.0)
 * October 2013 : keep PatientID during anonymization (0.7.0)
 * July 2014 : introduction of the Orthanc Plugin SDK (0.8.0)
@@ -21,7 +22,7 @@ The milestones ot the Orthanc project are listed hereafter:
 * November 2014 : new database schema (0.8.5)
 * February 2015 : access Orthanc peers (0.8.6)
 * March 21, 2015 : [FSF award](https://www.fsf.org/news/free-software-award-winners) for the Advancement of Free Software to Sébastien Jodogne
-* June 8, 2015 : [Agoria eHealth Award](https://www.agoria.be/en/Liege-University-Hospital-CHU-Liege-wins-the-Agoria-eHealth-Award-for-a-world-first-in-medical-imaging)
+* April 2015 : first Orthanc image on [DockerHub](https://hub.docker.com/u/jodogne/)* June 8, 2015 : [Agoria eHealth Award](https://www.agoria.be/en/Liege-University-Hospital-CHU-Liege-wins-the-Agoria-eHealth-Award-for-a-world-first-in-medical-imaging)
 * June 2015 : Orthanc Client SDK (0.9.0)
 * August 2015 : Google log replaced by internal Orthanc logger (0.9.3)
 * September 2015 : new plugin functions (0.9.4)
