@@ -45,4 +45,4 @@ The milestones ot the Orthanc project are listed hereafter:
 * October 2019 : API version 4 (1.5.8)
 * December 2019 : first international conference about Orthanc (OrthancCon 2019)
 
-The detailed list of all Orthanc versions is available in the [NEWS file](https://bitbucket.org/sjodogne/orthanc/src/default/NEWS) on BitBucket.
+The detailed list of all Orthanc software versions is available in the [NEWS file](https://bitbucket.org/sjodogne/orthanc/src/default/NEWS) on BitBucket.
