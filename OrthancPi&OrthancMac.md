@@ -12,10 +12,10 @@ In parallel to the development of OrthancPi, the usage of a MacBook as Orthanc s
 
 Four operational modes were considered for the MacBook Orthanc server:
 
-* The server is used also as standalone client, without Internet connection
-* The server is used also as standalone client, with an Internet connection through a Wi-Fi router
-* An iPad is used as client with an Internet connection through the same Wi-Fi router (same local network)
-* An iPad is used as client with a local AdHoc Wi-Fi Connection (SSID = radiologic-open), established by the server
+1. The server is used also as standalone client, without Internet connection
+2. The server is used also as standalone client, with an Internet connection through a Wi-Fi router
+3. An iPad is used as client with an Internet connection through the same Wi-Fi router (same local network)
+4. An iPad is used as client with a local AdHoc Wi-Fi Connection (SSID = radiologic-open), established by the server
 
 
 ![radiologic-modes1](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/radiologic_modes1.jpg)
