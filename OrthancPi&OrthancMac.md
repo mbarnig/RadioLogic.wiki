@@ -3,7 +3,7 @@ An initial requirement for RadioLogic was to use the tool in training rooms wher
 
 ![orthanc-pi](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/orthancpis.jpg)
 
-It appeared however that troubleshooting network problems with a headless (without display) device was not very convenient. OrthancPi was never used in practice and the project should be considered as a proof of concept.
+It appeared however that troubleshooting network problems with a headless (without display) device was not very convenient. OrthancPi was never used in practice and the project was considered as a proof of concept.
 
 ## OrthancMac
 In parallel to the development of OrthancPi, the usage of a MacBook as Orthanc server was  considered. The source code was compiled with Xcode on a Mac running OS X El Capitan. The project was named [OrthancMac](http://www.web3.lu/orthancmac-os-x-el-capitan/).
