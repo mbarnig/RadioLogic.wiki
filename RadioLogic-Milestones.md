@@ -1,4 +1,4 @@
-RadioLogic was designed and developed by [Marco Barnig](https://www.linkedin.com/in/marco-barnig-b33074118/), a luxembourgish retired telecommunications engineer.
+RadioLogic was designed and developed by [Marco Barnig](https://www.linkedin.com/in/marco-barnig-b33074118/), a retired telecommunications engineer from Luxembourg.
 
 In the early seventies he was a research assistant at the Federal Institute of Technology in Zurich ([ETHZ](https://ethz.ch/en.html)). He had the chance to work with the first microprocessor Intel 4004.
 
