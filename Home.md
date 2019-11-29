@@ -39,7 +39,7 @@
 * RadioLogic Javascript
 
 ### RadioLogicTutor
-* RadioLogicTutor Overview
+* [RadioLogicTutor Overview](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicTutor-Overview)
 * [Login & Logout](https://github.com/mbarnig/RadioLogic/wiki/Login-&-Logout)
 * [About & Settings](https://github.com/mbarnig/RadioLogic/wiki/About-&-Settings)
 * [Cases](https://github.com/mbarnig/RadioLogic/wiki/Cases)
