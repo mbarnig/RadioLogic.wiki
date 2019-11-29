@@ -37,6 +37,7 @@ The milestones of the RadioLogic project are listed below :
 * March 2016 : [OrthancPi](http://www.web3.lu/orthanc-raspberry-pi/)
 * May 2016 : post about [DICOM standard](http://www.web3.lu/dicom-standard/)
 * June 2016 : stable version of RadioLogicTutor (viewer)
+* June 14, 2016 : grant of the free UID prefix 1.2.826.0.1.3680043.9.6278 for RadioLogic by [Medical Connections Ltd](https://www.medicalconnections.co.uk/tags/UID)
 * October 2016 : [OrthancMac](http://www.web3.lu/orthancmac-os-x-el-capitan/)
 * December 2016 : first stable version of RadioLogicCreator for Mac
 * September 2017 : [cornerstoneDicomParserUTF8](https://github.com/mbarnig/cornerstoneDicomParserUTF8)
