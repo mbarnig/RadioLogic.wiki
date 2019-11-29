@@ -2,7 +2,7 @@ Orthanc was designed and created by [Sébastien Jodogne](https://fr.wikipedia.or
 
 He worked first as a software engineer for several companies and co-founded [Jomago](https://www.facebook.com/Jomago-226989870659882/) in 2010, before joining end 2011 the [CHU Liège](https://www.chuliege.be/jcms/c_15605575/fr/portail-internet) as medical imaging engineer.
 
-Sébastien Jodogne works currently as a software consulting in his own company [Orthanc Labs](http://www.orthanc-labs.com). He is also the Chief Scientific Officer (CTO) of [Osimis](https://www.osimis.io/en/), a spin-off company of the CHU Liège which was created in 2015, alongside the Orthanc project, to help it reach a wider market.
+Sébastien Jodogne works currently as a software consulting in his own company [Orthanc Labs](http://www.orthanc-labs.com). He is also the Chief Scientific Officer (CTO) of [Osimis](https://www.osimis.io/en/), a spin-off company of the CHU Liège, which was created in 2015, alongside the Orthanc project, to help it reach a wider market.
 
 ![Sébastien-Jodogne](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/sebastien-jodogne.jpg)
 
