@@ -20,12 +20,12 @@ Four operational modes were considered for the MacBook Orthanc server:
 
 ![radiologic-modes1](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/radiologic_modes1.jpg)
 
-The temporary installation of a router was not feasible. To use the RadioLogic tool in training rooms without Internet, the only possible solution was therefore mode 4. In this case a local private DNS server was set up. A self-assigned static IP address of the AdHoc Wi-Fi interface in the range 169.254.0.0/16 was used. The DNS server was always running when the Mac laptop runs the AdHoc network. The DNS address was changed once in the configuration of the AdHoc Wi-Fi connection, which is different from the configuration of the other Wi-Fi infrastructure connections.
+The temporary installation of a router was not feasible. To use the RadioLogic tool in training rooms without Internet, the only possible solution was therefore mode 4. In this case a local private DNS server was set up. A self-assigned static IP address of the AdHoc Wi-Fi interface in the range 169.254.0.0/16 was used. The DNS server was always running when the MacBook activated the AdHoc network. The DNS address was changed once in the configuration of the AdHoc Wi-Fi connection, which is different from the configuration of the other Wi-Fi infrastructure connections.
 
-It appeared that this solution was also not workable due to configuration problems of the reversed AdHoc WiFi network by non-technical people. 
+It appeared that this solution was not workable due to configuration problems of the reversed AdHoc WiFi network by non-technical people. 
 
 ## Conclusions
-A dedicated, well configured hardware is required to act as Orthanc server. The idea of the RadioLogicArchive was born.
+A dedicated, well configured hardware is required to act as Orthanc server. The idea of the [RadioLogicArchive](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicArchive-Overview) was born.
 
 ## Links
 * [Installing Docker and Docker Compose on the Raspberry Pi in 5 Simple Steps](https://dev.to/rohansawant/installing-docker-and-docker-compose-on-the-raspberry-pi-in-5-simple-steps-3mgl)
