@@ -1,3 +1,29 @@
+RadioLogic was designed and developed by [Marco Barnig](https://www.linkedin.com/in/marco-barnig-b33074118/), a luxembourgish retired telecommunications engineer.
+
+In the early seventies he was a research assistant at the Federal Institute of Technology in Zurich ([ETHZ](https://ethz.ch/en.html)). He had the chance to work with the first microprocessor Intel 4004.
+
+In 1978 Marco Barnig joined [POST Luxembourg](https://www.post.lu), the incumbent telecom operator in Luxembourg. At the beginning he was in charge of new telecommunication services : Alarmis, Euronet, Luxpac, Videotex, ISDN, LUXGSM, Internet. 
+
+Fifteen years later he became responsible for sales and marketing of all telecommunications services and changed from bits and bytes to customers and contracts.
+
+During his leisure, Marco Barnig continued to follow the progress of the new advanced technologies. He created his first personal websites in the late 90’s where he blogged about algorithmic music, speech synthesis and speech recognition, 3D animations, artificial intelligence, digital and conceptual art. 
+
+After his retirement in mid 2013, he was asked by his son in law, [Guillaume Bierry](https://www.linkedin.com/in/guillaume-bierry-62bb9ab6/), who is professor of radiology at the university hospital in Strasbourg, if it is possible to create a radiology teaching tool for medical students, based on real clinical cases. As an example he showed the iPad application about prostate cancer imaging developped by professor Philippe Puech from Lille.
+
+figure
+
+After doing some searches on Google, Marco Barnig discovered several outstanding open-source radiology projects :
+
+* [Orthanc](https://www.orthanc-server.com) Server, by Sébastien Jodogne
+* [Cornerstone](https://github.com/cornerstonejs/cornerstone) DICOM framework, by Chris Hafey
+* [DWM](https://github.com/ivmartel) DICOM viewer, by Yves Martelli)
+* [DCMTK](https://dcmtk.org) DICOM toolkit, by the OFFIS computer science institute
+* [GDMC](https://github.com/malaterre/GDCM) DICOM C++ library, by Mathieu Malaterre
+
+Marco Barnig took up the challenge to start the development of the wanted teaching tool. As a retired engineer, he had several assets : plenty of time, experience, powerful hardware (Windows, Apple and Linux workstations and tablets) and independence.
+
+The milestones of the RadioLogic project are listed below :
+
 * March 2015 : request for a clinical cases teaching tool from a professor of radiology at the CHU Strasbourg
 * June 3, 2015 : concept of OFUR (outil de formation universitaire radiologique)
 * June 2015 : first prototype of OFUR-lite (viewer)
