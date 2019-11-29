@@ -4,6 +4,8 @@ He worked first as a software engineer for several companies and co-founded [Jom
 
 Sébastien Jodogne works currently as a software consulting in his own company [Orthanc Labs](http://www.orthanc-labs.com). He is also the Chief Scientific Officer (CTO) of [Osimis](https://www.osimis.io/en/), a spin-off company of the CHU Liège which was created in 2015, alongside the Orthanc project to help it reach a wider market.
 
+![Sébastien-Jodogne](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/sebastien-jodogne.jpg)
+
 He continues to work as teacher and scientific collaborator within the university of Liège. Sébastien Jodogne is an Officer of Walloon Merit and was rewarded several prices.
 
 The milestones ot the Orthanc project are listed hereafter:  
