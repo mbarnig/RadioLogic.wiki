@@ -6,7 +6,7 @@ The tool created a clinical case in four steps.
 
 First the collection of all related DICOM file was done recursively from a folder. The files were anonymized, cleaned, compressed and scaled. In the second step the patient name was replaced with the name of the clinical case and a description was added. In the third step the Observation and Answer pictures were read, the possible diagnoses were entered and the radio-button for the correct diagnosis was selected. After the validation of all text entries two DICOM files were created, embedding the pictures as DICOM images and the text as private tags. In the last step the modified and new created DICOM files were uploaded to the DICOM archive.
 
-A first stable version was available at the end of 2016. The following code snippets of the project were shared on GitHub to other Swift developers :
+A first stable version was available at the end of 2016. The following code snippets of the project were shared on GitHub with other Swift developers :
 
 * [WKWebView](https://github.com/mbarnig/WKWebView)
 * [fifoScrollDown](https://github.com/mbarnig/fifoScrollDown)
