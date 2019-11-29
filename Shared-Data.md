@@ -1,1 +1,40 @@
-..
+The shared data between the host and the container is presented below:  
+  
+### Configuration 
+The *config* folder should contain 3 files:
+
+* [radiologicarchive.json](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/config/radiologicarchive.json)
+* [radiologic-dictionary.json](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/config/radiologic-dictionary.json)
+* [radiologic-metadata.json](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/config/radiologic-metadata.json)  
+
+These files are included in the current repository in the folder */RadioLogicArchive/config*. If your platform is different from a Synology diskstation, you must eventually adapt the file *radiologicarchive.json* to your specific requirements. To upload these files to the diskstation you must first download the current repository to your computer, extract the files from the zip archive and use the File Station to upload the files in the related folder.
+
+![file-upload](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/file-upload.jpg)
+
+### Storage
+The *OrthancStorage* folder should contain initially the following [SQlite](https://www.sqlite.org/index.html) files and folders to start the *RadioLogicArchive* with two DICOM files:  *radiologic-observation-template.dcm* and *radiologic-answer-template.dcm*:
+
+* DICOM files and metadata saved in sub-folders with names formed by two hexadecimal digits
+* WebViewerCache sub-folder
+* index
+* index-shm
+* index-wal
+
+These files are included in the current repository in the folder */RadioLogicArchive/storage* as zipped file [orthanc-storage.zip](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/storage/orthanc-storage.zip). Upload this file to the diskstation in the related folder and extract the content with the pop-up menu in the Synology File Station. Don't forget to delete the zip file from the folder after the successful extraction.
+
+![file-upload](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/orthanc-storage-2.jpg)
+
+### Plugins
+The *plugins* folder should contain initially the *libServeFolders.so* file to serve the content included in the next folder. This file will be compiled during the Orthanc build process. You are free to add additional plugins from the Orthanc or Osimis websites. 
+
+### Serve-Folders
+The *serve-folders* should contain initially the following files and folders:
+
+* [radiologicarchive.html](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/serve-folders/radiologicarchive.html)
+* js/[radiologicarchive.js](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/serve-folders/js/radiologicarchive.js)
+* css[/radiologicarchive.css](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/serve-folders/css/radiologicarchive.css)
+
+These files are included in the current repository in the folder */RadioLogicArchive/serve-folders* as zipped file [serve-folders.zip](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/serve-folders/serve-folders.zip). Upload this file to the diskstation in the related folder and extract the content with the pop-up menu in the Synology File Station. Don't forget to delete the zip file from the folder after the successful extraction.
+
+We are now ready to [build the Orthanc server](https://github.com/mbarnig/RadioLogic/wiki/Orthanc-Build).
+ 
