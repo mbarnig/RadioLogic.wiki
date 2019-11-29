@@ -1,0 +1,1 @@
+![diagnosis](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/diagnosis.jpg)
