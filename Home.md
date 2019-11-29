@@ -20,8 +20,8 @@
 
 ### Clinical Cases
 * Clinical Cases Overview
-* Observations Picture
-* Answer Picture
+* [Observations Picture](https://github.com/mbarnig/RadioLogic/wiki/Observations-Picture)
+* [Answer Picture](https://github.com/mbarnig/RadioLogic/wiki/Answer-Picture)
 * DICOM template
 * RadioLogic Clinical Cases
 * Quizzes not related to health
@@ -40,8 +40,8 @@
 
 ### RadioLogicTutor
 * RadioLogicTutor Overview
-* [Login & Logout](https://github.com/mbarnig/RadioLogic/wiki/Login&Logout)
-* [About & Settings](https://github.com/mbarnig/RadioLogic/wiki/About&Settings)
+* [Login & Logout](https://github.com/mbarnig/RadioLogic/wiki/Login-&-Logout)
+* [About & Settings](https://github.com/mbarnig/RadioLogic/wiki/About-&-Settings)
 * [Cases](https://github.com/mbarnig/RadioLogic/wiki/Cases)
 * [Observations](https://github.com/mbarnig/RadioLogic/wiki/Observations)
 * [Images](https://github.com/mbarnig/RadioLogic/wiki/Images)
