@@ -6,8 +6,7 @@
 * [RadioLogic Milestones](https://github.com/mbarnig/RadioLogic/wiki/RadioLogic-Milestones)
 * OFUR
 * [OrthancPi & OrthancMac](https://github.com/mbarnig/RadioLogic/wiki/OrthancPi&OrthancMac)
-* RadioLogicCreator for Mac
-
+* [RadioLogicCreator for Mac](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-for-Mac)
 ### RadioLogicArchive
 * [RadioLogicArchive Overview](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicArchive-Overview)
 * [Docker Interface](https://github.com/mbarnig/RadioLogic/wiki/Docker-Interface)
