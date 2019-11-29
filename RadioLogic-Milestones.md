@@ -8,6 +8,8 @@ Fifteen years later he became responsible for sales and marketing of all telecom
 
 During his leisure, Marco Barnig continued to follow the progress of the new advanced technologies. He created his first personal websites in the late 90’s where he blogged about algorithmic music, speech synthesis and speech recognition, 3D animations, artificial intelligence, digital and conceptual art. 
 
+![marco](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/marco_123go_5.jpg)
+
 After his retirement in mid 2013, he was asked by his son in law, [Guillaume Bierry](https://www.linkedin.com/in/guillaume-bierry-62bb9ab6/), who is professor of radiology at the university hospital in Strasbourg ([CHRU](http://www.chru-strasbourg.fr)), if it is possible to create a radiology teaching tool for medical students, based on real clinical cases. As an example he showed the [iPad application about prostate cancer imaging](https://www.pcih.fr/ipad/index.php?lng=us) developped by professor [Philippe Puech](https://www.linkedin.com/in/philippe-puech/) from Lille.
 
 ![imagerie-prostate](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/imagerie-prostate.png)
