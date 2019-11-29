@@ -1,3 +1,13 @@
+Orthanc was designed and created by [Sébastien Jodogne](https://fr.wikipedia.org/wiki/Sébastien_Jodogne), a belgian computer scientist, who holds a a degree in computer science (2001) and a doctorate in science (2006) at the [University of Liège](https://www.uliege.be/cms/c_8699436/fr/portail-uliege), always with highest honors. 
+
+He worked first as a software engineer for several companies and co-founded [Jomago](https://www.facebook.com/Jomago-226989870659882/) in 2010, before joining end 2011 the [CHU Liège](https://www.chuliege.be/jcms/c_15605575/fr/portail-internet) as medical imaging engineer.
+
+Sébastien Jodogne works currently as a software consulting in his own company [Orthanc Labs](http://www.orthanc-labs.com). He is also the Chief Scientific Officer (CTO) of [Osimis](https://www.osimis.io/en/), a spin-off company of the CHU Liège which was created in 2015, alongside the Orthanc project to help it reach a wider market.
+
+He continues to work as teacher and scientific collaborator within the university of Liège. Sébastien Jodogne is an Officer of Walloon Merit and was rewarded several prices.
+
+The milestones ot the Orthanc project are listed hereafter:  
+
 * July 2012 : first release (0.1.0)
 * September 2012 : renaming to Orthanc (0.2.0)
 * October 2012 : default HTTP port 8042 (0.2.3)
