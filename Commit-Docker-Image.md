@@ -93,4 +93,4 @@ If we look at the history of the offical Orthanc image **jodogne/orthanc-plugins
 
 ![jodogne-orthanc-image](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/jodogne-orthanc-image.jpg)
 
-In the next lesson we will see if a container created with our **radiologicarchive** image is working as expected. If you are curious, continue with [Run Container](https://github.com/mbarnig/RadioLogic/wiki/Run-Container).
+In the next lesson we will see if a container created with our **radiologicarchive** image is working as expected. If you are curious, continue with [Run Docker Container](https://github.com/mbarnig/RadioLogic/wiki/Run-Docker-Container).
