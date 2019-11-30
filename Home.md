@@ -2,9 +2,9 @@
 ## Contents
 ### History
 * [Orthanc Milestones](https://github.com/mbarnig/RadioLogic/wiki/Orthanc-Milestones)
-* Evolution of the Plugin code
+* [Evolution of the Plugin Code](https://github.com/mbarnig/RadioLogic/wiki/Evolution-of-the-Plugin-Code)
 * [RadioLogic Milestones](https://github.com/mbarnig/RadioLogic/wiki/RadioLogic-Milestones)
-* OFUR
+* [OFUR]((https://github.com/mbarnig/RadioLogic/wiki/OFUR)
 * [OrthancPi & OrthancMac](https://github.com/mbarnig/RadioLogic/wiki/OrthancPi&OrthancMac)
 * [RadioLogicCreator for Mac](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-for-Mac)
 ### RadioLogicArchive
@@ -52,7 +52,7 @@
 
 ### Orthanc Plugin Development
 * Technical Background
-* 9 NanoPlugin
+* 9 [NanoPlugin]((https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin)
 * 10 MicroPlugin
 * 11 MiniPlugin
 * 12 OneStepJobPlugin
