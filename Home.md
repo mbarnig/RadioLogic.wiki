@@ -14,7 +14,7 @@
 * [Shared Data](https://github.com/mbarnig/RadioLogic/wiki/Shared-Data)
 * [Orthanc Build](https://github.com/mbarnig/RadioLogic/wiki/Orthanc-Build)
 * [Commit Docker Image](https://github.com/mbarnig/RadioLogic/wiki/Commit-Docker-Image)
-* [Build Docker Container](https://github.com/mbarnig/RadioLogic/wiki/Build-Docker-Container)
+* [Run Docker Container](https://github.com/mbarnig/RadioLogic/wiki/Run-Docker-Container)
 * [Internet Access](https://github.com/mbarnig/RadioLogic/wiki/Internet-Access)
 * [Security & SSL](https://github.com/mbarnig/RadioLogic/wiki/Security-&-SSL)
 
