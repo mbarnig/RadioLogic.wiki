@@ -9,14 +9,14 @@
 * [RadioLogicCreator for Mac](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-for-Mac)
 ### RadioLogicArchive
 * [RadioLogicArchive Overview](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicArchive-Overview)
-* 1. [Docker Interface](https://github.com/mbarnig/RadioLogic/wiki/Docker-Interface)
-* 2. [Union File System](https://github.com/mbarnig/RadioLogic/wiki/Union-File-System)
-* 3. [Shared Data](https://github.com/mbarnig/RadioLogic/wiki/Shared-Data)
-* 4. [Orthanc Build](https://github.com/mbarnig/RadioLogic/wiki/Orthanc-Build)
-* 5. [Commit Docker Image](https://github.com/mbarnig/RadioLogic/wiki/Commit-Docker-Image)
-* 6. [Run Docker Container](https://github.com/mbarnig/RadioLogic/wiki/Run-Docker-Container)
-* 7. [Internet Access](https://github.com/mbarnig/RadioLogic/wiki/Internet-Access)
-* 8. [Security & SSL](https://github.com/mbarnig/RadioLogic/wiki/Security-&-SSL)
+* 1 [Docker Interface](https://github.com/mbarnig/RadioLogic/wiki/Docker-Interface)
+* 2 [Union File System](https://github.com/mbarnig/RadioLogic/wiki/Union-File-System)
+* 3 [Shared Data](https://github.com/mbarnig/RadioLogic/wiki/Shared-Data)
+* 4 [Orthanc Build](https://github.com/mbarnig/RadioLogic/wiki/Orthanc-Build)
+* 5 [Commit Docker Image](https://github.com/mbarnig/RadioLogic/wiki/Commit-Docker-Image)
+* 6 [Run Docker Container](https://github.com/mbarnig/RadioLogic/wiki/Run-Docker-Container)
+* 7 [Internet Access](https://github.com/mbarnig/RadioLogic/wiki/Internet-Access)
+* 8 [Security & SSL](https://github.com/mbarnig/RadioLogic/wiki/Security-&-SSL)
 
 ### Clinical Cases
 * Clinical Cases Overview
@@ -52,11 +52,11 @@
 
 ### Orthanc Plugin Development
 * Technical Background
-* 9. NanoPlugin
-* 10. MicroPlugin
-* 11. MiniPlugin
-* 12. OneStepJobPlugin
-* 13. MultiStepsJobPlugin
+* 9 NanoPlugin
+* 10 MicroPlugin
+* 11 MiniPlugin
+* 12 OneStepJobPlugin
+* 13 MultiStepsJobPlugin
 
 ### Development Tools 
 * Docker Hub
