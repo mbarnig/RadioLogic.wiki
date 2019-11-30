@@ -1,4 +1,4 @@
-If you read this introduction to lesson 7 of our small RadioLogic tutorial, I hope you did not skip the first six lessons. If you are jumping in from scratch, you are still welcome because I saved my own **radiologicarchive Docker image** to the DockerHub. You must first install this image with the following command in the SSL terminal:    
+If you read this introduction to lesson 6 of our small RadioLogic tutorial, I hope you did not skip the first six lessons. If you are jumping in from scratch, you are still welcome because I saved my own **radiologicarchive Docker image** to the DockerHub. You must first install this image with the following command in the SSL terminal:    
 
 `docker pull mbarnig/radiologicarchive`  
 
@@ -69,6 +69,6 @@ By opening the folder *radiologic* we should find the following files:
 
 So far everything works as expected. Yuppy!
 
-The next two lessons are optional. You will learn how to access your Docker container from Internet in a secure way and how to install an SSL certificate. Please go to the lessons [Internet Access](https://github.com/mbarnig/RadioLogic/wiki/Internet-Access) and [Security & SSL](https://github.com/mbarnig/RadioLogic/wiki/Security-&-SSL) if you are interested in these topics.
+The next two lessons are optional. You will learn how to access your Docker container from Internet in a secure way and how to install an SSL certificate. Please go to the lessons 7 [Internet Access](https://github.com/mbarnig/RadioLogic/wiki/Internet-Access) and 8 [Security & SSL](https://github.com/mbarnig/RadioLogic/wiki/Security-&-SSL) if you are interested in these topics.
 
-If you prefer to dive promptly into the plugin development, jump swiftly to lesson 10 [(NanoPlugin)](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin).
+If you prefer to dive promptly into the plugin development, jump swiftly to lesson 9 [(NanoPlugin)](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin).
