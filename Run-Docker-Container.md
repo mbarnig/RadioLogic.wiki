@@ -69,6 +69,6 @@ By opening the folder *radiologic* we should find the following files:
 
 So far everything works as expected. Yuppy!
 
-The next two lessons are optional. You will learn how to access your Docker container from Internet in a secure way and how to install an SSL certificate. Please go to the lessons 7 [Internet Access](https://github.com/mbarnig/RadioLogic/wiki/Internet-Access) and 8 [Security & SSL](https://github.com/mbarnig/RadioLogic/wiki/Security-&-SSL) if you are interested in these topics.
+The next two lessons are optional. You will learn how to access your Docker container from Internet in a secure way and how to install an SSL certificate. Please go to the lessons 7 [(Internet Access)](https://github.com/mbarnig/RadioLogic/wiki/Internet-Access) and 8 [(Security & SSL)](https://github.com/mbarnig/RadioLogic/wiki/Security-&-SSL) if you are interested in these topics.
 
 If you prefer to dive promptly into the plugin development, jump swiftly to lesson 9 [(NanoPlugin)](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin).
