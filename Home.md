@@ -5,7 +5,7 @@
 * [Evolution of the Plugin Code](https://github.com/mbarnig/RadioLogic/wiki/Evolution-of-the-Plugin-Code)
 * [RadioLogic Milestones](https://github.com/mbarnig/RadioLogic/wiki/RadioLogic-Milestones)
 * [OFUR]((https://github.com/mbarnig/RadioLogic/wiki/OFUR)
-* [OrthancPi & OrthancMac](https://github.com/mbarnig/RadioLogic/wiki/OrthancPi&OrthancMac)
+* [OrthancPi & OrthancMac](https://github.com/mbarnig/RadioLogic/wiki/OrthancPi-&-OrthancMac)
 * [RadioLogicCreator for Mac](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-for-Mac)
 ### RadioLogicArchive
 * [RadioLogicArchive Overview](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicArchive-Overview)
