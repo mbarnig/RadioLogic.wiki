@@ -12,7 +12,7 @@ If we consider that the Orthanc executable has only a size of 14,4 MByte, it's s
 
 Why is the resulting image so large? The reason is that it contains all the libraries, files and source-code to compile the target Orthanc which are no longer needed to run the RadioLogicArchive Docker container. 
 
-We will keep the **dev-snapshot** Docker image to recreate later the development environment to do other buildings or to compile plugins, for example the RadioLogicCreator plugin. We go back to our  stopped **debian-container** and try to delete the whole *Orthanc* directory with the source code and all the libraries and build files in the *OrthancBuild* directory. As we copied already the *libServeFolders* plugin, we only need to keep the *Orthanc* executable. To clean the image, we restart the debian container, move the executable to the */orthanc* folder and delete the rest. Here are the related commands to enter line by line:
+We go back to our  stopped **debian-container** and try to delete the whole *Orthanc* directory with the source code and all the libraries and build files in the *OrthancBuild* directory. As we copied already the *libServeFolders* plugin, we only need to keep the *Orthanc* executable. To clean the image, we restart the debian container, move the executable to the */orthanc* folder and delete the rest. Here are the related commands to enter line by line:
 
 `docker restart debian-container`    
 `docker attach debian-container`     
@@ -30,7 +30,11 @@ We commit the cleaned container to a new image with the command
 
 ![clean-snapshot](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/clean-snapshot.jpg)
 
-By inspecting the size of the new image we see that it has been reduced to 1.26 GBbyte, which is still excessive. We will now try to remove all the development tools installed in [lesson 5](https://github.com/mbarnig/RadioLogic/wiki/Orthanc-Build/) with their dependencies. In a last step we will delete the cache and clean the remaining space.
+By inspecting the size of the new image we see that it has been reduced to 1.26 GBbyte, which is still excessive. We will keep the **clean-snapshot** Docker image to recreate later the development environment to do other buildings or to compile plugins, for example the RadioLogicCreator plugin. To delete the first image that is no longer needed, we enter the command    
+
+`docker rmi clean-snapshot`
+
+We will now try to remove all the development tools installed in [lesson 5](https://github.com/mbarnig/RadioLogic/wiki/Orthanc-Build/) with their dependencies. In a last step we will delete the cache and clean the remaining space.
 
 The opposite commands to **apt-get install** are **apt-get remove** and **apt-get purge**. The last command removes also the related configuration files, which is not the case for *remove*. You probably guess that our next command to run, in a single line, is 
 
@@ -76,10 +80,6 @@ Now we have done everything that is possible to delete waste stuff in the contai
 ![radiologicarchive-image](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/radiologicarchive-image.jpg)
 
 Wow! The image size is now 142 MByte. Even smaller than the official Orthanc images! That's great.
-
-To delete the intermediate image that is no longer needed, we enter the command    
-
-`docker rmi clean-snapshot`  
 
 To finish this lesson, let's inspect the layers of the *radiologicarchive* image with the command  
 
