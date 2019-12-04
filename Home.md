@@ -22,9 +22,9 @@
 * [Clinical Cases Overview](https://github.com/mbarnig/RadioLogic/wiki/Clinical-Cases-Overview)
 * [Observation Picture](https://github.com/mbarnig/RadioLogic/wiki/Observation-Picture)
 * [Answer Picture](https://github.com/mbarnig/RadioLogic/wiki/Answer-Picture)
-* DICOM template
-* RadioLogic Clinical Cases
-* Quizzes not related to health
+* [DICOM template](https://github.com/mbarnig/RadioLogic/wiki/DICOM-Template)
+* [RadioLogic Clinical Cases](https://github.com/mbarnig/RadioLogic/wiki/RadioLogic-Clinical-Cases)
+* [Quizzes not related to health](https://github.com/mbarnig/RadioLogic/wiki/Quizzes-not-related-to-health)
 
 ### RadioLogicCreator
 * RadioLogicCreator Overview
