@@ -47,3 +47,5 @@ The next two figures shows the tags and the image preview of the Answer instance
 In the Answer DICOM file we see also the private tags, starting with the *PrivateCreator* tag RadioLogic and followed by the *CorrectDiagnosis* and the *ClinicalCaseAuthor* tags. Again all tags are empty and will be filled later during the creation process.
 
 In both DICOM files the SOP-, Series- and Study-InstanceUID's have the RadioLogic prefix `1.2.826.0.1.3680043.9.6278` which has been provided in June 2016 by [David Harvey](https://www.medicalconnections.co.uk/DaveHarvey), former Managing Director and founder of [Medical Connections Ltd](https://www.medicalconnections.co.uk/). The company continues to provide [free UID prefixes](https://www.medicalconnections.co.uk/FreeUID/) for small and medium scale developers.
+
+The next chapter [RadioLogic Clinical Cases](https://github.com/mbarnig/RadioLogic/wiki/RadioLogic-Clinical-Cases) deals with sessions, user-defined metadata, nomenclatures and checksums.
