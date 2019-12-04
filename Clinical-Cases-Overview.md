@@ -7,4 +7,4 @@ or [color](https://en.wikipedia.org/wiki/Color_image) picture, named [Observatio
 * the correct diagnosis. This information consists in the correct answer in the multiple choice questionnaire.
 * medical information about the correct diagnosis. These data are also provided with free text and images in a picture, named [Answer](https://github.com/mbarnig/RadioLogic/wiki/Answer-Picture).
 
-The next chapters provide more information about this topic.
+The next chapter provides more information about the [Observations picture](https://github.com/mbarnig/RadioLogic/wiki/Observations-Picture).
