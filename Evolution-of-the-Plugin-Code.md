@@ -241,4 +241,8 @@ If you compare the above scripts with those of Plugin2 you see the following mai
 * Library **libPlugin3.so** :   3.617.816 bytes
 
 ## Notes
-We use the third way, the most advanced plugin development process with the Orthanc Framework, in our [small tutorial](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin).
+The following figure shows the three plugins installed inside the [RadioLogicArchive](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicArchive-Overview)
+
+![orthanc-plugins](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/orthanc-plugins.jpg)
+
+We use the third way, the most advanced process using the framework, in our [small tutorial](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin) to develop some plugins for Orthanc.
