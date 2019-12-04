@@ -139,7 +139,7 @@ Compare the above scripts with those of Plugin1 to see the differences. The main
 
 ### Results
 
-* Library **libPlugin2.so** :   1.602.592 bytes
+* Library **libPlugin2.so** :   1.602.584 bytes
 
 ## 3. OrthancFrameWork
 
