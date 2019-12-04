@@ -1,7 +1,7 @@
 The first clinical cases for the RadioLogic project were created in August 2015 with [Osirix](https://www.osirix-viewer.com/), the world famous medical images viewer.
 
 
-Two groups of teaching files, MSK and SPINE, have been created at the start of the project by [Dr Guillaume Bierry](https://www.linkedin.com/in/guillaume-bierry-62bb9ab6/), professor of radiology at the CHU Strasbourg.
+Two groups of teaching files, **MSK** and **SPINE**, have been created at the start of the project by [Dr Guillaume Bierry](https://www.linkedin.com/in/guillaume-bierry-62bb9ab6/), professor of radiology at the CHU Strasbourg.
 
 MSK stands for the [human musculoskeletal system](https://en.wikipedia.org/wiki/Human_musculoskeletal_system), 
 also known as the locomotor system. 
