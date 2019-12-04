@@ -20,7 +20,7 @@
 
 ### Clinical Cases
 * [Clinical Cases Overview](https://github.com/mbarnig/RadioLogic/wiki/Clinical-Cases-Overview)
-* [Observations Picture](https://github.com/mbarnig/RadioLogic/wiki/Observations-Picture)
+* [Observation Picture](https://github.com/mbarnig/RadioLogic/wiki/Observation-Picture)
 * [Answer Picture](https://github.com/mbarnig/RadioLogic/wiki/Answer-Picture)
 * DICOM template
 * RadioLogic Clinical Cases
