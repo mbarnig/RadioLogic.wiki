@@ -28,7 +28,7 @@ The milestones of the RadioLogic project are listed below :
 
 * March 2015 : request for a clinical cases teaching tool from a professor of radiology at the CHU Strasbourg
 * June 3, 2015 : concept of OFUR (outil de formation universitaire radiologique)
-* June 2015 : first prototype of OFUR-lite (viewer)
+* July 2015 : first prototype of OFUR-lite (viewer)
 * August 2015 : first clinical cases for test
 * August 22, 2015 : post about [DICOM image viewers](https://www.web3.lu/dicom-image-viewers/)
 * December 2015 : OFUR renamed RadioLogic & creation of logo
