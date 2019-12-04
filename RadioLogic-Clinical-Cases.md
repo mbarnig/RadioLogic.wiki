@@ -16,7 +16,7 @@ The nomenclature for a clinical case is defined as follows:
 
 P stands for pathology, C stands for case. The first group MSK contains 5 cases with a same pathology, named MSK_P1_C1 to MSK_P1_C5. Here comes the list with the multiple choice questionnaires:
 
-### MSK_P1_C1
+#### MSK_P1_C1
 Case description: Douleur genou gauche, 20 ans (F)
 
 Number of instances: 127  
@@ -27,7 +27,7 @@ Number of instances: 127
 * Ostéomyélite à pyogènes
 * Chondrome sous périosté
 
-### MSK_P1_C2
+#### MSK_P1_C2
 Case description: Douleur genou droit, 25 ans (F)
 
 Number of instances: 167  
@@ -38,7 +38,7 @@ Number of instances: 167
 * Ostéomyélite tuberculeuse
 * Kyste anévrysmal
 
-### MSK_P1_C3  
+#### MSK_P1_C3  
 Case description: Hanche gauche, 40 ans (M)
 
 Number of instances: 254 
@@ -49,7 +49,7 @@ Number of instances: 254
 * Chondrome
 * Fracture de fatigue
 
-### MSK_P1_C4 
+#### MSK_P1_C4 
 Case description: Douleur inflammatoire du genou droit, 17 ans (M)
 
 Number of instances: 107 
@@ -60,7 +60,7 @@ Number of instances: 107
 * `Chondroblastome`
 * Tumeur à cellules géante
 
-### MSK_P1_C5
+#### MSK_P1_C5
 Case description: Bilan de gonologies mécaniques, 37 ans (F)
 
 Number of instances: 94 
@@ -73,7 +73,7 @@ Number of instances: 94
 
 The second group SPINE contains 3 cases with a different pathology, named SPINE_P1_C1 to SPINE_P3_C1.
 
-### SPINE_P1_C1
+#### SPINE_P1_C1
 Case description: Douleur abdominale et lambadaire, 65 ans (M)
 
 Number of instances: 131 
@@ -84,7 +84,7 @@ Number of instances: 131
 * Myélome
 * `Spondylodiscite à pyogènes`
 
-### SPINE_P2_C1</h4>
+#### SPINE_P2_C1</h4>
 Case description: Douleur inflammatoire au niveau dorsal, 42 ans (M)
 
 Number of instances: 118 
@@ -95,7 +95,7 @@ Number of instances: 118
 * Kyste anévrysmal
 * Spondylodiscite tuberculeuse 
 
-### SPINE_P3-C1
+#### SPINE_P3-C1
 Case description: Douleur inflammatoire dorsale et cervicale basse, 60 ans (M)
 
 Number of instances: 186 
