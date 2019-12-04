@@ -19,7 +19,7 @@
 * 8 [Security & SSL](https://github.com/mbarnig/RadioLogic/wiki/Security-&-SSL)
 
 ### Clinical Cases
-* Clinical Cases Overview
+* [Clinical Cases Overview](https://github.com/mbarnig/RadioLogic/wiki/Clinical-Cases-Overview)
 * [Observations Picture](https://github.com/mbarnig/RadioLogic/wiki/Observations-Picture)
 * [Answer Picture](https://github.com/mbarnig/RadioLogic/wiki/Answer-Picture)
 * DICOM template
