@@ -13,8 +13,14 @@ The following two figures shows the metadata  and the image preview of the Obser
 
 ![observation-preview](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/observation-preview2.jpg)
 
+If we inspect the metadata of the Observation DICOM file we see the private tags starting with the *PrivateCreator* tag **(4321,0010)** named RadioLogic. Ten tags for possible diagnoses are listed after the private creator, followed by the *ScrambleKey* and the *ClinicalcaseAuthor* tags. All tags are empty. Inserting values into the existing empty private tags with the *dcmodify* command works as expected. The place-holder picture in the Observation DICOM file will be replaced with the real Observation picture. The content serves as model for the teacher editing this picture.
+
 The next two figures shows the tags and the image preview of the Answer instance:   
 
 ![answer-instance](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/answer-dicom-template.jpg)
 
 ![answer-preview](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/answer-preview2.jpg)
+
+In the Answer DICOM file we see also the private tags, starting with the *PrivateCreator* tag RadioLogic and followed by the *CorrectDiagnosis* and the *ClinicalcaseAuthor* tags. Agian all tags are empty and will be filled later during the creation process.
+
+In both DICOM files the SOP-, Series- and Study-InstanceUID's have the RadioLogic prefix `1.2.826.0.1.3680043.9.6278` which has been provided in June 2016 by [David Harvey](https://www.medicalconnections.co.uk/DaveHarvey), former Managing Director and founder of [Medical Connections Ltd](https://www.medicalconnections.co.uk/). The company continues to provide [free UID prefixes](https://www.medicalconnections.co.uk/FreeUID/) for for small and medium scale developers.
