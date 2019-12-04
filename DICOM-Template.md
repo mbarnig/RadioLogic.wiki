@@ -13,7 +13,7 @@ The following two figures shows the metadata  and the image preview of the Obser
 
 ![observation-preview](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/observation-preview2.jpg)
 
-If we inspect the metadata of the Observation DICOM file we see the private tags starting with the *PrivateCreator* tag **(4321,0010)** named RadioLogic. Ten tags for possible diagnoses are listed after the private creator, followed by the *ScrambleKey* and the *ClinicalcaseAuthor* tags. All tags are empty. Inserting values into the existing empty private tags with the *dcmodify* command works as expected. The place-holder picture in the Observation DICOM file will be replaced with the real Observation picture. The content serves as model for the teacher editing this picture.
+If we inspect the metadata of the Observation DICOM file we see the private tags starting with the *PrivateCreator* tag **(4321,0010)** named RadioLogic. Ten tags for possible diagnoses are listed after the private creator, followed by the *ScrambleKey* and the *ClinicalCaseAuthor* tags. All tags are empty. Inserting values into the existing empty private tags with the *dcmodify* command works as expected. The place-holder picture in the Observation DICOM file is replaced with the real Observation picture during the creation process. The content serves as model for the teacher editing this picture.
 
 The next two figures shows the tags and the image preview of the Answer instance:   
 
