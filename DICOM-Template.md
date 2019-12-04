@@ -19,8 +19,7 @@ To display the private tags correctly in Orthanc, we must add the tags to the DI
 
 `{`    
 `  /**`    
-`   * The following entries in the DICOM dictionary allow to display the private RadioLogic tags`     
-`   *   in Orthanc with the correct names and values`    
+`   * The following entries in the DICOM dictionary allow to display the private RadioLogic tags in Orthanc with the correct names and values`    
 `   **/`   
 `"Dictionary" : {`    
 `      "4321,1010" : [ "LO", "PossibleDiagnosis0", 1, 1, "RadioLogic" ],`    
