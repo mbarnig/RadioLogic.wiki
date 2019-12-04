@@ -1,7 +1,14 @@
 The first clinical cases for the RadioLogic project were created in August 2015 with [Osirix](https://www.osirix-viewer.com/), the world famous medical images viewer.
 
+OsiriX has been developed since 2003 by Dr. [Antoine Rosset](https://www.linkedin.com/in/rossetantoine/), a senior radiologist at the LaTour1 Hospital in Geneva, who has been assisted since 2005 by [Joris Heuberger](https://www.linkedin.com/in/jorisheuberger/), a mathematician and computer scientist who graduated from the University of Geneva.  
 
-Two groups of teaching files, **MSK** and **SPINE**, have been created at the start of the project by [Dr Guillaume Bierry](https://www.linkedin.com/in/guillaume-bierry-62bb9ab6/), professor of radiology at the CHU Strasbourg.
+Antoine Rosset designed the software during a sabbatical year spent at the University of California at Los Angeles (UCLA). The application runs on Mac OSX and brought an Apple Design Award in June 2005 to its author. At UCLA, Antoine Rosset was welcomed by Professor [Osman Ratib](https://www.linkedin.com/in/osman-ratib-7433659a/), one of the pioneers of medical imaging. After several years in California, Osman Ratib returned to Geneva in 2005 where he is currently a professor at Geneva University Hospitals.
+
+In 2008, Osman Ratib, together with Antoine Rosset and Joris Heuberger, created the [OsiriX Foundation](http://foundation.osirixfoundation.com) which aims to democratize digital imaging technologies for the entire medical community.
+
+In February 2010, the initial developers of OsiriX created the company [Pixmeo](https://www.osirix-viewer.com) which sells the medical certifications of the software. Antoine Rosset is CEO and Joris Heuberger is CTO of the company.
+
+Two groups of teaching files, **MSK** and **SPINE**, have been created at the start of the RadioLogic project by [Dr Guillaume Bierry](https://www.linkedin.com/in/guillaume-bierry-62bb9ab6/), professor of radiology at the CHU Strasbourg.
 
 MSK stands for the [human musculoskeletal system](https://en.wikipedia.org/wiki/Human_musculoskeletal_system), 
 also known as the locomotor system. 
@@ -123,9 +130,24 @@ Here is the related [metadata configuration file](https://github.com/mbarnig/Rad
 You are free to group the cases per session as you like. In our example you can mix MSK cases with SPINE cases.
 You are also free to use your own nomenclature. There are absolutely no constraints to follow.
 
-A typical segmentation for radiology is shown hereafter:
+[Radiopaedia.org](https://radiopaedia.org/about?lang=us) proposes the following classification for clinical cases with medical images (in alphabetical order): 
 
-* 
+1. Breast
+1. Cardiac
+2. Central Nervous System
+3. Chest
+4. Gastrointestinal
+5. Gynaecology
+6. Haematology
+7. Head & Neck
+8. Hepatobiliary
+9. Interventional
+10. Musculoskeletal
+11. Obstetrics
+12. Paediatrics
+13. Spine
+14. Urogenital
+15. Vascular
 
 In the next chapter we will explore how to use RadioLogic for [teaching files not related to 
 health](https://github.com/mbarnig/RadioLogic/wiki/Quizzes-not-related-to-health).
