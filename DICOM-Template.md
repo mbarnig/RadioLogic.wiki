@@ -15,6 +15,30 @@ The following two figures shows the metadata  and the image preview of the Obser
 
 If we inspect the metadata of the Observation DICOM file we see the private tags starting with the *PrivateCreator* tag **(4321,0010)** named RadioLogic. Ten tags for possible diagnoses are listed after the private creator, followed by the *ScrambleKey* and the *ClinicalCaseAuthor* tags. All tags are empty. Inserting values into the existing empty private tags with the *dcmodify* command works as expected. The place-holder picture in the Observation DICOM file is replaced with the real Observation picture during the creation process. The content serves as model for the teacher editing this picture.
 
+To display the private tags correctly in Orthanc, we must add the tags to the DICOM dictionary. This is done with the configuration file [radiologic-dictionary.json](). Here is the content:
+
+`{`    
+`  /**`    
+`   * The following entries in the DICOM dictionary allow to display the private RadioLogic tags`     
+`   *   in Orthanc with the correct names and values`    
+`   **/`   
+`"Dictionary" : {`    
+`      "4321,1010" : [ "LO", "PossibleDiagnosis0", 1, 1, "RadioLogic" ],`    
+`      "4321,1011" : [ "LO", "PossibleDiagnosis1", 1, 1, "RadioLogic" ],`    
+`      "4321,1012" : [ "LO", "PossibleDiagnosis2", 1, 1, "RadioLogic" ],`     
+`      "4321,1013" : [ "LO", "PossibleDiagnosis3", 1, 1, "RadioLogic" ],`   
+`      "4321,1014" : [ "LO", "PossibleDiagnosis4", 1, 1, "RadioLogic" ],`    
+`      "4321,1015" : [ "LO", "PossibleDiagnosis5", 1, 1, "RadioLogic" ],`    
+`      "4321,1016" : [ "LO", "PossibleDiagnosis6", 1, 1, "RadioLogic" ],`    
+`      "4321,1017" : [ "LO", "PossibleDiagnosis7", 1, 1, "RadioLogic" ],`    
+`      "4321,1018" : [ "LO", "PossibleDiagnosis8", 1, 1, "RadioLogic" ],`    
+`      "4321,1019" : [ "LO", "PossibleDiagnosis9", 1, 1, "RadioLogic" ],`    
+`      "4321,1020" : [ "LO", "CorrectDiagnosis",   1, 1, "RadioLogic" ],`     
+`      "4321,1021" : [ "LO", "ScrambleKey",        1, 1, "RadioLogic" ],`    
+`      "4321,1022" : [ "LO", "ClinicalCaseAuthor", 1, 1, "RadioLogic" ]`   
+`       }`    
+`}`    
+
 The next two figures shows the tags and the image preview of the Answer instance:   
 
 ![answer-instance](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/answer-dicom-template.jpg)
