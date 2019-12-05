@@ -1,6 +1,6 @@
 A great website presenting interesting patient cases with medical images is [Radiopaedia](https://radiopaedia.org). It's a rapidly growing, open-edit radiology resource, compiled by radiologists and other health professionals from across the globe. Radiopaedia’s states that it's mission is to create the best radiology reference the world has ever seen and to make it available for free, for ever, for all.
 
-![radiopaedia-cases](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/radiopaedia-cases.png)
+![radiopaedia-cases](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/radiopaedia.jpg)
 
 Radiopaedia provides articles, cases, courses and quizzes about radiology. You will find there competitions ("creation of the case of the day"), search tools, filters and other useful features to benefit from case-based learning. A section about [artificial intelligence](https://radiopaedia.org/blog/artificial-intelligence-a-new-section-of-radiopaedia-1?lang=us) was added in october 2019.
 
