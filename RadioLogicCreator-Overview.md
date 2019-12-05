@@ -20,6 +20,6 @@ A second difference between the old and new RadioLogicCreator interface is the r
 
 When the HTTP POST request to start a job is successful, the user is redirected to the Orthanc jobs webpage to view the running job. The job can be paused or canceled. The user must not wait the completion of the job before creating an additional clinical case or launching another tasks, because jobs are executed asynchronously.
 
-[figure jobs running]
+![running-job](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/running-radiologic-creator-job.jpg)
 
 If we view the list of patients, we see that the original DICOM instances are unchanged. A new patient is created with the name specified for the clinical case and with a unique PatientID, prefixed with the term "radiologic-".
