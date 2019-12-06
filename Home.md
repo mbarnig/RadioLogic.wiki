@@ -31,7 +31,7 @@
 * [Plugin.cpp](https://github.com/mbarnig/RadioLogic/wiki/Plugin.cpp)
 * [RadioLogicCreator.cpp](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator.cpp)
 * [RadioLogicTools.cpp](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicTools.cpp)
-* [RadioLogic CmakeLists.txt](https://github.com/mbarnig/RadioLogic/wiki/RadioLogic-CMakeLists.txt)
+* [RadioLogicCreator CmakeLists.txt](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-CMakeLists.txt)
 * [OrthancExlorer extension](https://github.com/mbarnig/RadioLogic/wiki/OrthancExplorer-extension)
 * [RadioLogicCreator HTML](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-HTML)
 * [RadioLogicCreator CSS](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-CSS)
