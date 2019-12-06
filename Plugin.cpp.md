@@ -34,9 +34,9 @@ The CallbackStartJob() function is called with a HTTP POST request to the [Radio
 ### Job Unserializer()
 The plugin code contains another function 
 
-`OrthancPluginJob* Unserializer(const char* jobType, const char* serialized)` {`   
-`...`    
-`}`    
+`OrthancPluginJob* Unserializer(const char* jobType, const char* serialized)` {`      
+`...`      
+`}`      
 
 which is currently disabled. 
 
