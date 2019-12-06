@@ -15,7 +15,7 @@ The Step() function works in the following three states by checking and incremen
 
 * counter == 0 : the member variable maxSteps is set to the number of instances to process. The anonymization and customization of the instances is prepared and the function CustomizeClinicalCaseInstances() is called a first time. The job information content is initialized. The counter is incremented and the Step() function returns with "continue".
 * counter > 0 and < maxSteps : the function CustomizeClinicalCaseInstances() is called at each step by passing the related instanceId. The job content is regularly updated. If the CustomizeClinicalCaseInstances() returns an error, the Step() function returns with "stop" (failure), otherwise with "continue".
-* counter == maxSteps : the function CustomizeClinicalCaseInstances() is called a last time, followed by calling the functions CustomizeClinicalCaseObservationInstance() and CustomizeClinicalCaseAnswerInstance(). IF everything works fine, the Step() function returns with "success".
+* counter == maxSteps : the function CustomizeClinicalCaseInstances() is called a last time, followed by calling the functions CustomizeClinicalCaseObservationInstance() and CustomizeClinicalCaseAnswerInstance(). If everything works fine, the Step() function returns with "success".
 
 ### RadioLogicCreator::Stop()
 Currently the Stop() function only adds a message to the log file  why the job has been stopped. This is done with a `switch` statement.
