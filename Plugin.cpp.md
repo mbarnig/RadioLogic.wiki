@@ -1,6 +1,6 @@
 The program code of the RadioLogicCreator Orthanc plugin is a mix of the following elements:
 
-* [Orthanc SDK[(https://sdk.orthanc-server.com/) functions (from the modules Toolbox, Orthanc, Callback and REST)
+* [Orthanc SDK](https://sdk.orthanc-server.com/) functions (from the modules Toolbox, Orthanc, Callback and REST)
 * members of the [Orthanc C++ wrapper class](https://bitbucket.org/sjodogne/orthanc/src/default/Plugins/Samples/Common/OrthancPluginCppWrapper.cpp)
 * specific C++ functions
 
