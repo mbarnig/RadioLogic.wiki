@@ -27,16 +27,15 @@
 * [Quizzes not related to health](https://github.com/mbarnig/RadioLogic/wiki/Quizzes-not-related-to-health)
 
 ### RadioLogicCreator
-* RadioLogicCreator Overview
-* Workaround Orthanc issue 140
-* CmakeLists.txt
-* Plugin.cpp
-* RadioLogicCreator.h/.cpp
-* RadioLogicTools.h/.cpp
-* OrthancExlorer.js extension
-* RadioLogic HTML
-* RadioLogic CSS
-* RadioLogic Javascript
+* [RadioLogicCreator Overview](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-Overview)
+* [Plugin.cpp](https://github.com/mbarnig/RadioLogic/wiki(Plugin.cpp)
+* [RadioLogicCreator.cpp](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator.cpp)
+* [RadioLogicTool.cpp](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicTools.cpp)
+* [RadioLogic CmakeLists.txt](https://github.com/mbarnig/RadioLogic/wiki/RadioLogic-CMakeLists.txt)
+* [OrthancExlorer extension](https://github.com/mbarnig/RadioLogic/wiki/OrthancExplorer-extension)
+* [RadioLogicCreator HTML](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-HTML)
+* [RadioLogicCreator CSS](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-CSS]
+* [RadioLogicCreator Javascript](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-Javascript)
 
 ### RadioLogicTutor
 * [RadioLogicTutor Overview](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicTutor-Overview)
