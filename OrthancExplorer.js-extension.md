@@ -20,7 +20,7 @@ The following example shows how to add a button in the Orthanc Patient webpage.
 
 ![clinical-case-button](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/clinical-case-button.jpg)
 
-Several attributes of the button are specified: role, icon, theme, link. The location is indicated: before the `patient-delete` button. The button text is inserted > Create clinical case from this patient. The most important is the function called when the button is clicked: `myFunction("Patient")`.
+The required attributes of the button are specified > role, icon, theme, link. The location is indicated > before the `patient-delete` button. The button text is inserted > Create clinical case from this patient. The most important is the function called when the button is clicked > `myFunction("Patient")`.
 
 This functions returns the variable myURL which is used by the command to open a new browser window pointing the the returned URL. Here is the code of the Javascript function `myFunction()`.
 
