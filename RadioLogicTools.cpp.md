@@ -5,7 +5,9 @@ The RadioLogicTools code contains two small functions
 * void ParseJsonBody()
 * bool LookupStringValue()
 
-and a rather complex function bool CompressAndScaleDicomImage().
+and a rather complex function 
+
+`bool CompressAndScaleDicomImage()`.   
 
 ### CompressAndScaleDicomImage()
 The CompressAndScaleDicomImage() function does what its name says. If the width or height of the image exceeds 1024 pixels, the image is scaled with a system call to the Offis DCMTK tool `dcmscale`. Next the image is lossless compressed with a system call to Mathieu Malaterre's GDCM tool `gdcmconv --j2k` (JPEG2000 format). The compressed file is then stored to the Orthanc server and the CompressAndScaleDicomImage() function returns "true" if no error happened.
