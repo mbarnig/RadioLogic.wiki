@@ -8,7 +8,7 @@ The related new command is
 `  ORTHANC_EXPLORER  ${CMAKE_SOURCE_DIR}/Resources/OrthancExplorer.js`   
 `)`   
 
-To compile and link the different code file to a shared library we write at the ned of the script     
+To compile and link the different code files to a shared library we write at the end of the script     
 
 `add_library(RadioLogicCreator SHARED`   
 `  ${CORE_SOURCES}`    
