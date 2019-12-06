@@ -1,4 +1,4 @@
-The [RadioLogicTools.cpp]((https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/Plugin/RadioLogicTools.cpp) file is located in the folder */RadioLogicCreator/Plugin/*, together with its associated header file [RadioLogicTools.h]((https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/Plugin/RadioLogicTools.cpp).
+The [RadioLogicTools.cpp](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/Plugin/RadioLogicTools.cpp) file is located in the folder */RadioLogicCreator/Plugin/*, together with its associated header file [RadioLogicTools.h](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/Plugin/RadioLogicTools.cpp).
 
 The RadioLogicTools code contains two small functions    
 
