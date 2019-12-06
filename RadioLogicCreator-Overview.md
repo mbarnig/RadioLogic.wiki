@@ -26,4 +26,4 @@ If we view the list of patients, we see that the original DICOM instances are un
 
 ![patient-list](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/patient-list.jpg)
 
-In the next chapter we will explore the C++ [plugin code](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/Plugin/Plugin.cpp).
+In the next chapter we will explore the C++ [plugin code](https://github.com/mbarnig/RadioLogic/wiki/Plugin.cpp).
