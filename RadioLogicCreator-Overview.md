@@ -25,3 +25,5 @@ When the HTTP POST request to start a job is successful, the user is redirected 
 If we view the list of patients, we see that the original DICOM instances are unchanged. A new patient is created with the name specified for the clinical case and with a unique PatientID, prefixed with the term "radiologic-".
 
 ![patient-list](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/patient-list.jpg)
+
+In the next chapter we will explore the C++ [plugin code](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/Plugin/Plugin.cpp).
