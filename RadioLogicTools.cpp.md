@@ -16,4 +16,4 @@ The binary versions of the DCMTK and GDCM tools are installed into the Docker co
 
 If an experienced C++ developer enjoys to take this challenge, he will be welcome.
 
-Now it's time to see how to build the ugly C++ code to a workable Orthanc plugin. The instructions are in the [CMakeLists.txt](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-CMakeLists.tx) file described in the next chapter.
+Now it's time to see how to build the ugly C++ code to a workable Orthanc plugin. The instructions are in the [CMakeLists.txt](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-CMakeLists.txt) file described in the next chapter.
