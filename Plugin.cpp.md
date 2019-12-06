@@ -29,7 +29,7 @@ A callback function is registrated with the code
 
 `OrthancPlugins::RegisterRestCallback<CallbackStartJob>("/ralo/startjob", true);`     
 
-The CallbackStartJob() function is called with a HTTP POST request to the [RadioLogicArchive] URL with the suffix **/ralo/startjob**. The JSON body embedded in the HTTP request is parsed and the included parameters are extracted. A new job is created from the class RadioLogicCreator. The member variable counter of the job is set to 0. The job is initialized with the other received parameters and submitted to the Orthanc job-engine. This engine makes a first call to the function RadioLogicCreator::Step().
+The CallbackStartJob() function is called with a HTTP POST request to the [RadioLogicArchive](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicArchive-Overview) URL with the suffix **/ralo/startjob**. The JSON body embedded in the HTTP request is parsed and the included parameters are extracted. A new job is created from the class RadioLogicCreator. The member variable counter of the job is set to 0. The job is initialized with the other received parameters and submitted to the Orthanc job-engine. This engine makes a first call to the function RadioLogicCreator::Step().
 
 ### Job Unserializer()
 The plugin code contains another function 
