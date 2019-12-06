@@ -20,7 +20,7 @@ The Step() function works in the following three states by checking and incremen
 ### RadioLogicCreator::Stop()
 Currently the Stop() function only adds a message to the log file  why the job has been stopped. This is done with a `switch` statement.
 
-### ### RadioLogicCreator::Reset()
+### RadioLogicCreator::Reset()
 Currently the Reset() function only adds a message to the log file that the job has been reset.
 
 `LOG(INFO) << "*** RadioLogicCreator Job " << jobName_ << " Reset()";`   
