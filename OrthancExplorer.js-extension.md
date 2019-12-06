@@ -1,4 +1,6 @@
-The [Javascript code](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/Resources/OrthancExplorer.js) to add to the Orthanc Explorer Javascript is located in the folder */RadioLogicCreator/Resources/*. The script adds new elements into the Jquery Framework.
+The [Javascript code](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/Resources/OrthancExplorer.js) to add to the Orthanc Explorer Javascript is located in the folder */RadioLogicCreator/Resources/*. The script adds new elements into the [jQuery Framework](https://jquery.com/) used by Orthanc.
+
+The following example shows how to add a button in the Orthanc Patient webpage.
 
 `$('#patient').live('pagebeforecreate', function() {`    
 `  var b = $('<a>')`   
@@ -15,6 +17,29 @@ The [Javascript code](https://github.com/mbarnig/RadioLogic/blob/master/RadioLog
 `    }`   
 `  });`   
 `});`  
+
+![clinical-case-button](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/clinical-case-button.jpg)
+
+Several attributes of the button are specified: role, icon, theme, link. The location is indicated: before the `patient-delete` button. The button text is inserted > Create clinical case from this patient. The most important is the function called when the button is clicked: `myFunction("Patient")`.
+
+This functions returns the variable myURL which is used by the command to open a new browser window pointing the the returned URL. Here is the code of the Javascript function `myFunction()`.
+
+`function myFunction(myOrigin) {`   
+`  var myLocation = window.location;`   
+`  log("Location : " + myLocation);`   
+`  var myProtocol = myLocation.protocol;`   
+`  var myHost = myLocation.host;  // hostname + port number`   
+`  console.log("Host : " + myHost);`   
+`  var myQuery = myLocation.query;`   
+`  console.log("Query : " + myQuery);`   
+`  var myHash = myLocation.hash;`   
+`  console.log("Hash : " + myHash);`  
+`  var myURL = myProtocol + "//" + myHost + "/radiologic/radiologiccreator.html?origin=" + myOrigin + "&dicomsource=" + myHash;`   
+`  return myURL;`   
+`}`    
+
+
+
 
 
 
