@@ -1,1 +1,1 @@
-The [Javascript code](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-Javascript of the RadioLogicCreator webpage is shown in the next chapter.
+The [Javascript code](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-Javascript) of the RadioLogicCreator webpage is shown in the next chapter.
