@@ -14,7 +14,7 @@ To select the DICOM files to be part of the new clinical case, the recommended p
 
 A second possibility is to upload the DICOM file from an external source. A recursive upload of files from a nested folder can be done by dragging and dropping the folder to the "drop zone" in the interface webpage.
 
-[clinical-case-creation](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/clinical-case-creation.jpg)
+![clinical-case-creation](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/clinical-case-creation.jpg)
 
 A second difference between the old and new RadioLogicCreator interface is the removal of all checkboxes and radiobuttons to simplify the user interface. One new radiobutton has been added to switch between the source of the DICOM instances (stored or uploaded files).
 
@@ -23,3 +23,5 @@ When the HTTP POST request to start a job is successful, the user is redirected 
 ![running-job](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/running-radiologic-creator-job.jpg)
 
 If we view the list of patients, we see that the original DICOM instances are unchanged. A new patient is created with the name specified for the clinical case and with a unique PatientID, prefixed with the term "radiologic-".
+
+![patient-list](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/patient-list.jpg)
