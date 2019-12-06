@@ -28,7 +28,7 @@
 
 ### RadioLogicCreator
 * [RadioLogicCreator Overview](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-Overview)
-* [Plugin.cpp](https://github.com/mbarnig/RadioLogic/wiki(Plugin.cpp)
+* [Plugin.cpp](https://github.com/mbarnig/RadioLogic/wiki/Plugin.cpp)
 * [RadioLogicCreator.cpp](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator.cpp)
 * [RadioLogicTool.cpp](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicTools.cpp)
 * [RadioLogic CmakeLists.txt](https://github.com/mbarnig/RadioLogic/wiki/RadioLogic-CMakeLists.txt)
