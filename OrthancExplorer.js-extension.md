@@ -38,6 +38,9 @@ This functions returns the variable myURL which is used by the command to open a
 `  return myURL;`   
 `}`    
 
+Similar code snippets are used to insert buttons in the studies, series and instances websites. Buttons labelled `RadioLogicCreator` are added to the Orthanc `lookup` and `plugins` interface webpages.
+
+The [HTML code](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-HTML) of the RadioLogicCreator webpage opened with the buttons is shown in the next chapter.
 
 
 
