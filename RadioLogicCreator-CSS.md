@@ -1,6 +1,6 @@
 [Cascading Style Sheets](https://www.w3.org/Style/CSS/Overview.en.html) (CSS) are a simple mechanism for adding style (e.g., fonts, colors, spacing) to web documents.
 
-The [radiologiccreator.html]( https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/radiologiccreator.html) document uses three css files:   
+The [radiologiccreator.html](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/radiologiccreator.html) document uses three css files:   
 
 * radiologiccreator.css
 * jquery.mobile-1.4.5.min.css
