@@ -16,6 +16,8 @@ The file [radiologiccreator.css](https://github.com/mbarnig/RadioLogic/blob/mast
 * listing and dropzone
 * radioGroup items
 
-The files [jquery.mobile-1.4.5.min.css](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/css/jquery.mobile-1.4.5.min.css) and [jquery.mobile.simpledialog.min.css](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/css/jquery.mobile.simpledialog.min.css) are minimized system style files provided by the [jQuery Mobile framework](https://jquerymobile.com).
+The files [jquery.mobile-1.4.5.min.css](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/css/jquery.mobile-1.4.5.min.css) and [jquery.mobile.simpledialog.min.css](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/css/jquery.mobile.simpledialog.min.css) are minimized system style files provided by the [jQuery Mobile framework](https://jquerymobile.com). The first one is downloaded from the jQuery Mobile website with the HTML code line
+
+`<link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css"/>`.
 
 The [Javascript code](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-Javascript) of the RadioLogicCreator webpage is shown in the next chapter.
