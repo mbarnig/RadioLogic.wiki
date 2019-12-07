@@ -24,7 +24,8 @@ The milestones ot the Orthanc project are listed hereafter:
 * November 2014 : new database schema (0.8.5)
 * February 2015 : access Orthanc peers (0.8.6)
 * March 21, 2015 : [FSF award](https://www.fsf.org/news/free-software-award-winners) for the Advancement of Free Software to Sébastien Jodogne
-* April 2015 : first Orthanc image on [DockerHub](https://hub.docker.com/u/jodogne/)* June 8, 2015 : [Agoria eHealth Award](https://www.agoria.be/en/Liege-University-Hospital-CHU-Liege-wins-the-Agoria-eHealth-Award-for-a-world-first-in-medical-imaging)
+* April 2015 : first Orthanc image on [DockerHub](https://hub.docker.com/u/jodogne/)
+* June 8, 2015 : [Agoria eHealth Award](https://www.agoria.be/en/Liege-University-Hospital-CHU-Liege-wins-the-Agoria-eHealth-Award-for-a-world-first-in-medical-imaging)
 * June 2015 : Orthanc Client SDK (0.9.0)
 * August 2015 : Google log replaced by internal Orthanc logger (0.9.3)
 * September 2015 : new plugin functions (0.9.4)
