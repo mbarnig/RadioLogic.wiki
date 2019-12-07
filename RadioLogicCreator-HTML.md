@@ -30,11 +30,11 @@ The bottom section contains four columns:
 3. text input fields for correct diagnosis, scramble key and date; buttons for validation and submission
 4. DICOM files selector; drop zone for DICOM folders; text field to display list of DICOM files
 
-The segmentation of the content is specified with jQuery Mobile grids and blocks. 
-
 The following figure shows the sections and columns with different colors.
 
 ![radiologiccreator-homepage-colored](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/radiologiccreator-home-colored.jpg)
+
+The segmentation of the content is specified with jQuery Mobile grids and blocks.
 
 The [CSS code](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-CSS) of the RadioLogicCreator webpage is shown in the next chapter.
 
