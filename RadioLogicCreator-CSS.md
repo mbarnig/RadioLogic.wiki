@@ -1,12 +1,12 @@
 [Cascading Style Sheets](https://www.w3.org/Style/CSS/Overview.en.html) (CSS) are a simple mechanism for adding style (e.g., fonts, colors, spacing) to web documents.
 
-The [radiologiccreator.html]( https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/radiologiccreator.html) document uses two css files:   
+The [radiologiccreator.html]( https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/radiologiccreator.html) document uses three css files:   
 
-* jquery.mobile.simpledialog.min.css
 * radiologiccreator.css
+* jquery.mobile-1.4.5.min.css
+* jquery.mobile.simpledialog.min.css
 
-Both files are located in the folder */RadioLogicCreator/WebApplication/css/*.
-
+All three files are located in the folder */RadioLogicCreator/WebApplication/css/*.
 
 The file [radiologiccreator.css](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/css/radiologiccreator.css) styles the following elements:
 
@@ -16,6 +16,6 @@ The file [radiologiccreator.css](https://github.com/mbarnig/RadioLogic/blob/mast
 * listing and dropzone
 * radioGroup items
 
-The file [jquery.mobile.simpledialog.min.css](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/css/jquery.mobile.simpledialog.min.css) is a minimized system style file provided by the [jQuery Mobile framework](https://jquerymobile.com).
+The files [jquery.mobile-1.4.5.min.css]((https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/css/jquery.mobile-1.4.5.min.css and [jquery.mobile.simpledialog.min.css](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/css/jquery.mobile.simpledialog.min.css) are minimized system style files provided by the [jQuery Mobile framework](https://jquerymobile.com).
 
 The [Javascript code](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-Javascript) of the RadioLogicCreator webpage is shown in the next chapter.
