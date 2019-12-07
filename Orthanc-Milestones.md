@@ -31,7 +31,7 @@ The milestones ot the Orthanc project are listed hereafter:
 * September 2015 : new plugin functions (0.9.4)
 * September 21, 2015 : creation of OSIMIS as spin-off startup of the CHU Liège
 * December 2015 : new uri's, functions and events (0.9.5)
-* December 15, 2015 : [first stable release]( (1.0.0)
+* December 15, 2015 : [first stable release](https://www.orthanc-server.com/static.php?page=blog) (1.0.0)
 * June 2016 : new logo of Orthanc (1.1.0)
 * December 2016 : advanced features for REST API and plugins (1.2.0)
 * July 2017 : anonymization according PS 3.15-2017c (1.3.0)
