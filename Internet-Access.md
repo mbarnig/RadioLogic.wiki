@@ -1,6 +1,6 @@
 To make your diskstation, hosting the [RadioLogicArchive](https://github.com/mbarnig/RadioLogic/tree/master/RadioLogicArchive), accessible from the Internet, you must choose between two options:
 
-1. you opt for a business Internet access, for example, from POST Luxembourg ,a [Direct Internet Access](https://www.post.lu/independants-et-pme/catalogue-produits/internet/dia) (DIA) for SMB (small- and mdeium-sized business) or an ICT solution for a large business. You are a happy user and you can skip the present lesson. All problems will be solved by your Internet provider.
+1. you opt for a business Internet access, for example, from POST Luxembourg, a [Direct Internet Access](https://www.post.lu/independants-et-pme/catalogue-produits/internet/dia) (DIA) for SMB (small- and medium-sized business) or an ICT solution for a large business. You are a happy user and you can skip the present lesson. All problems will be solved by your Internet provider.
 
 2. you want to use your residential Internet access. In this case some efforts are required to become a happy user. You must intervene at several levels:
 
