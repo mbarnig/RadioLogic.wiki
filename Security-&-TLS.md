@@ -19,7 +19,7 @@ The next figures show how to add a new Let's Encrypt certificate on a Synology d
 
 The following figure shows valid certificates for several web domains installed on a Synology diskstation.
 
-![letsencrypt-1](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/lets-encrypt-1.jpg)
+![x509-certificates](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/x509-certificates.jpg)
 
 Useful security features available in the Synology diskstation are:
 
