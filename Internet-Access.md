@@ -5,7 +5,7 @@ To make your diskstation, hosting the [RadioLogicArchive](https://github.com/mba
 2. you want to use your residential Internet access. In this case some efforts are required to become a happy user. You must intervene at several levels:
 
 * you must check that the upload speed of your Internet access is high, because downloading content from your diskstation by a remote Internet user corresponds to upload traffic on your Internet connection. This is usually only feasible with an optic  fiber access. 
-* you must subscribe to a public IP address. Most Internet providers only provide dynamic public IP adresses, as an option, for residential customers. The following figure shows an extract from an account webpage related to a residential BAMBOO L subscription at [POST Luxembourg](https://www.post.lu/en/particuliers/bamboo/offres). The costs for a public IP address are less than 2 euros.
+* you must subscribe to a public IP address. Most Internet providers only propose dynamic public IP adresses for residential customers, as an option. The following figure shows an extract from an account webpage, related to a residential BAMBOO L subscription at [POST Luxembourg](https://www.post.lu/en/particuliers/bamboo/offres). The costs for a public IP address are less than 2 euros.
 
 ![internet-account-mypost](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/internet-account-mypost.jpg)
 
