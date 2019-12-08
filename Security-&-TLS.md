@@ -1,1 +1,48 @@
-### coming soon
+Transport Layer Security ([TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security)) and its now-deprecated predecessor, Secure Sockets Layer (SSL), are cryptographic security protocols, designed to provide privacy, authentication, and integrity to Internet communications.
+
+A few years ago, obtaining a [X509 certificate](https://en.wikipedia.org/wiki/X.509) for Transport Layer Security was a synonym for relatively high costs and for complex procedures.
+
+In April 2016, a non-profit certificate authority, [Let's Encrypt](https://en.wikipedia.org/wiki/Let%27s_Encrypt), 
+run by [Internet Security Research Group](https://en.wikipedia.org/wiki/Internet_Security_Research_Group) (ISRG), started to provide X.509 TLS certificates at no charge.
+
+The certificates are valid for 90 days, during which renewal can take place at any time. The offer is accompanied by an automated process designed to overcome manual creation, validation, signing, installation, and renewal of certificates for secure websites.
+
+The TCP ports 80 and 443 must be open from the Internet to allow the auto-renewal of the Let's Encrpyt Certificates.
+
+The next figures show how to add a new Let's Encrypt certificate on a Synology diskstation for the domain `radiologic.fr`.
+
+![letsencrypt-1](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/lets-encrypt-1.jpg)
+
+![letsencrypt-2](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/lets-encrypt-2.jpg)
+
+![letsencrypt-3](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/lets-encrypt-3.jpg)
+
+The following figure shows valid certificates for several web domains installed on a Synology diskstation.
+
+![letsencrypt-1](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/lets-encrypt-1.jpg)
+
+Useful security features available in the Synology diskstation are:
+
+#### [Denial-of-Service](https://mariushosting.com/how-to-enable-dos-protection-on-synology-nas/) (DoS) 
+protection
+
+![denial-of-service](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/denial-of-service.jpg)
+
+#### IP address auto-blocking with failed login attempts
+
+![auto-block](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/auto-block.jpg)
+
+#### Location-based firewall rules
+
+![firewall-rules](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/firewall-rules.jpg)
+
+Select countries which are allowed to access the diskstation (or countries which are denied).
+
+![location-based-firewall](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/location-based-firewall.jpg)
+
+
+
+### Links
+* [How to Secure Your Synology NAS from Ransomware](https://www.howtogeek.com/435452/how-to-secure-your-synology-nas-from-ransomware/), by Josh Hendrickson
+
+
