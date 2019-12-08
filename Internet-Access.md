@@ -38,5 +38,5 @@ An overview of the complete Internet access is shown in the next figure.
 
 ![internet-access-overview](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/internet-access-overview.jpg)
 
-If you want to add some icing on the cake, you can install an SSL certificate for your domain name and configure some other security features. [Lesson 8](https://github.com/mbarnig/RadioLogic/wiki/Security-&-SSL) will tell you how to do it.
+If you want to add some icing on the cake, you can install an TLS certificate for your domain name and configure some other security features. [Lesson 8](https://github.com/mbarnig/RadioLogic/wiki/Security-&-TLS) will tell you how to do it.
 
