@@ -13,7 +13,7 @@ To make your diskstation, hosting the [RadioLogicArchive](https://github.com/mba
 
 ![radiologic-dns-stock](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/radiologic-dns-stock.jpg)
 
-* you must own a router that notifys the DNS registrar when the dynamic IP address changes to update the configuration routing files. A great router which support this feature is the [Fritzbox](https://en.avm.de/products/fritzbox/) from AVM Germany. The next figure shows to set up the Fritzbox to notify the changes.
+* you must own a router that notifys the DNS registrar when the dynamic IP address changes, to update the configuration routing files. A great router which support this feature is the [Fritzbox](https://en.avm.de/products/fritzbox/) from AVM Germany. The next figure shows to set up the Fritzbox to notify the changes.
 
 ![fritzbox-ip-notification](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/fritzbox-ip-notification.jpg)
 
@@ -26,7 +26,7 @@ If you need to change more than a single domain name when the IP address changes
 
 ![firewall-ports](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/firewall-ports.jpg)
 
-If your firewall in the diskstation is also activated, the Orthanc ports must also be configured in the related panel.
+If your firewall in the diskstation is activated, the Orthanc ports must also be configured in the related panel.
 
 ![synology-firewall](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/synology-firewall.jpg)
 
