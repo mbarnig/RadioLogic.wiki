@@ -11,11 +11,11 @@ The TCP ports 80 and 443 must be open from the Internet to allow the auto-renewa
 
 The next figures show how to add a new Let's Encrypt certificate on a Synology diskstation for the domain `radiologic.fr`.
 
-![letsencrypt-1](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/lets-encrypt-1.jpg)
+![letsencrypt-1](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/letsencrypt-1.jpg)
 
-![letsencrypt-2](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/lets-encrypt-2.jpg)
+![letsencrypt-2](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/letsencrypt-2.jpg)
 
-![letsencrypt-3](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/lets-encrypt-3.jpg)
+![letsencrypt-3](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/letsencrypt-3.jpg)
 
 The following figure shows valid certificates for several web domains installed on a Synology diskstation.
 
@@ -23,16 +23,15 @@ The following figure shows valid certificates for several web domains installed 
 
 Useful security features available in the Synology diskstation are:
 
-#### [Denial-of-Service](https://mariushosting.com/how-to-enable-dos-protection-on-synology-nas/) (DoS) 
-protection
+#### 1. [Denial-of-Service](https://mariushosting.com/how-to-enable-dos-protection-on-synology-nas/) (DoS) protection
 
 ![denial-of-service](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/denial-of-service.jpg)
 
-#### IP address auto-blocking with failed login attempts
+#### 2. IP address auto-blocking with failed login attempts
 
 ![auto-block](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/auto-block.jpg)
 
-#### Location-based firewall rules
+#### 3. Location-based firewall rules
 
 ![firewall-rules](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/firewall-rules.jpg)
 
@@ -40,7 +39,7 @@ Select countries which are allowed to access the diskstation (or countries which
 
 ![location-based-firewall](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/location-based-firewall.jpg)
 
-
+If you arrived here at the end of lesson 8, you have learned how to install and operate a performant and secure RadioLogicArchive base on the Orthanc ecosystem for medical imaging. In the next lesson you will learn how to [develop some plugins](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin) for your archive.
 
 ### Links
 * [How to Secure Your Synology NAS from Ransomware](https://www.howtogeek.com/435452/how-to-secure-your-synology-nas-from-ransomware/), by Josh Hendrickson
