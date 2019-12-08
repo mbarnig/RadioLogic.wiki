@@ -3,7 +3,7 @@ Transport Layer Security ([TLS](https://en.wikipedia.org/wiki/Transport_Layer_Se
 A few years ago, obtaining a [X509 certificate](https://en.wikipedia.org/wiki/X.509) for Transport Layer Security was a synonym for relatively high costs and for complex procedures.
 
 In April 2016, a non-profit certificate authority, [Let's Encrypt](https://en.wikipedia.org/wiki/Let%27s_Encrypt), 
-run by [Internet Security Research Group](https://en.wikipedia.org/wiki/Internet_Security_Research_Group) (ISRG), started to provide X.509 TLS certificates at no charge.
+run by the [Internet Security Research Group](https://en.wikipedia.org/wiki/Internet_Security_Research_Group) (ISRG), started to provide X.509 TLS certificates at no charge.
 
 The certificates are valid for 90 days, during which renewal can take place at any time. The offer is accompanied by an automated process designed to overcome manual creation, validation, signing, installation, and renewal of certificates for secure websites.
 
