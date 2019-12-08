@@ -39,7 +39,7 @@ Select countries which are allowed to access the diskstation (or countries which
 
 ![location-based-firewall](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/location-based-firewall.jpg)
 
-If you arrived here at the end of lesson 8, you have learned how to install and operate a performant and secure RadioLogicArchive base on the Orthanc ecosystem for medical imaging. In the next lesson you will learn how to [develop some plugins](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin) for your archive.
+If you arrive here at the end of lesson 8, you have learned how to install and operate a performant and secure RadioLogicArchive, based on the Orthanc ecosystem for medical imaging. In the next lesson you will learn how to [develop some plugins](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin) for your archive.
 
 ### Links
 * [How to Secure Your Synology NAS from Ransomware](https://www.howtogeek.com/435452/how-to-secure-your-synology-nas-from-ransomware/), by Josh Hendrickson
