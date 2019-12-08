@@ -16,7 +16,7 @@
 * 5 [Commit Docker Image](https://github.com/mbarnig/RadioLogic/wiki/Commit-Docker-Image)
 * 6 [Run Docker Container](https://github.com/mbarnig/RadioLogic/wiki/Run-Docker-Container)
 * 7 [Internet Access](https://github.com/mbarnig/RadioLogic/wiki/Internet-Access)
-* 8 [Security & SSL](https://github.com/mbarnig/RadioLogic/wiki/Security-&-SSL)
+* 8 [Security & TLS](https://github.com/mbarnig/RadioLogic/wiki/Security-&-TLS)
 
 ### Clinical Cases
 * [Clinical Cases Overview](https://github.com/mbarnig/RadioLogic/wiki/Clinical-Cases-Overview)
