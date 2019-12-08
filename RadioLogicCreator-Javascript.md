@@ -17,7 +17,7 @@ The file jquery-1.11.1.min.js is a minimized system file provided by [jQuery](ht
 
 The [radiologiccreator.js](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/js/radiologiccreator.js) is located in the folder */RadioLogicCreator/WebApplication/js/*.
 
-The Javascript code is divided in the following sections:
+The Javascript code is divided in the following parts:
 
 * Initilization & Navigation
 * Observation picture functions
@@ -90,6 +90,6 @@ The Javascript code is divided in the following sections:
 
 * function UserException(message) 
 
-The code has been tested with [jshint esversion: 8](https://jshint.com).
+The code has been tested with [jshint esversion: 8](https://jshint.com). The open-source code taken from other authors is marked with comments inside the script *radiologiccreator.js*. 
 
 
