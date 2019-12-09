@@ -9,11 +9,12 @@ When the RadioLogicArchive is run in `verbose` mode we should see the following 
 
 ![microplugin-logs](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/microplugin-logs.jpg)
 
-In the *All patients* webpage two  instances have been added with the same Patient-, Study- and Series-UID.
+In the **All patients** webpage two  instances have been added with the same Patient-, Study- and Series-UID.
 The first instance contains the original image, the second the down-scaled image. The following figures show 
 the related DICOM tags.
 
 ![original-echography](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/original-echography.jpg)
+
 ![scaled-echography](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/scaled-echography.jpg)
 
 ![microplugin-build](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/microplugin-build.jpg)
