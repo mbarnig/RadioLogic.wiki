@@ -19,4 +19,3 @@ the related DICOM tags.
 
 ![microplugin-build](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/microplugin-build.jpg)
 
-![clock-skew](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/clock-skew.jpg)
