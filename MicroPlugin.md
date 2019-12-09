@@ -17,5 +17,7 @@ the related DICOM tags.
 
 ![scaled-echography](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/scaled-echography.jpg)
 
+!!! work in progress ....
+
 ![microplugin-build](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/microplugin-build.jpg)
 
