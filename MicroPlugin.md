@@ -19,5 +19,7 @@ the related DICOM tags.
 
 !!! work in progress ....
 
+[echography](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/echography.jpg)
+
 ![microplugin-build](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/microplugin-build.jpg)
 
