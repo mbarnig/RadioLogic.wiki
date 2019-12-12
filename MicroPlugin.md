@@ -18,7 +18,7 @@ has been replaced with a large callback function
 
 `OrthancPluginErrorCode ScaleDicomImage()`   
 
-This callback function is called when a new instance has been stored. The function provides the data and the ID of this instance and writes it to a temporary folder:
+This callback function is called when a new instance has been stored. The function provides the data and ID of this instance and writes it to a temporary folder:
 
 `OrthancPluginErrorCode writeError = OrthancPluginWriteFile()`  
 
