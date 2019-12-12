@@ -1,4 +1,4 @@
-In the present tutorial lesson 10 we will develop our second Orthanc plugin for our RadioLogicArchive. The C++ code is contained in the file [MicroPlugin.cpp](https://github.com/mbarnig/RadioLogic/blob/master/OrthancPlugins/MicroPlugin/MicroPlugin.cpp), saved in the folder /OrthancPlugins/MicroPlugin/ in the present repository.
+In the present tutorial lesson 10 we will develop our second Orthanc plugin for our RadioLogicArchive. The C++ code is contained in the file [MicroPlugin.cpp](https://github.com/mbarnig/RadioLogic/blob/master/OrthancPlugins/MicroPlugin/MicroPlugin.cpp), saved in the folder */OrthancPlugins/MicroPlugin/* in the present repository.
 
 If we compare the code with the [NanoPlugin](https://github.com/mbarnig/RadioLogic/blob/master/OrthancPlugins/NanoPlugin/NanoPlugin.cpp) code we discover the following changes:
 
