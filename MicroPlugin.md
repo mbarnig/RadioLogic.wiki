@@ -77,7 +77,7 @@ In [lesson 9](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin) we learned 
 `rm -r GDCM-3.0.3-Linux-x86_64.tar.gz`  
 `chmod -R 777 GDCM-3.0.3-Linux-x86_64`  
 
-Meanwhile we know how to build a plugin inside a Docker container. The next figure shows that building the MicroPlugin is also success story.
+Meanwhile we know how to build a plugin inside a Docker container. The next figure shows that building the MicroPlugin is also a success story.
 
 ![microplugin-build](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/microplugin-build.jpg)
 
