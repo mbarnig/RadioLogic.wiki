@@ -52,7 +52,7 @@ To prevent the plugin from entering a loop, we check the origin of the callback 
 
 If the origin is the plugin, we stop the process and return the callback function.
 
-If we compare the CMakeLists.txt file and the Resources folder we don't find any changes, except the project name.
+If we compare the [CMakeLists.txt](https://github.com/mbarnig/RadioLogic/blob/master/OrthancPlugins/MicroPlugin/CMakeLists.txt) file and the [Resources folder](https://github.com/mbarnig/RadioLogic/tree/master/OrthancPlugins/MicroPlugin/Resources) we don't find any changes, except the project name.
 
 You probably wonder how the gdcmconv and dcmscale executables are popping up in the Docker container. Short answer: we must install them. Here comes the recipe: 
 
