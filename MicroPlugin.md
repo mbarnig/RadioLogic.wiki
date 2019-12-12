@@ -58,9 +58,9 @@ You probably wonder how the **gdcmconv** and **dcmscale** executables are poppin
 
 1. run a new development container
 
-In [lesson 9](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin) we learned how to create a development container. We use the same procedure for the MicroPlugin. The only difference is the run command because we must add two environment variables:
+In [lesson 9](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin) we learned how to create a development container. We use the same procedure for the MicroPlugin. The only difference is the run command, because we must add two environment variables:
 
-`docker container run -it --name PluginDevelopment -e LD_LIBRARY_PATH=/GDCM-3.0.3-Linux-x86_64/lib  -e DCMDICTPATH=/dcmtk-3.6.4-linux-x86_64-static/share/dcmtk/dicom.dic clean-snapshot /bin/bash
+`docker container run -it --name PluginDevelopment -e LD_LIBRARY_PATH=/GDCM-3.0.3-Linux-x86_64/lib  -e DCMDICTPATH=/dcmtk-3.6.4-linux-x86_64-static/share/dcmtk/dicom.dic clean-snapshot /bin/bash`     
    
 2. install DCMTK
 
