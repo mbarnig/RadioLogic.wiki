@@ -46,7 +46,7 @@ If an error (read, write, store, ...) happens during the process, the callback f
 
 If we compile this code, no issue will be raised, but if we run the code, the plugin will turn in an endless loop. When the modified instance is uploaded to the server, the `OnStoredInstanceCallback`is called again, and the whole scaling process is repeated. The image gets smaller and smaller and the process will probably stop once, due to a miscalculation.
 
-To prevent the plugin from entering a loop, we check the origin of the callback call with the statement
+To prevent the plugin from entering a loop, we check the origin of the callback call at the beginning of the function with the statement
 
 `if (OrthancPluginGetInstanceOrigin(context, instance) == OrthancPluginInstanceOrigin_Plugin) {return OrthancPluginErrorCode_Success;}`   
 
