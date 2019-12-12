@@ -77,14 +77,11 @@ In [lesson 9](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin) we learned 
 `rm -r GDCM-3.0.3-Linux-x86_64.tar.gz`  
 `chmod -R 777 GDCM-3.0.3-Linux-x86_64`  
 
+Meanwhile we know how to build a plugin inside a Docker container. The next figure shows that building the MicroPlugin is also success story.
 
+![microplugin-build](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/microplugin-build.jpg)
 
-
-
-
-
-
-The plugin scales a DICOM image to half-size when it is uploaded with a HTTP POST request. Here is the command to send a file to the archive:    
+We know also how to commit an image with the embedded **DCMTK** and **GDCM** libraries, how to copy the MiniPlugin into the plugins folder and how to run a new RadioLogicArchive container from this image. Feel free to go back to earlier lessons if you are not sure what to do. If the container is running, you can upload a DICOM instance with a HTTP POST request to scale the image to half-size. Here is the curl command to send a file to the archive:    
 
 `curl -u username:password -X POST https://<orthanc-ip-address:8042>/instances/ --data-binary @test.dcm`  
 
@@ -102,9 +99,8 @@ the related DICOM tags.
 
 ![scaled-echography](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/scaled-echography.jpg)
 
-!!! work in progress ....
+A preview displays the scaled image.
 
 ![echography](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/echography.jpg)
 
-![microplugin-build](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/microplugin-build.jpg)
-
+In the [next lesson](https://github.com/mbarnig/RadioLogic/wiki/MiniPlugin) we will add more complexity to the plugin which gets a promotion from `micro` to `mini`.  
