@@ -24,12 +24,14 @@ This callback function is called when a new instance has been stored. The functi
 
 The instance is decompressed with a system call to the `gdcmconv`executable of the GDCM library.
 
-`std::string gdcmconvCommand = "/GDCM-3.0.3-Linux-x86_64/bin/gdcmconv --raw /tmp/original.dcm /tmp/raw.dcm";`   
+`std::string gdcmconvCommand = "/GDCM-3.0.3-Linux-x86_64/bin/gdcmconv --raw /tmp/original.dcm /tmp/raw.dcm";`  
+ 
 `int dcmscaleStatus = system(dcmscaleCommand.c_str());`  
 
 In a next step the instance is downscaled with a system call to the `dcmscale` excutable of the DCMTK library.
 
 `std::string dcmscaleCommand = "/dcmtk-3.6.4-linux-x86_64-static/bin/dcmscale +Sxf 0.5 /tmp/raw.dcm /tmp/scaled.dcm";`  
+
 `int dcmscaleStatus = system(dcmscaleCommand.c_str());`  
 
 The modified instance is read from the temporary folder
