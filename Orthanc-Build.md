@@ -69,14 +69,16 @@ The Orthanc releases are [managed with tags and branches](https://book.mercurial
 
 To download and configure the latest version of the Orthanc source-code, run the following commands at root, line by line:
 
-`mkdir orthanc`     
-`cd orthanc`     
-`hg clone https://bitbucket.org/sjodogne/orthanc Orthanc`    
-`mkdir OrthancBuild`    
-`mkdir plugins`   
-`mkdir config`   
-`mkdir OrthancStore`    
-`mkdir serve-folders`  
+```sh   
+mkdir orthanc     
+cd orthanc     
+hg clone https://bitbucket.org/sjodogne/orthanc Orthanc    
+mkdir OrthancBuild    
+mkdir plugins   
+mkdir config   
+mkdir OrthancStore    
+mkdir serve-folders  
+```   
 
 I hope you have learned meanwhile some stuff to understand what happened above. We created and entered a folder *orthanc*, cloned the repository  with the Orthanc source code from BitBucket inside a new folder *Orthanc* and created four folders with the same name as the folders created in [lesson 3](https://github.com/mbarnig/RadioLogic/wiki/Union-File-System). It's not required to use the same names, but it's convenient when starting later a container with the --volume flags.
 
@@ -84,9 +86,11 @@ I hope you have learned meanwhile some stuff to understand what happened above. 
  
 To compile the latest version of Orthanc, run the following commands at root, line by line:
 
-`cd OrthancBuild`   
-`cmake -DSTATIC_BUILD=ON -DCMAKE_BUILD_TYPE=Release ../Orthanc`    
-`make` 
+```sh
+cd OrthancBuild   
+cmake -DSTATIC_BUILD=ON -DCMAKE_BUILD_TYPE=Release ../Orthanc   
+make 
+```  
 
 ![orthanc-cmake](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/build-cmake.png)
 
@@ -120,7 +124,9 @@ Let's take a closer look at the Orthanc executable. It has a size of 14,4 MBytes
 
 In the next step we will copy the *libServeFolders.so* file to the shared folder */radiologicarchive/plugins* in the Synology file-system with the `docker cp` command. To do this we must first exit the running container. This can be done with `Ctrl d`. The container confirms with an exit message. Then we run the command   
 
-`docker cp debian-container:/orthanc/OrthancBuild/libServeFolders.so.mainline /volume1/radiologicarchive/plugins/libServeFolders.so`  
+```sh
+docker cp debian-container:/orthanc/OrthancBuild/libServeFolders.so.mainline /volume1/radiologicarchive/plugins/libServeFolders.so  
+```  
 
 We use the file *libServeFolders.so.mainline* as source because the *libServeFolders.so* file is an alias. We can check with the Synology File Station that the file has been copied as expected into the */RadioLogicArchive/plugins* folder.
 
