@@ -108,7 +108,7 @@ Bottom up. We explore first the bottom of the CMake script. The last command *ad
 
 The preceding commands are a key sequence. The CMake script `OrthancFrameworkParameters.cmake` sets numerous parameters to default values, which are modified with set commands and applied with `OrthancFrameworkConfiguration.cmake`.    
 
-Before, the python script `SyncOrthancFolder.py` is run with the command `execute_process(COMMAND...)` and afterwards the framework is downloaded and enabled. The top commands are setting the name of the project, the versions and source of the framework and the version of the SDK.
+Before, the python script `SyncOrthancFolder.py` is run with the command `execute_process(COMMAND...)`, then the framework is downloaded and enabled. The top commands are setting the name of the project, the versions and source of the framework and the version of the SDK.
 
 The code and scripts are now ready and the reader hopefully understands what they are doing. Question: how to progress ? We must install the files inside our development environment and launch the build process.
 
