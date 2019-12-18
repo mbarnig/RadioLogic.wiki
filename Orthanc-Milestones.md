@@ -55,4 +55,4 @@ The milestones ot the Orthanc project are listed hereafter:
 
 The detailed list of all Orthanc software versions is available in the [NEWS file](https://bitbucket.org/sjodogne/orthanc/src/default/NEWS) on BitBucket. 
 
-The history of Orthanc was presented by Sébastien Jodogne at the OrthancCon 2019 : [Looking back through the palantír](https://www.orthanc-server.com/resources/orthanccon2019/Friday-PM-01-SebastienJodogne.pdf)
+The history of Orthanc was presented by Sébastien Jodogne at the OrthancCon 2019 : [Looking back through the palantír](https://www.orthanc-server.com/resources/orthanccon2019/Friday-PM-01-SebastienJodogne.pdf).
