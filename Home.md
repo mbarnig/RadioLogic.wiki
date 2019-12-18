@@ -7,16 +7,6 @@
 * [OFUR](https://github.com/mbarnig/RadioLogic/wiki/OFUR)
 * [OrthancPi & OrthancMac](https://github.com/mbarnig/RadioLogic/wiki/OrthancPi-&-OrthancMac)
 * [RadioLogicCreator for Mac](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-for-Mac)
-### RadioLogicArchive
-* [RadioLogicArchive Overview](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicArchive-Overview)
-* 1 [Docker Interface](https://github.com/mbarnig/RadioLogic/wiki/Docker-Interface)
-* 2 [Union File System](https://github.com/mbarnig/RadioLogic/wiki/Union-File-System)
-* 3 [Shared Data](https://github.com/mbarnig/RadioLogic/wiki/Shared-Data)
-* 4 [Orthanc Build](https://github.com/mbarnig/RadioLogic/wiki/Orthanc-Build)
-* 5 [Commit Docker Image](https://github.com/mbarnig/RadioLogic/wiki/Commit-Docker-Image)
-* 6 [Run Docker Container](https://github.com/mbarnig/RadioLogic/wiki/Run-Docker-Container)
-* 7 [Internet Access](https://github.com/mbarnig/RadioLogic/wiki/Internet-Access)
-* 8 [Security & TLS](https://github.com/mbarnig/RadioLogic/wiki/Security-&-TLS)
 
 ### Clinical Cases
 * [Clinical Cases Overview](https://github.com/mbarnig/RadioLogic/wiki/Clinical-Cases-Overview)
@@ -25,17 +15,6 @@
 * [DICOM template](https://github.com/mbarnig/RadioLogic/wiki/DICOM-Template)
 * [RadioLogic Clinical Cases](https://github.com/mbarnig/RadioLogic/wiki/RadioLogic-Clinical-Cases)
 * [Quizzes not related to health](https://github.com/mbarnig/RadioLogic/wiki/Quizzes-not-related-to-health)
-
-### RadioLogicCreator
-* [RadioLogicCreator Overview](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-Overview)
-* [Plugin.cpp](https://github.com/mbarnig/RadioLogic/wiki/Plugin.cpp)
-* [RadioLogicCreator.cpp](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator.cpp)
-* [RadioLogicTools.cpp](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicTools.cpp)
-* [RadioLogicCreator CmakeLists.txt](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-CMakeLists.txt)
-* [OrthancExlorer extension](https://github.com/mbarnig/RadioLogic/wiki/OrthancExplorer-extension)
-* [RadioLogicCreator HTML](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-HTML)
-* [RadioLogicCreator CSS](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-CSS)
-* [RadioLogicCreator Javascript](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-Javascript)
 
 ### RadioLogicTutor
 * [RadioLogicTutor Overview](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicTutor-Overview)
@@ -49,6 +28,28 @@
 * [Results](https://github.com/mbarnig/RadioLogic/wiki/Results)
 * [Help](https://github.com/mbarnig/RadioLogic/wiki/Help)
 
+### RadioLogicArchive
+* [RadioLogicArchive Overview](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicArchive-Overview)
+* 1 [Docker Interface](https://github.com/mbarnig/RadioLogic/wiki/Docker-Interface)
+* 2 [Union File System](https://github.com/mbarnig/RadioLogic/wiki/Union-File-System)
+* 3 [Shared Data](https://github.com/mbarnig/RadioLogic/wiki/Shared-Data)
+* 4 [Orthanc Build](https://github.com/mbarnig/RadioLogic/wiki/Orthanc-Build)
+* 5 [Commit Docker Image](https://github.com/mbarnig/RadioLogic/wiki/Commit-Docker-Image)
+* 6 [Run Docker Container](https://github.com/mbarnig/RadioLogic/wiki/Run-Docker-Container)
+* 7 [Internet Access](https://github.com/mbarnig/RadioLogic/wiki/Internet-Access)
+* 8 [Security & TLS](https://github.com/mbarnig/RadioLogic/wiki/Security-&-TLS)
+
+### RadioLogicCreator
+* [RadioLogicCreator Overview](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-Overview)
+* [Plugin.cpp](https://github.com/mbarnig/RadioLogic/wiki/Plugin.cpp)
+* [RadioLogicCreator.cpp](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator.cpp)
+* [RadioLogicTools.cpp](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicTools.cpp)
+* [RadioLogicCreator CmakeLists.txt](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-CMakeLists.txt)
+* [OrthancExlorer extension](https://github.com/mbarnig/RadioLogic/wiki/OrthancExplorer-extension)
+* [RadioLogicCreator HTML](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-HTML)
+* [RadioLogicCreator CSS](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-CSS)
+* [RadioLogicCreator Javascript](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-Javascript)
+
 ### Orthanc Plugin Development
 * Technical Background
 * 9 [NanoPlugin](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin)
@@ -58,9 +59,5 @@
 * 13 MultiStepsJobPlugin
 
 ### Development Tools 
-* Docker Hub
-* GitHub Repository
-* Synology Diskstation
-* Valgrind
 
 ### Bibliography
