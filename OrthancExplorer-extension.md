@@ -18,6 +18,7 @@ $('#patient').live('pagebeforecreate', function() {
     }   
   });   
 });  
+```   
 
 ![clinical-case-button](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/clinical-case-button.jpg)
 
