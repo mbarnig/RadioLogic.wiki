@@ -42,7 +42,7 @@
 * [Login & Logout](https://github.com/mbarnig/RadioLogic/wiki/Login-&-Logout)
 * [About & Settings](https://github.com/mbarnig/RadioLogic/wiki/About-&-Settings)
 * [Cases](https://github.com/mbarnig/RadioLogic/wiki/Cases)
-* [Observations](https://github.com/mbarnig/RadioLogic/wiki/Observations)
+* [Observation](https://github.com/mbarnig/RadioLogic/wiki/Observation)
 * [Images](https://github.com/mbarnig/RadioLogic/wiki/Images)
 * [Diagnosis](https://github.com/mbarnig/RadioLogic/wiki/Diagnosis)
 * [Answer](https://github.com/mbarnig/RadioLogic/wiki/Answer)
