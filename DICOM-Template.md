@@ -18,10 +18,7 @@ If we inspect the metadata of the Observation DICOM file we see the private tags
 To display the private tags correctly in Orthanc, we must add the tags to the DICOM dictionary. This is done with the configuration file [radiologic-dictionary.json](). Here is the content:
 
 ```json
-{    
-  /**    
-   * The following entries in the DICOM dictionary allow to display the private RadioLogic tags in Orthanc with the correct names and values    
-   **/   
+{      
 "Dictionary" : {    
       "4321,1010" : [ "LO", "PossibleDiagnosis0", 1, 1, "RadioLogic" ],    
       "4321,1011" : [ "LO", "PossibleDiagnosis1", 1, 1, "RadioLogic" ],    
@@ -35,7 +32,7 @@ To display the private tags correctly in Orthanc, we must add the tags to the DI
       "4321,1019" : [ "LO", "PossibleDiagnosis9", 1, 1, "RadioLogic" ],    
       "4321,1020" : [ "LO", "CorrectDiagnosis",   1, 1, "RadioLogic" ]     
       "4321,1021" : [ "LO", "ScrambleKey",        1, 1, "RadioLogic" ],    
-      "4321,1022" : [ "LO", "ClinicalCaseAuthor", 1, 1, "RadioLogic"           
+      "4321,1022" : [ "LO", "ClinicalCaseAuthor", 1, 1, "RadioLogic" ]          
   }    
 }  
 ```    
