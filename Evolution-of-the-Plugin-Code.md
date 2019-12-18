@@ -19,6 +19,7 @@ There a three ways to develop an Orthanc plugin with the Orthanc SDK:
 
 #### CMakeLists.txt
 
+
 ```cmake 
 cmake_minimum_required(VERSION 2.8)   
 project(Plugin1)   
@@ -27,7 +28,9 @@ include(${SAMPLES_ROOT}/Common/OrthancPlugins.cmake)
 add_library(Plugin1 SHARED Plugin1.cpp)   
 ```   
 
+
 #### Plugin1.cpp
+
 
 ```cpp
 #include <orthanc/OrthancCPlugin.h>  
@@ -55,6 +58,7 @@ extern "C"
 } 
 ```   
 
+
 ### Building (static linking)
 
 1. Clone the Orthanc repository from BitBucket on your Linux development system     
@@ -67,6 +71,7 @@ cd Build
 cmake -DSTATIC_BUILD=ON -DCMAKE_BUILD_TYPE=Release ../    
 make 
 ```   
+
 
 ### Results
 
@@ -84,6 +89,7 @@ The OrthancPluginCppWrapper includes the OrthancCPlugin code. The wrapper uses t
 ### Minimal Code for a plugin
 
 #### CMakeLists.txt
+
 
 ```cmake
 cmake_minimum_required(VERSION 2.8)    
@@ -105,7 +111,9 @@ add_library(Plugin2 SHARED
 add_definitions(-DHAS_ORTHANC_EXCEPTION=0) 
 ```    
 
+
 #### Plugin2.cpp 
+
 
 ```cpp
 #include "../Samples/Common/OrthancPluginCppWrapper.h"    
@@ -132,6 +140,7 @@ extern "C"
 }   
 ```   
 
+
 Compare the above scripts with those of Plugin1 to see the differences. The main changes are related to the use of :   
 
 * OrthancPlugins::SetGlobalContext(context)
@@ -144,12 +153,14 @@ Compare the above scripts with those of Plugin1 to see the differences. The main
 2. Add the [Plugin2](https://www.web3.lu/downloads/Plugin2.zip) folder inside the *Orthanc/Plugins/Samples/* folder
 3. Run the following commands inside the folder Plugin2   
 
+
 ```sh   
 mkdir Build     
 cd Build    
 cmake -DSTATIC_BUILD=ON -DCMAKE_BUILD_TYPE=Release ../  
 make 
 ```   
+
 
 ### Results
 
@@ -170,6 +181,7 @@ make
 This maintenance script loads the latest version of the Orthanc source code into the Build folder. The script is executed by the `execute-process` command in the following CMakeLists.txt.
 
 #### CMakeLists.txt
+
 
 ```cmake
 cmake_minimum_required(VERSION 2.8)     
@@ -209,7 +221,9 @@ add_library(Plugin3 SHARED
 )    
 ```  
 
+
 #### PluginTest3.cpp 
+
 
 ```cpp    
 #include <Plugins/Samples/Common/OrthancPluginCppWrapper.h>    
@@ -241,6 +255,7 @@ extern "C"
 }  
 ```   
 
+
 If you compare the above scripts with those of Plugin2 you see the following main changes:    
 
 * inclusion of Orthanc Core files
@@ -250,11 +265,14 @@ If you compare the above scripts with those of Plugin2 you see the following mai
 1. Add the [Plugin3](https://www.web3.lu/downloads/PluginTest3a.zip) folder anywhere in your Docker development container
 2. Run the following commands inside the folder Plugin3  
 
+
 ```sh   
 mkdir Build     
 cd Build    
 cmake -DSTATIC_BUILD=ON -DCMAKE_BUILD_TYPE=Release ../   
 make 
+```   
+
 
 ### Results
 
