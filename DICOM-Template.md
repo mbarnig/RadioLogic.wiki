@@ -30,7 +30,7 @@ To display the private tags correctly in Orthanc, we must add the tags to the DI
       "4321,1017" : [ "LO", "PossibleDiagnosis7", 1, 1, "RadioLogic" ],    
       "4321,1018" : [ "LO", "PossibleDiagnosis8", 1, 1, "RadioLogic" ],    
       "4321,1019" : [ "LO", "PossibleDiagnosis9", 1, 1, "RadioLogic" ],    
-      "4321,1020" : [ "LO", "CorrectDiagnosis",   1, 1, "RadioLogic" ]     
+      "4321,1020" : [ "LO", "CorrectDiagnosis",   1, 1, "RadioLogic" ],    
       "4321,1021" : [ "LO", "ScrambleKey",        1, 1, "RadioLogic" ],    
       "4321,1022" : [ "LO", "ClinicalCaseAuthor", 1, 1, "RadioLogic" ]          
   }    
