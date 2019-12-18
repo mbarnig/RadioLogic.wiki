@@ -14,15 +14,17 @@ Why is the resulting image so large? The reason is that it contains all the libr
 
 We go back to our  stopped **debian-container** and try to delete the whole *Orthanc* directory with the source code and all the libraries and build files in the *OrthancBuild* directory. As we copied already the *libServeFolders* plugin, we only need to keep the *Orthanc* executable. To clean the image, we restart the debian container, move the executable to the */orthanc* folder and delete the rest. Here are the related commands to enter line by line:
 
-`docker restart debian-container`    
-`docker attach debian-container`     
-`cd /orthanc`         
-`rm -r Orthanc`   
-`cd OrthancBuild`    
-`cp Orthanc /orthanc/Orthanc`   
-`cd ..`    
-`rm -r OrthancBuild`    
-`Ctrl d`  
+```sh
+docker restart debian-container   
+docker attach debian-container     
+cd /orthanc         
+rm -r Orthan   
+cd OrthancBuild    
+cp Orthanc /orthanc/Orthanc   
+cd ..    
+rm -r OrthancBuild    
+Ctrl d  
+```    
 
 We commit the cleaned container to a new image with the command  
 
@@ -32,7 +34,7 @@ We commit the cleaned container to a new image with the command
 
 By inspecting the size of the new image we see that it has been reduced to 1.26 GBbyte, which is still excessive. We will keep the **clean-snapshot** Docker image to recreate later the development environment to do other buildings or to compile plugins, for example the RadioLogicCreator plugin. To delete the first image that is no longer needed, we enter the command    
 
-`docker rmi clean-snapshot`
+`docker rmi dev-snapshot`
 
 We will now try to remove all the development tools installed in [lesson 5](https://github.com/mbarnig/RadioLogic/wiki/Orthanc-Build/) with their dependencies. In a last step we will delete the cache and clean the remaining space.
 
@@ -64,10 +66,12 @@ The opposite commands to **apt-get install** are **apt-get remove** and **apt-ge
 
 followed by the commands, line by line
 
-`apt-get autoremove`  
-`apt-get clean`  
-`rm -rf /var/lib/apt/lists/*`  
-`Ctrl d`  
+```sh    
+apt-get autoremove  
+apt-get clean  
+rm -rf /var/lib/apt/lists/*  
+Ctrl d 
+```    
 
 With **autoremove** we delete all the additional dependencies that have been automatically installed by the libraries listed in the purge command.
 
