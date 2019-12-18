@@ -2,4 +2,4 @@ The main settings are related to the location of the DICOM archive hosting the c
 
 ![settings](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/settings.jpg)
 
-[about](https://github.com/mbarnig/RadioLogic/wiki/about) <- go to -> [cases](https://github.com/mbarnig/RadioLogic/wiki/cases)
+[about](https://github.com/mbarnig/RadioLogic/wiki/About) <- go to -> [cases](https://github.com/mbarnig/RadioLogic/wiki/Cases)
