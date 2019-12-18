@@ -10,8 +10,8 @@ The ten modules are :
 6. [Images](https://github.com/mbarnig/RadioLogic/wiki/Images)
 7. [Diagnosis](https://github.com/mbarnig/RadioLogic/wiki/Diagnosis)
 8. [Cases](https://github.com/mbarnig/RadioLogic/wiki/Answer)
-9. [Results](https://github.com/mbarnig/RadioLogic/wiki/Results)
-10.[Help](https://github.com/mbarnig/RadioLogic/wiki/Help)
+9. [Results](https://github.com/mbarnig/RadioLogic/wiki/Results) 
+10. [Help](https://github.com/mbarnig/RadioLogic/wiki/Help)
 
 The RadioLogicTutor uses the [jQuery Mobile framework](https://jquerymobile.com) to display the content.
 
