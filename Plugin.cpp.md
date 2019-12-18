@@ -12,15 +12,17 @@ The C++ code is segmented in three files:
 
 The Plugin.cpp file is located in the folder [/RadioLogicCreator/Plugin/](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/Plugin/Plugin.cpp). The following files are included:
 
-`#include <string>`   
-`#include <stdlib.h>`   
-`#include <EmbeddedResources.h>`    
-`#include <Core/Toolbox.h>`    
-`#include <Core/Logging.h>`    
-`#include <Plugins/Samples/Common/OrthancPluginCppWrapper.h>`    
-`#include <orthanc/OrthancCPlugin.h>`   
-`#include "RadioLogicTools.h"`    
-`#include "RadioLogicCreator.h"`    
+```cpp   
+#include <string>   
+#include <stdlib.h>   
+#include <EmbeddedResources.h>    
+#include <Core/Toolbox.h>    
+#include <Core/Logging.h>    
+#include <Plugins/Samples/Common/OrthancPluginCppWrapper.h>    
+#include <orthanc/OrthancCPlugin.h>   
+#include "RadioLogicTools.h"    
+#include "RadioLogicCreator.h"
+```        
 
 The plugin code contains the extern "C" section of the Orthanc SDK which is explained in [lesson 9](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin) of our small tutorial. 
 
@@ -34,9 +36,11 @@ The CallbackStartJob() function is called with a HTTP POST request to the [Radio
 ### Job Unserializer()
 The plugin code contains another function 
 
-`OrthancPluginJob* Unserializer(const char* jobType, const char* serialized) {`      
-`...`      
-`}`      
+```cpp   
+OrthancPluginJob* Unserializer(const char* jobType, const char* serialized) {      
+...      
+}  
+```       
 
 which is currently disabled. 
 
