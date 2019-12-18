@@ -2,4 +2,4 @@ The first module allows the user to login or logout to the web application. At t
 
 ![login/logout](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/login.jpg)
 
-[overview](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicTutor-Overview) <- go to -> [about](https://github.com/mbarnig/RadioLogic/wiki/About)
+[Overview](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicTutor-Overview) <- go to -> [About](https://github.com/mbarnig/RadioLogic/wiki/About)
