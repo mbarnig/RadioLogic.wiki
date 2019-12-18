@@ -7,11 +7,11 @@ The *config* folder should contain 3 files:
 * [radiologic-dictionary.json](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/config/radiologic-dictionary.json)
 * [radiologic-metadata.json](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/config/radiologic-metadata.json)  
 
-![red-syntax-json](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/red-syntax-json.jpg)
-
 The red syntax highlighting of the displayed code signals that [comments in JSON are not supported](https://stackoverflow.com/questions/244777/can-comments-be-used-in-json) and that the code is not valid JSON. The comments are added to help users with the configuration. (see thread [Orthanc Json contains comment](https://groups.google.com/forum/#!searchin/orthanc-users/configuration$20comments%7Csort:date/orthanc-users/_w0f4xd_X00/-wxOOpAbAQAJ) in the Orthanc fuser forum)  
 
-These files are included in the current repository in the folder */RadioLogicArchive/config*. If your platform is different from a Synology diskstation, you must eventually adapt the file *radiologicarchive.json* to your specific requirements. To upload these files to the diskstation you must first download the current repository to your computer, extract the files from the zip archive and use the File Station to upload the files in the related folder.
+![red-syntax-json](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/red-syntax-json.jpg)
+
+The files are included in the current repository in the folder */RadioLogicArchive/config*. If your platform is different from a Synology diskstation, you must eventually adapt the file *radiologicarchive.json* to your specific requirements. To upload these files to the diskstation you must first download the current repository to your computer, extract the files from the zip archive and use the File Station to upload the files in the related folder.
 
 ![file-upload](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/file-upload.jpg)
 
