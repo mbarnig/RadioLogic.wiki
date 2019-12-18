@@ -2,4 +2,4 @@ The module Cases provides an interface to select an available session, to list t
 
 ![cases](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/cases.jpg)
 
-[settings](https://github.com/mbarnig/RadioLogic/wiki/settings) <- go to -> [observation](https://github.com/mbarnig/RadioLogic/wiki/observation)
+[Settings](https://github.com/mbarnig/RadioLogic/wiki/Settings) <- go to -> [Observation](https://github.com/mbarnig/RadioLogic/wiki/Observation)
