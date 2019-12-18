@@ -10,42 +10,44 @@ The main component is the C++ program. The code is contained in the file [NanoPl
 
 If you prefer paper-based-learning, instead of screen-based-learning, the code is copied below to facilitate the impression of the present lesson:     
 
-`#include <Plugins/Samples/Common/OrthancPluginCppWrapper.h>`      
-`#include <Core/SystemToolbox.h>`   
-`#include <Core/Toolbox.h>`   
-`#include <Core/Logging.h>`    
-`#include <string>`   
+```cpp
+#include <Plugins/Samples/Common/OrthancPluginCppWrapper.h>      
+#include <Core/SystemToolbox.h>   
+#include <Core/Toolbox.h>   
+#include <Core/Logging.h>    
+#include <string>   
 
-`void Moien(OrthancPluginRestOutput* output,`    
-`  const char* url, const OrthancPluginHttpRequest* request) {`    
-`  OrthancPluginContext* context = OrthancPlugins::GetGlobalContext();`    
-`  std::string HtmlCode = "<html>\n<head>\n<title>NanoPlugin</title>\n</head>\n<body>\n<h2>Moien Orthanc</h2>\n</body>\n</html>\n";`    
-`  OrthancPluginAnswerBuffer(context, output, HtmlCode.c_str(), HtmlCode.length(), "text/html");`    
-`}`   
+void Moien(OrthancPluginRestOutput* output,    
+  const char* url, const OrthancPluginHttpRequest* request) {    
+  OrthancPluginContext* context = OrthancPlugins::GetGlobalContext();    
+  std::string HtmlCode = "<html>\n<head>\n<title>NanoPlugin</title>\n</head>\n<body>\n<h2>Moien Orthanc</h2>\n</body>\n</html>\n";    
+  OrthancPluginAnswerBuffer(context, output, HtmlCode.c_str(), HtmlCode.length(), "text/html");    
+}   
 
-`extern "C"`    
-`{`    
-`  ORTHANC_PLUGINS_API int32_t OrthancPluginInitialize(OrthancPluginContext* context)`     
-`  {`    
-`    Orthanc::Logging::Initialize(context);`    
-`    OrthancPlugins::SetGlobalContext(context);`   
-`    OrthancPluginSetDescription(context, "Orthanc Plugin Test with Framework; do HTTP GET call to <RadioLogicArchive IP>/moien");`   
-`    OrthancPlugins::RegisterRestCallback<Moien>("/moien", true);`    
-`    return 0;`   
-`  }`    
-`  ORTHANC_PLUGINS_API void OrthancPluginFinalize()`    
-`  {`   
-`    LOG(INFO) << "NanoPlugin is finalizing";`   
-`  }`    
-`  ORTHANC_PLUGINS_API const char* OrthancPluginGetName()`    
-`  {`    
-`    return "NanoPlugin";`    
-`  }`     
-`  ORTHANC_PLUGINS_API const char* OrthancPluginGetVersion()`    
-`  {`    
-`    return "1.0.0";`    
-`  }`    
-`}`   
+extern "C"    
+{    
+  ORTHANC_PLUGINS_API int32_t OrthancPluginInitialize(OrthancPluginContext* context)     
+  {    
+    Orthanc::Logging::Initialize(context);    
+    OrthancPlugins::SetGlobalContext(context);   
+    OrthancPluginSetDescription(context, "Orthanc Plugin Test with Framework; do HTTP GET call to <RadioLogicArchive IP>/moien");   
+    OrthancPlugins::RegisterRestCallback<Moien>("/moien", true);    
+    return 0;   
+  }    
+  ORTHANC_PLUGINS_API void OrthancPluginFinalize()    
+  {   
+    LOG(INFO) << "NanoPlugin is finalizing";   
+  }    
+  ORTHANC_PLUGINS_API const char* OrthancPluginGetName()    
+  {    
+    return "NanoPlugin";    
+  }     
+  ORTHANC_PLUGINS_API const char* OrthancPluginGetVersion()    
+  {    
+    return "1.0.0";    
+  }    
+}   
+```
 
 Let's first explore the extern "C" section of the [Orthanc SDK](https://sdk.orthanc-server.com/) which exposes 4 public functions: 
 
@@ -64,41 +66,43 @@ To build the plugin we need a second file which is part of the Orthanc source co
 
 A third file, called [CMakeLists.txt](https://github.com/mbarnig/RadioLogic/blob/master/OrthancPlugins/NanoPlugin/CMakeLists.txt), is part of [CMake](https://cmake.org/), an open-source, cross-platform family of tools designed to build, test and package software. This file provides instructions to the compiler and linker of the development system how to assemble all the source code and how to build the plugin. For convenience the CMakeLists.txt file is also copied hereafter:    
 
-`cmake_minimum_required(VERSION 2.8)`    
-`project(NanoPlugin)`    
-`set(ORTHANC_FRAMEWORK_VERSION "mainline")`   
-`set(ORTHANC_FRAMEWORK_SOURCE "hg" CACHE STRING "Source of the Orthanc source code (can be hg, archive, web or path")`    
-`set(USE_SYSTEM_ORTHANC_SDK ON CACHE BOOL "Use the system version of the Orthanc plugin SDK")`   
-`execute_process(`  
-`  COMMAND`    
-`  /usr/bin/python ${CMAKE_SOURCE_DIR}/Resources/SyncOrthancFolder.py`    
-`)`    
-`include(${CMAKE_SOURCE_DIR}/Resources/Orthanc/DownloadOrthancFramework.cmake)`    
-`set(ORTHANC_FRAMEWORK_PLUGIN ON)`   
-`include(${ORTHANC_ROOT}/Resources/CMake/OrthancFrameworkParameters.cmake)`    
-`set(ENABLE_LOCALE ON)`    
-`set(ENABLE_MODULE_IMAGES OFF CACHE INTERNAL "Enable module for image processing")`   
-`set(ENABLE_MODULE_JOBS OFF CACHE INTERNAL "Enable module for jobs")`   
-`set(ENABLE_MODULE_DICOM OFF CACHE INTERNAL "Enable module for DICOM handling")`   
-`include(${ORTHANC_ROOT}/Resources/CMake/OrthancFrameworkConfiguration.cmake)`   
-`include_directories(`   
-`${ORTHANC_ROOT}`   
-`${ORTHANC_ROOT}/Core`     
-`${ORTHANC_ROOT}/Plugins/Include`   
-`)`    
-`add_definitions(`    
-`  -DHAS_ORTHANC_EXCEPTION=1`    
-`  -DORTHANC_ENABLE_LOGGING_PLUGIN=1`    
-`)`    
-`set(CORE_SOURCES`   
-`  ${ORTHANC_ROOT}/Plugins/Samples/Common/OrthancPluginCppWrapper.cpp`    
-`  ${ORTHANC_CORE_SOURCES}`   
-`)`    
-`add_library(NanoPlugin SHARED`    
-`  ${CORE_SOURCES}`   
-`  ${CMAKE_SOURCE_DIR}/NanoPlugin.cpp`    
-`  ${AUTOGENERATED_SOURCES}`   
-`)`    
+```cmake    
+cmake_minimum_required(VERSION 2.8)    
+project(NanoPlugin)    
+set(ORTHANC_FRAMEWORK_VERSION "mainline")   
+set(ORTHANC_FRAMEWORK_SOURCE "hg" CACHE STRING "Source of the Orthanc source code (can be hg, archive, web or path")    
+set(USE_SYSTEM_ORTHANC_SDK ON CACHE BOOL "Use the system version of the Orthanc plugin SDK")   
+execute_process(  
+  COMMAND    
+  /usr/bin/python ${CMAKE_SOURCE_DIR}/Resources/SyncOrthancFolder.py    
+)    
+include(${CMAKE_SOURCE_DIR}/Resources/Orthanc/DownloadOrthancFramework.cmake)    
+set(ORTHANC_FRAMEWORK_PLUGIN ON)   
+include(${ORTHANC_ROOT}/Resources/CMake/OrthancFrameworkParameters.cmake)   
+set(ENABLE_LOCALE ON)    
+set(ENABLE_MODULE_IMAGES OFF CACHE INTERNAL "Enable module for image processing")   
+set(ENABLE_MODULE_JOBS OFF CACHE INTERNAL "Enable module for jobs")   
+set(ENABLE_MODULE_DICOM OFF CACHE INTERNAL "Enable module for DICOM handling")   
+include(${ORTHANC_ROOT}/Resources/CMake/OrthancFrameworkConfiguration.cmake)   
+include_directories(   
+${ORTHANC_ROOT}   
+${ORTHANC_ROOT}/Core     
+${ORTHANC_ROOT}/Plugins/Include   
+)    
+add_definitions(    
+  -DHAS_ORTHANC_EXCEPTION=1    
+  -DORTHANC_ENABLE_LOGGING_PLUGIN=1    
+)    
+set(CORE_SOURCES   
+  ${ORTHANC_ROOT}/Plugins/Samples/Common/OrthancPluginCppWrapper.cpp    
+  ${ORTHANC_CORE_SOURCES}   
+)    
+add_library(NanoPlugin SHARED    
+  ${CORE_SOURCES}   
+  ${CMAKE_SOURCE_DIR}/NanoPlugin.cpp    
+  ${AUTOGENERATED_SOURCES}   
+)  
+```    
 
 Bottom up. We explore first the bottom of the CMake script. The last command *add_library* specifies to build a library with the name *NanoPlugin* and to share three sources. Among them the *CORE_SOURCES* which are defined in the second-last-command. Going up step by step to top we see that two definition have been added and three directories have been included into the build.
 
@@ -124,23 +128,29 @@ The lazy readers who used the development image from the DockerHub must replace 
 
 We create a new directory at container root with the command     
 
-`mkdir PluginDevelopment`    
-`cd PluginDevelopment`   
+```sh
+mkdir PluginDevelopment    
+cd PluginDevelopment
+```      
 
 In [lesson 3](https://github.com/mbarnig/RadioLogic/wiki/Shared-Data) you learned how to share data between the host and the container. Try to install the folder [NanoPlugin](https://github.com/mbarnig/RadioLogic/tree/master/OrthancPlugins/NanoPlugin) inside the new created directory. If the installation fails, you can use an emergency solution and get the files from the website [web3.lu](https://www.web3.lu) with the commands, line per line     
 
-`wget https://www.web3.lu/downloads/NanoPlugin.zip`     
-`unzip NanoPlugin.zip`   
-`rm NanoPlugin.zip`    
-`cd NanoPlugin`  
+```sh
+wget https://www.web3.lu/downloads/NanoPlugin.zip     
+unzip NanoPlugin.zip   
+rm NanoPlugin.zip    
+cd NanoPlugin  
+```   
 
 In [lesson 4](https://github.com/mbarnig/RadioLogic/wiki/Orthanc-Build) you learned how build Orthanc with make.
 Building a plugin is similar. Here are the steps:    
 
-`mkdir Build`  
-`cd Build`   
-`cmake -DSTATIC_BUILD=ON -DCMAKE_BUILD_TYPE=Release ../`   
-`make`    
+```sh
+mkdir Build  
+cd Build   
+cmake -DSTATIC_BUILD=ON -DCMAKE_BUILD_TYPE=Release ../   
+make  
+```    
 
 And the result is ?
 
