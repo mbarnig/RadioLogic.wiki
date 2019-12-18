@@ -8,7 +8,9 @@ The regular readers don't need to download the **radiologicarchive Docker image*
 
 To start a container as RadioLogicArchive in interactive verbose mode, run the following command:   
 
-`docker container run -it -p 8042:8042 -p 4242:4242 --name RadioLogicArchive -v /volume1/radiologicarchive/config:/orthanc/config -v /volume1/radiologicarchive/plugins:/orthanc/plugins -v /volume1/radiologicarchive/OrthancStorage:/orthanc/OrthancStorage -v /volume1/radiologicarchive/serve-folders:/orthanc/serve-folders radiologicarchive /orthanc/Orthanc --verbose /orthanc/config/`  
+```sh    
+docker container run -it -p 8042:8042 -p 4242:4242 --name RadioLogicArchive -v /volume1/radiologicarchive/config:/orthanc/config -v /volume1/radiologicarchive/plugins:/orthanc/plugins -v /volume1/radiologicarchive/OrthancStorage:/orthanc/OrthancStorage -v /volume1/radiologicarchive/serve-folders:/orthanc/serve-folders radiologicarchive /orthanc/Orthanc --verbose /orthanc/config/ 
+```     
 
 ![container-run](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/container-run.jpg)
 
