@@ -5,7 +5,7 @@ The [radiologiccreator.html](https://github.com/mbarnig/RadioLogic/blob/master/R
 * jquery-1.11.1.min.js
 * jquery.mobile-1.4.5.min.js
 * jquery.mobile.simpledialog2.js
-* radiologiccreator.js
+* [radiologiccreator.js](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/js/radiologiccreator.js)
 
 All four files are located in the folder */RadioLogicCreator/WebApplication/js/*.
 
