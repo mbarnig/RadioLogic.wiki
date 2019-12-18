@@ -160,7 +160,9 @@ Yuppy! Everything worked as expected.
 
 Now we stop the container with `Ctrl c` and copy the plugin library into the shared plugins folder of the RadioLogicArchive container with the single command  (one line)   
 
-`docker cp RadioLogicDevelopment:/PluginDevelopment/NanoPlugin/Build/libNanoPlugin.so /volume1/radiologicarchive/plugins/libNanoPlugin.so`  
+```sh
+docker cp RadioLogicDevelopment:/PluginDevelopment/NanoPlugin/Build/libNanoPlugin.so /volume1/radiologicarchive/plugins/libNanoPlugin.so
+```      
 
 If the RadioLogicArchive is still running, we stop the container   
 
