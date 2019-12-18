@@ -107,28 +107,30 @@ add_definitions(-DHAS_ORTHANC_EXCEPTION=0)
 
 #### Plugin2.cpp 
 
-`#include "../Samples/Common/OrthancPluginCppWrapper.h"`    
-`#include <string>`     
-`void Hello2(OrthancPluginRestOutput* output,`     
-`  const char* url, const OrthancPluginHttpRequest* request) {`    
-`  OrthancPluginContext* context = OrthancPlugins::GetGlobalContext();`    
-`  std::string HtmlCode = "<html>\n<head>\n<title>Plugin2</title>\n</head>\n<body>\n<h2>Hello2 Orthanc</h2>\n</body>\n</html>\n";`     
-`  OrthancPluginAnswerBuffer(context, output, HtmlCode.c_str(), HtmlCode.length(), "text/html"); }`    
+```cpp
+#include "../Samples/Common/OrthancPluginCppWrapper.h"    
+#include <string>     
+void Hello2(OrthancPluginRestOutput* output,     
+  const char* url, const OrthancPluginHttpRequest* request) {    
+  OrthancPluginContext* context = OrthancPlugins::GetGlobalContext();    
+  std::string HtmlCode = "<html>\n<head>\n<title>Plugin2</title>\n</head>\n<body>\n<h2>Hello2 Orthanc</h2>\n</body>\n</html>\n";     
+OrthancPluginAnswerBuffer(context, output, HtmlCode.c_str(), HtmlCode.length(), "text/html");     
 
-`extern "C"`   
-`{`    
-`  ORTHANC_PLUGINS_API int32_t OrthancPluginInitialize(OrthancPluginContext* context) {`    
-`    OrthancPlugins::SetGlobalContext(context);`    
-`    OrthancPluginSetDescription(context, "Orthanc Plugin Test with SDK OrthancPluginCppWrapper.h");`   
-`    OrthancPlugins::RegisterRestCallback<Hello2>("/hello2", true);`    
-`    return 0; }`    
-`  ORTHANC_PLUGINS_API void OrthancPluginFinalize() {`    
-`     OrthancPlugins::LogInfo("Plugin2 is finalizing"); }`    
-`  ORTHANC_PLUGINS_API const char* OrthancPluginGetName() {`   
-`    return "Plugin2"; }`    
-`  ORTHANC_PLUGINS_API const char* OrthancPluginGetVersion() {`    
-`    return "1.0.0"; }`  
-`}`    
+extern "C"   
+{    
+  ORTHANC_PLUGINS_API int32_t OrthancPluginInitialize(OrthancPluginContext* context) {    
+    OrthancPlugins::SetGlobalContext(context);    
+    OrthancPluginSetDescription(context, "Orthanc Plugin Test with SDK OrthancPluginCppWrapper.h");   
+    OrthancPlugins::RegisterRestCallback<Hello2>("/hello2", true);    
+    return 0; }    
+  ORTHANC_PLUGINS_API void OrthancPluginFinalize() {    
+     OrthancPlugins::LogInfo("Plugin2 is finalizing"); }    
+  ORTHANC_PLUGINS_API const char* OrthancPluginGetName() {   
+    return "Plugin2"; }    
+  ORTHANC_PLUGINS_API const char* OrthancPluginGetVersion() {    
+    return "1.0.0"; }  
+}   
+```   
 
 Compare the above scripts with those of Plugin1 to see the differences. The main changes are related to the use of :   
 
@@ -140,11 +142,14 @@ Compare the above scripts with those of Plugin1 to see the differences. The main
 
 1. Clone the Orthanc repository from BitBucket on your Linux development system
 2. Add the [Plugin2](https://www.web3.lu/downloads/Plugin2.zip) folder inside the *Orthanc/Plugins/Samples/* folder
-3. Run the following commands inside the folder Plugin2    
-`mkdir Build`     
-`cd Build`    
-`cmake -DSTATIC_BUILD=ON -DCMAKE_BUILD_TYPE=Release ../`   
-`make` 
+3. Run the following commands inside the folder Plugin2   
+
+```sh   
+mkdir Build     
+cd Build    
+cmake -DSTATIC_BUILD=ON -DCMAKE_BUILD_TYPE=Release ../  
+make 
+```   
 
 ### Results
 
