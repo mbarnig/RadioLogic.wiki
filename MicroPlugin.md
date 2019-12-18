@@ -24,15 +24,17 @@ This callback function is called when a new instance has been stored. The functi
 
 The instance is decompressed with a system call to the `gdcmconv`executable of the GDCM library.
 
-`std::string gdcmconvCommand = "/GDCM-3.0.3-Linux-x86_64/bin/gdcmconv --raw /tmp/original.dcm /tmp/raw.dcm";`  
- 
-`int dcmscaleStatus = system(dcmscaleCommand.c_str());`  
+```cpp
+std::string gdcmconvCommand = "/GDCM-3.0.3-Linux-x86_64/bin/gdcmconv --raw /tmp/original.dcm /tmp/raw.dcm";
+int dcmscaleStatus = system(dcmscaleCommand.c_str());
+```    
 
 In a next step the instance is downscaled with a system call to the `dcmscale` excutable of the DCMTK library.
 
-`std::string dcmscaleCommand = "/dcmtk-3.6.4-linux-x86_64-static/bin/dcmscale +Sxf 0.5 /tmp/raw.dcm /tmp/scaled.dcm";`  
-
-`int dcmscaleStatus = system(dcmscaleCommand.c_str());`  
+```cpp
+std::string dcmscaleCommand = "/dcmtk-3.6.4-linux-x86_64-static/bin/dcmscale +Sxf 0.5 /tmp/raw.dcm /tmp/scaled.dcm";  
+int dcmscaleStatus = system(dcmscaleCommand.c_str());
+```     
 
 The modified instance is read from the temporary folder
 
@@ -48,7 +50,9 @@ If we compile this code, no issue will be raised, but if we run the code, the pl
 
 To prevent the plugin from entering a loop, we check the origin of the callback call at the beginning of the function with the statement
 
-`if (OrthancPluginGetInstanceOrigin(context, instance) == OrthancPluginInstanceOrigin_Plugin) {return OrthancPluginErrorCode_Success;}`   
+```cpp  
+if (OrthancPluginGetInstanceOrigin(context, instance) == OrthancPluginInstanceOrigin_Plugin) {return OrthancPluginErrorCode_Success;}
+```       
 
 If the origin is the plugin, we stop the process and return the callback function.
 
@@ -60,22 +64,28 @@ You probably wonder how the **gdcmconv** and **dcmscale** executables are poppin
 
 In [lesson 9](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin) we learned how to create a development container. We use the same procedure for the MicroPlugin. The only difference is the run command, because we must add two environment variables:
 
-`docker container run -it --name PluginDevelopment -e LD_LIBRARY_PATH=/GDCM-3.0.3-Linux-x86_64/lib  -e DCMDICTPATH=/dcmtk-3.6.4-linux-x86_64-static/share/dcmtk/dicom.dic clean-snapshot /bin/bash`     
+```sh  
+docker container run -it --name PluginDevelopment -e LD_LIBRARY_PATH=/GDCM-3.0.3-Linux-x86_64/lib  -e DCMDICTPATH=/dcmtk-3.6.4-linux-x86_64-static/share/dcmtk/dicom.dic clean-snapshot /bin/bash
+```        
    
 2. install DCMTK
 
-`cd /`    
-`wget ftp://dicom.offis.de/pub/dicom/offis/software/dcmtk/dcmtk364/bin/dcmtk-3.6.4-linux-x86_64-static.tar.bz2`               
-`tar -xvjf dcmtk-3.6.4-linux-x86_64-static.tar.bz2`    
-`rm -r dcmtk-3.6.4-linux-x86_64-static.tar.bz2`  
-`chmod -R 777 dcmtk-3.6.4-linux-x86_64-static`     
+```sh
+cd /    
+wget ftp://dicom.offis.de/pub/dicom/offis/software/dcmtk/dcmtk364/bin/dcmtk-3.6.4-linux-x86_64-static.tar.bz2               
+tar -xvjf dcmtk-3.6.4-linux-x86_64-static.tar.bz2    
+rm -r dcmtk-3.6.4-linux-x86_64-static.tar.bz2  
+chmod -R 777 dcmtk-3.6.4-linux-x86_64-static 
+```       
 
 3. install GDCM
 
-`wget https://github.com/malaterre/GDCM/releases/download/v3.0.3/GDCM-3.0.3-Linux-x86_64.tar.gz`        
-`tar xvzf GDCM-3.0.3-Linux-x86_64.tar.gz`   
-`rm -r GDCM-3.0.3-Linux-x86_64.tar.gz`  
-`chmod -R 777 GDCM-3.0.3-Linux-x86_64`  
+```sh
+wget https://github.com/malaterre/GDCM/releases/download/v3.0.3/GDCM-3.0.3-Linux-x86_64.tar.gz       
+tar xvzf GDCM-3.0.3-Linux-x86_64.tar.gz   
+rm -r GDCM-3.0.3-Linux-x86_64.tar.gz  
+chmod -R 777 GDCM-3.0.3-Linux-x86_64  
+```   
 
 Meanwhile we know how to build a plugin inside a Docker container. The next figure shows that building the MicroPlugin is also a success story.
 
@@ -83,7 +93,9 @@ Meanwhile we know how to build a plugin inside a Docker container. The next figu
 
 We know also how to commit an image with the embedded **DCMTK** and **GDCM** libraries, how to copy the MiniPlugin into the plugins folder and how to run a new RadioLogicArchive container from this image. Feel free to go back to earlier lessons if you are not sure what to do. If the container is running, you can upload a DICOM instance with a HTTP POST request to scale the image to half-size. Here is the curl command to send a file to the archive:    
 
-`curl -u username:password -X POST https://<orthanc-ip-address:8042>/instances/ --data-binary @test.dcm`  
+```sh
+curl -u username:password -X POST https://<orthanc-ip-address:8042>/instances/ --data-binary @test.dcm
+```     
 
 ![microplugin-curl](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/microplugin-curl.jpg)
 
