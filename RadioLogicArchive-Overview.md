@@ -10,6 +10,6 @@ Informations about Orthanc running in Docker are provided in the [OrthancBook](h
 
 You may ask why build a new Docker image if multiple Orthanc Docker images for all purposes are ready for use? One reason is that I need some specific features for the RadioLogicArchive. The main reason is however that I want to help non-technical users to better understand how to set up a complete small RadioLogic system on a Synology disk-station. Consider the present repository as a sort of tutorial. 
 
-If you prefer to use a Windows or Mac computer or another [network-attached storage](https://en.wikipedia.org/wiki/Network-attached_storage) (NAS) instead of the Synology disk-station, you are also welcome. I will give some hints in the tutorial where you need to adapt the commands or configurations.
+If you prefer to use a Windows or Mac computer or another [network-attached storage](https://en.wikipedia.org/wiki/Network-attached_storage) (NAS) instead of the Synology diskstation, you are also welcome. I will give some hints in the tutorial where you need to adapt the commands or configurations.
 
 If you are interested, start with the [first lesson](https://github.com/mbarnig/RadioLogic/wiki/Docker-Interface). If you want to start running a RadioLogicArchive container without creating your own Docker image, you can skip the first 6 lessons and jump to [lesson 7](https://github.com/mbarnig/RadioLogic/Run-Container). 
