@@ -19,47 +19,54 @@ There a three ways to develop an Orthanc plugin with the Orthanc SDK:
 
 #### CMakeLists.txt
 
-`cmake_minimum_required(VERSION 2.8)`   
-`project(Plugin1)`   
-`set(SAMPLES_ROOT ${CMAKE_SOURCE_DIR}/..)`   
-`include(${SAMPLES_ROOT}/Common/OrthancPlugins.cmake)`    
-`add_library(Plugin1 SHARED Plugin1.cpp)`    
+```cmake 
+cmake_minimum_required(VERSION 2.8)   
+project(Plugin1)   
+set(SAMPLES_ROOT ${CMAKE_SOURCE_DIR}/..)   
+include(${SAMPLES_ROOT}/Common/OrthancPlugins.cmake)   
+add_library(Plugin1 SHARED Plugin1.cpp)   
+```   
 
 #### Plugin1.cpp
 
-`#include <orthanc/OrthancCPlugin.h>`   
-`#include <string>`   
-`static OrthancPluginContext* context_ = NULL;`   
-`ORTHANC_PLUGINS_API OrthancPluginErrorCode Hello1(OrthancPluginRestOutput* output,`    
-`  const char* url, const OrthancPluginHttpRequest* request) {`     
-`  std::string HtmlCode = "<html>\n<head>\n<title>Plugin1</title>\n</head>\n<body>\n<h2>Hello1 Orthanc</h2>\n</body>\n</html>\n";`    
-`  OrthancPluginAnswerBuffer(context_, output, HtmlCode.c_str(), HtmlCode.length(), "text/html");`    
-`  return OrthancPluginErrorCode_Success; }`   
+```cpp
+#include <orthanc/OrthancCPlugin.h>  
+#include <string>   
+static OrthancPluginContext* context_ = NULL;   
+ORTHANC_PLUGINS_API OrthancPluginErrorCode Hello1(OrthancPluginRestOutput* output,    
+  const char* url, const OrthancPluginHttpRequest* request) {     
+  std::string HtmlCode = "<html>\n<head>\n<title>Plugin1</title>\n</head>\n<body>\n<h2>Hello1 Orthanc</h2>\n</body>\n</html>\n";    
+  OrthancPluginAnswerBuffer(context_, output, HtmlCode.c_str(), HtmlCode.length(), "text/html");    
+  return OrthancPluginErrorCode_Success; }   
 
-`extern "C"`    
-`{`    
-`  ORTHANC_PLUGINS_API int32_t OrthancPluginInitialize(OrthancPluginContext* context) {`     
-`    context_ = context;`    
-`    OrthancPluginSetDescription(context, "Orthanc Plugin1 Test with SDK OrthancPlugin.h");`   
-`    OrthancPluginRegisterRestCallback(context, "/hello1", Hello1);`   
-`    return 0; }`
-`  ORTHANC_PLUGINS_API void OrthancPluginFinalize(){`      
-`    OrthancPluginLogInfo(context_, "Plugin1 is finalizing") }`    
-`  ORTHANC_PLUGINS_API const char* OrthancPluginGetName() {`     
-`    return "Plugin1"; }`   
-`  ORTHANC_PLUGINS_API const char* OrthancPluginGetVersion() {`    
-`    return "1.0.0"; }`  
-`}`    
+extern "C"    
+{    
+  ORTHANC_PLUGINS_API int32_t OrthancPluginInitialize(OrthancPluginContext* context) {     
+    context_ = context;    
+    OrthancPluginSetDescription(context, "Orthanc Plugin1 Test with SDK OrthancPlugin.h");   
+    OrthancPluginRegisterRestCallback(context, "/hello1", Hello1);`   
+    return 0; }
+  ORTHANC_PLUGINS_API void OrthancPluginFinalize(){      
+    OrthancPluginLogInfo(context_, "Plugin1 is finalizing") }    
+  ORTHANC_PLUGINS_API const char* OrthancPluginGetName() {     
+    return "Plugin1"; }   
+  ORTHANC_PLUGINS_API const char* OrthancPluginGetVersion() {    
+    return "1.0.0"; }  
+} 
+```   
 
 ### Building (static linking)
 
 1. Clone the Orthanc repository from BitBucket on your Linux development system     
 2. Add the [Plugin1](https://www.web3.lu/downloads/Plugin1.zip) folder with your code inside the *Orthanc/Plugins/Samples/* folder     
-3. Run the following commands inside the folder Plugin1     
-`mkdir Build`    
-`cd Build`  
-`cmake -DSTATIC_BUILD=ON -DCMAKE_BUILD_TYPE=Release ../`    
-`make`    
+3. Run the following commands inside the folder Plugin1  
+  
+```sh 
+mkdir Build    
+cd Build  
+cmake -DSTATIC_BUILD=ON -DCMAKE_BUILD_TYPE=Release ../    
+make 
+```   
 
 ### Results
 
@@ -78,23 +85,25 @@ The OrthancPluginCppWrapper includes the OrthancCPlugin code. The wrapper uses t
 
 #### CMakeLists.txt
 
-`cmake_minimum_required(VERSION 2.8)`    
-`project(Plugin2)`   
-`SET(STATIC_BUILD OFF CACHE BOOL "Static build of the third-party libraries (necessary for Windows)")`  
-`SET(ALLOW_DOWNLOADS OFF CACHE BOOL "Allow CMake to download packages")`    
-`SET(USE_SYSTEM_JSONCPP ON CACHE BOOL "Use the system version of JsonCpp")`   
-`SET(USE_SYSTEM_BOOST ON CACHE BOOL "Use the system version of boost")`    
-`set(SAMPLES_ROOT ${CMAKE_SOURCE_DIR}/..)`   
-`include(${CMAKE_SOURCE_DIR}/../Common/OrthancPlugins.cmake)`  
-`include(${ORTHANC_ROOT}/Resources/CMake/JsonCppConfiguration.cmake)`   
-`include(${ORTHANC_ROOT}/Resources/CMake/BoostConfiguration.cmake)`  
-`add_library(Plugin2 SHARED`    
-` Plugin2.cpp`    
-` ${CMAKE_SOURCE_DIR}/../Common/OrthancPluginCppWrapper.cpp`    
-` ${JSONCPP_SOURCES}`     
-` ${BOOST_SOURCES}`    
-` )`  
-`add_definitions(-DHAS_ORTHANC_EXCEPTION=0)`    
+```cmake
+cmake_minimum_required(VERSION 2.8)    
+project(Plugin2)   
+SET(STATIC_BUILD OFF CACHE BOOL "Static build of the third-party libraries (necessary for Windows)")  
+SET(ALLOW_DOWNLOADS OFF CACHE BOOL "Allow CMake to download packages")    
+SET(USE_SYSTEM_JSONCPP ON CACHE BOOL "Use the system version of JsonCpp")   
+SET(USE_SYSTEM_BOOST ON CACHE BOOL "Use the system version of boost")    
+set(SAMPLES_ROOT ${CMAKE_SOURCE_DIR}/..)   
+include(${CMAKE_SOURCE_DIR}/../Common/OrthancPlugins.cmake)  
+include(${ORTHANC_ROOT}/Resources/CMake/JsonCppConfiguration.cmake)   
+include(${ORTHANC_ROOT}/Resources/CMake/BoostConfiguration.cmake)  
+add_library(Plugin2 SHARED    
+ Plugin2.cpp    
+ ${CMAKE_SOURCE_DIR}/../Common/OrthancPluginCppWrapper.cpp    
+ ${JSONCPP_SOURCES}     
+ ${BOOST_SOURCES}    
+ )  
+add_definitions(-DHAS_ORTHANC_EXCEPTION=0) 
+```    
 
 #### Plugin2.cpp 
 
