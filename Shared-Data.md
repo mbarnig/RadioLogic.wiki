@@ -19,7 +19,6 @@ The files are included in the current repository in the folder */RadioLogicArchi
 The *OrthancStorage* folder should contain initially the following [SQlite](https://www.sqlite.org/index.html) files and folders to start the *RadioLogicArchive* with two DICOM files:  *radiologic-observation-template.dcm* and *radiologic-answer-template.dcm*:
 
 * DICOM files and metadata saved in sub-folders with names formed by two hexadecimal digits
-* WebViewerCache sub-folder
 * index
 * index-shm
 * index-wal
