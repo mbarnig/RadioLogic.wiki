@@ -49,4 +49,4 @@ The milestones of the RadioLogic project are listed below :
 * May 30, 2019 : first test plugin using job engine ([forum tread](https://groups.google.com/forum/#!searchin/orthanc-users/barnig%7Csort:date/orthanc-users/7f7HVGiocnY/jvTXQC98AAAJ))
 * September 2019 : first stable version of RadioLogicCreatorPlugin
 * November 2019 : public access to my GitHub repository [RadioLogic]()
-* December 2019 : presentation of [RadioLogic](https://www.orthanc-server.com/static.php?page=conference-schedule) : *A case-based learning and self-assessment tool for the Orthanc ecosystem for medical imaging* at the OrthancCon2019
+* December 2019 : presentation of [RadioLogic](https://www.orthanc-server.com/resources/orthanccon2019/OrthancCon-PM-02-MarcoBarnig.pdf) : *A case-based learning and self-assessment tool for the Orthanc ecosystem for medical imaging* at the [OrthancCon2019](https://www.orthanc-server.com/static.php?page=conference-schedule)
