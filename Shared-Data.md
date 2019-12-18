@@ -34,9 +34,9 @@ The *plugins* folder should contain initially the *libServeFolders.so* file to s
 ### Serve-Folders
 The *serve-folders* should contain initially the following files and folders:
 
-* [radiologicarchive.html](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/serve-folders/radiologicarchive.html)
-* js/[radiologicarchive.js](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/serve-folders/js/radiologicarchive.js)
-* css[/radiologicarchive.css](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/serve-folders/css/radiologicarchive.css)
+* [radiologicarchive.html](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/radiologiccreator.html)
+* js/[radiologicarchive.js](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/js/radiologiccreator.js)
+* css[/radiologicarchive.css](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/css/radiologiccreator.css)
 
 These files are included in the current repository in the folder */RadioLogicArchive/serve-folders* as zipped file [serve-folders.zip](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/serve-folders/serve-folders.zip). Upload this file to the diskstation in the related folder and extract the content with the pop-up menu in the Synology File Station. Don't forget to delete the zip file from the folder after the successful extraction.
 
