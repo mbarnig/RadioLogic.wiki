@@ -2,4 +2,4 @@ The tab `About` shows a classic webpage about the project with infos, links and 
 
 ![about](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/about.jpg)
 
-[login/logout](https://github.com/mbarnig/RadioLogic/wiki/Login-&-Logout) <- go to -> [settings](https://github.com/mbarnig/RadioLogic/wiki/settings)
+[login/logout](https://github.com/mbarnig/RadioLogic/wiki/Login-&-Logout) <- go to -> [settings](https://github.com/mbarnig/RadioLogic/wiki/Settings)
