@@ -118,14 +118,16 @@ The DICOM Teaching files are grouped into sessions. In our example the first ses
 
 Here is the related [metadata configuration file](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/config/radiologic-metadata.json):
 
-`{`    
-`  "UserMetadata" : {`    
-`    "RadioLogicSessions" : 4321`   
-`  },`   
-`  "UserContentType" : {`      
-`    "RadioLogicAssessmentResults" : [4321, "application/json"]`    
-`  }`   
-`}`   
+```json   
+{    
+  "UserMetadata" : {    
+    "RadioLogicSessions" : 4321   
+  },   
+  "UserContentType" : {      
+    "RadioLogicAssessmentResults" : [4321, "application/json"]    
+  }   
+} 
+```     
 
 You are free to group the cases per session as you like. In our example you can mix MSK cases with SPINE cases.
 You are also free to use your own nomenclature. There are absolutely no constraints to follow.
