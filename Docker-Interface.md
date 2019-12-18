@@ -1,4 +1,4 @@
-The Docker package on a Synology disk-station provides a powerful graphical user interface (GUI) with an integrated terminal to execute commands inside a container.  
+The Docker package on a Synology diskstation provides a powerful graphical user interface (GUI) with an integrated terminal to execute commands inside a container.  
 
 ![syno-docker-interface](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/syno-docker-interface.jpg)
 
