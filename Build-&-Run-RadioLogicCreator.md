@@ -70,3 +70,5 @@ Don't forget to delete the zip file from the folder after the successful extract
 
 Now we can restart our [RadioLogicArchive](https://github.com/mbarnig/RadioLogic/wiki/Run-Docker-Container)
 container with the RadioLogicCreator plugin. 
+
+![RadioLogicCreator plugin](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/radiologic-plugins.jpg)
