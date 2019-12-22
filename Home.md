@@ -49,6 +49,7 @@
 * [RadioLogicCreator HTML](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-HTML)
 * [RadioLogicCreator CSS](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-CSS)
 * [RadioLogicCreator Javascript](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-Javascript)
+* [Build & Run RadioLogicCreator](https://github.com/mbarnig/RadioLogic/wiki/Build-&-Run-RadioLogicCreator)
 
 ### Orthanc Plugin Development
 * Technical Background
