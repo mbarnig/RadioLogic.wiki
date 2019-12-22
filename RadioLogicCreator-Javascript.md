@@ -92,4 +92,6 @@ The Javascript code is divided in the following parts:
 
 The code has been tested with [jshint esversion: 8](https://jshint.com). The open-source code taken from other authors is marked with comments inside the script [radiologiccreator.js](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/js/radiologiccreator.js). 
 
+In the [next chapter](https://github.com/mbarnig/RadioLogic/wiki/Build-&-Run-RadioLogicCreator) we will see how to put all these files together and how to build and run the RadioLogicCreator.
+
 
