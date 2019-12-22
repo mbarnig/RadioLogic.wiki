@@ -12,4 +12,4 @@ You may ask why build a new Docker image if multiple Orthanc Docker images for a
 
 If you prefer to use a Windows or Mac computer or another [network-attached storage](https://en.wikipedia.org/wiki/Network-attached_storage) (NAS) instead of the Synology diskstation, you are also welcome. I will give some hints in the tutorial where you need to adapt the commands or configurations.
 
-If you are interested, start with the [first lesson](https://github.com/mbarnig/RadioLogic/wiki/Docker-Interface). If you want to start running a RadioLogicArchive container without creating your own Docker image, you can skip the first 6 lessons and jump to [lesson 7](https://github.com/mbarnig/RadioLogic/Run-Container). 
+If you are interested, start with the [first lesson](https://github.com/mbarnig/RadioLogic/wiki/Docker-Interface). If you want to start running a RadioLogicArchive container without creating your own Docker image, you can skip the first 5 lessons and jump to [lesson 6](https://github.com/mbarnig/RadioLogic/wiki/Run-Docker-Container). 
