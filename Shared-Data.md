@@ -33,13 +33,14 @@ The *plugins* folder should contain initially the *libServeFolders.so* file to s
 ### Serve-Folders
 The *serve-folders* should contain initially the following files and folders:
 
-* [radiologicarchive.html](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/radiologiccreator.html)
+* [welcome.html](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/welcome.html)
 * favicon.ico
-* js/[radiologicarchive.js](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/js/radiologiccreator.js)
-* js/jquery.mobile.simpledialog2.js
-* css[/radiologicarchive.css](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/css/radiologiccreator.css)
-* css/jquery.mobile.simpledialog.min.css
-* images/ajax-loder.gif
+* js/[welcome.js](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/js/welcome.js)
+* css[/welcome.css](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicCreator/WebApplication/css/welcome.css)
+
+This welcome animation is an adaptation from [Google Instant Launch](https://www.google.com/doodles/google-instant-launch) doodle displayed on September 6, 2010.
+
+![radiologic-dots](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/radiologic-dots.jpg)
 
 These files are included in the current repository in the folder */RadioLogicArchive/serve-folders* as zipped file [serve-folders.zip](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/serve-folders/serve-folders.zip). Upload this file to the diskstation in the related folder and extract the content with the pop-up menu in the Synology File Station. Don't forget to delete the zip file from the folder after the successful extraction.
 
