@@ -42,7 +42,7 @@ This welcome animation is an adaptation from [Google Instant Launch](https://www
 
 ![radiologic-dots](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/radiologic-dots.jpg)
 
-These files are included in the current repository in the folder */RadioLogicArchive/serve-folders* as zipped file [serve-folders.zip](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/serve-folders/welcom.zip). Upload this file to the diskstation in the related folder and extract the content with the pop-up menu in the Synology File Station. Don't forget to delete the zip file from the folder after the successful extraction.
+These files are included in the current repository in the folder */RadioLogicArchive/serve-folders* as zipped file [welcome.zip](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/serve-folders/welcom.zip). Upload this file to the diskstation in the related folder and extract the content with the pop-up menu in the Synology File Station. Don't forget to delete the zip file from the folder after the successful extraction.
 
 We are now ready to [build the Orthanc server](https://github.com/mbarnig/RadioLogic/wiki/Orthanc-Build).
  
