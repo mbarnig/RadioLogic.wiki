@@ -13,6 +13,10 @@ Here is an example of a recent real DICOM file from an hospital in Luxembourg.
 ## DICOM File Dump
 To inspect the content of a DICOM file you can use several free tools. The [dcdump](https://manpages.debian.org/unstable/dicom3tools/dcdump.1.en.html) program from the [dicom3tools package](https://www.dclunie.com/dicom3tools.html) is a good choice. A similar command line tool is [dcmdump](https://support.dcmtk.org/docs/dcmdump.html) from the Offis DICOM Toolkit [DCMTK](https://dicom.offis.de/dcmtk.php.en).
 
+Osimis provides an [online demo](https://www.orthanc-server.com/external/wasm-dicom-parser/) to parse a DICOM file with DCMTK using WebAssembly. 
+
+![dicom-dump-wasm](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/dicom-dump-wasm.jpg)
+
 My preferred tool is the [online demo](https://rawgit.com/cornerstonejs/dicomParser/master/examples/dumpWithDataDictionary/index.html) from Chris Hafeys [Cornerstone DICOM Parser](https://github.com/cornerstonejs/dicomParser) which can be used in a web browser.
 
 ![dicom-dump-cornerstone-parser-1](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/dicom-dump-cornerstone-parser-1.jpg)
