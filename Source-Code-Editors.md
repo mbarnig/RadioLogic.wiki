@@ -59,7 +59,7 @@ Here are some syntax examples:
 ```
 
 ## Jupyter
-[Jupyter](https://jupyter.org/) is a spin-off of [IPython](https://en.wikipedia.org/wiki/IPython) (interactive Python), started in 2001 by [Fernando Pérez](https://en.wikipedia.org/wiki/Fernando_P%C3%A9rez_(software_developer) He received in 2013 the [Free Software Award](https://en.wikipedia.org/wiki/FSF_Free_Software_Awards) from the Free Software Foundation and in 2018 the [ACM Software System Award](https://en.wikipedia.org/wiki/ACM_Software_System_Award) for his work on Project Jupyter.
+[Jupyter](https://jupyter.org/) is a spin-off of [IPython](https://en.wikipedia.org/wiki/IPython) (interactive Python), started in 2001 by [Fernando Pérez](https://en.wikipedia.org/wiki/Fernando_P%C3%A9rez_(software_developer)). He received in 2013 the [Free Software Award](https://en.wikipedia.org/wiki/FSF_Free_Software_Awards) from the Free Software Foundation and in 2018 the [ACM Software System Award](https://en.wikipedia.org/wiki/ACM_Software_System_Award) for his work on Project Jupyter.
 
 Jupyter was presented in 2014 by Fernando Perez. The name refers to the three core programming languages initially supported by Jupyter, [Julia](https://en.wikipedia.org/wiki/Julia_(programming_language)), [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) and [R](https://en.wikipedia.org/wiki/R_(programming_language)).
 
