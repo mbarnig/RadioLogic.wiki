@@ -1,7 +1,7 @@
 # Code Validators
 
 ## HTML W3C Validator
-The [HTML Markup Validator](https://validator.w3.org/) is a free service by W3C that helps check the validity of Web documents. The first online HTML validation service was created by [Dan Connolly](https://www.w3.org/People/Connolly/) and [Mark Gaither](http://markgaither.com/). The W3C Markup Validation Service was created and maintained by [Gerald Oskoboiny](https://www.w3.org/People/Gerald/).
+The [HTML Markup Validator](https://validator.w3.org/) is a free service by W3C that helps check the validity of Web documents. The first online HTML validation service was created by [Dan Connolly](https://www.w3.org/People/Connolly/) and [Mark Gaither](http://markgaither.com/). The W3C Markup Validation Service was created by [Gerald Oskoboiny](https://www.w3.org/People/Gerald/).
 
 ![w3c HTML validator-0](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/w3c-html-validator-0.jpg)
 
