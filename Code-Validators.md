@@ -10,9 +10,9 @@ The [HTML Markup Validator](https://validator.w3.org/) is a free service by W3C 
 ## CSS W3C Validators
 The [W3C CSS Validation Service](http://jigsaw.w3.org/css-validator) is a free software created by the W3C to help Web designers and Web developers check Cascading Style Sheets (CSS). It was first written by [Philippe Le Hégaret](https://www.w3.org/People/LeHegaret/) and Sijtsche Smeman.
 
-![w3c CSS validator-0](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/w3c-CSS-validator-0.jpg)
+![w3c CSS validator-0](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/w3c-css-validator-0.jpg)
 
-![w3c CSS validator-1](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/w3c-CSS-validator-1.jpg)
+![w3c CSS validator](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/w3c-css-validator.jpg)
 
 ## JSHint
 [JSHint](https://jshint.com/) is a static code analysis tool for JavaScript. It is is a community-driven tool that detects errors and potential problems in JavaScript code. Originating from the [JSLint project](https://jslint.com/) in 2010, JSHint has been maintained initially by
