@@ -11,7 +11,7 @@ Here is an example of a recent real DICOM file from an hospital in Luxembourg.
 ![dciodvfy](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/dciodvfy-1.jpg)
 
 ## DICOM File Dump
-To inspect the content of a DICOM file you can use several free tools. First the [dcdump](https://manpages.debian.org/unstable/dicom3tools/dcdump.1.en.html) program from the [dicom3tools package](https://www.dclunie.com/dicom3tools.html) is a good choice. A similar command line tool is [dcmdump](https://support.dcmtk.org/docs/dcmdump.html) from the Offis DICOM Toolkit [DCMTK](https://dicom.offis.de/dcmtk.php.en).
+To inspect the content of a DICOM file you can use several free tools. The [dcdump](https://manpages.debian.org/unstable/dicom3tools/dcdump.1.en.html) program from the [dicom3tools package](https://www.dclunie.com/dicom3tools.html) is a good choice. A similar command line tool is [dcmdump](https://support.dcmtk.org/docs/dcmdump.html) from the Offis DICOM Toolkit [DCMTK](https://dicom.offis.de/dcmtk.php.en).
 
 My preferred tool is the [online demo](https://rawgit.com/cornerstonejs/dicomParser/master/examples/dumpWithDataDictionary/index.html) from Chris Hafeys [Cornerstone DICOM Parser](https://github.com/cornerstonejs/dicomParser) which can be used in a web browser.
 
