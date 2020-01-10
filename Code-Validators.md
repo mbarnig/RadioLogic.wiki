@@ -5,7 +5,7 @@ The [HTML Markup Validator](https://validator.w3.org/) is a free service by W3C 
 
 ![w3c HTML validator-0](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/w3c-html-validator-0.jpg)
 
-![w3c HTML validator-1](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/w3c-html-validator-1.jpg)
+![w3c HTML validator](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/w3c-html-validator.jpg)
 
 ## CSS W3C Validators
 The [W3C CSS Validation Service](http://jigsaw.w3.org/css-validator) is a free software created by the W3C to help Web designers and Web developers check Cascading Style Sheets (CSS). It was first written by [Philippe Le Hégaret](https://www.w3.org/People/LeHegaret/) and Sijtsche Smeman.
