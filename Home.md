@@ -60,5 +60,6 @@
 * 13 MultiStepsJobPlugin
 
 ### Development Tools 
+* [Source Code Editors](https://github.com/mbarnig/RadioLogic/wiki/Source-Code-Editors)
 
 ### Bibliography
