@@ -35,7 +35,7 @@ and now by
 ## CPP Lint
 [Cpplint](https://github.com/google/styleguide/tree/gh-pages/cpplint) is a static code checker for C++. It's a command-line tool to check C/C++ files for style issues following Google's C++ style guide. Cpplint is developed and maintained by Google Inc. at [google/styleguide](https://github.com/google/styleguide). A [CppLint online application](http://cpplint.appspot.com/) has been created by George Ivanov in 2013.
 
-![cpplint](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/cpp-lint.jpg)
+![cpplint](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/ccp-lint.jpg)
 
 ## Links
 * [JSHint and jQuery: '$' is not defined](https://stackoverflow.com/questions/8852765/jshint-and-jquery-is-not-defined), by stackoverflow
