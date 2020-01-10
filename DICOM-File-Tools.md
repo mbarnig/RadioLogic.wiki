@@ -6,7 +6,7 @@ The synopsis of the tool is
 
 `dciodvfy [ -profile profilename ] [ -describe ] [ -dump ] [ -v|verbose ] [ -filename ]`
 
-Here is an example of a recent real file from an hospital in Luxembourg.
+Here is an example of a recent real DICOM file from an hospital in Luxembourg.
 
 ![dciodvfy](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/dciodvfy-1.jpg)
 
