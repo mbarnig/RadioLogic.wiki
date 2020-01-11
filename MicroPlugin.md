@@ -2,9 +2,7 @@ In the present tutorial lesson 10 we will develop our second Orthanc plugin for 
 
 If we compare the code with the [NanoPlugin](https://github.com/mbarnig/RadioLogic/blob/master/OrthancPlugins/NanoPlugin/NanoPlugin.cpp) code we discover the following changes:
 
-* the line    
-
-`OrthancPlugins::RegisterRestCallback<Moien>("/moien", true);`  
+* the line `OrthancPlugins::RegisterRestCallback<Moien>("/moien", true);`  
 
 has been replaced with    
 
