@@ -1,4 +1,4 @@
-RadioLogicArchive is the heart of the system, based on the Orthanc server and running in a Docker container on my Synology disk-station DS918+.
+RadioLogicArchive is the heart of the system, based on the Orthanc server and running in a Docker container on my Synology diskstation DS918+.
 
 ![diskstation](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/ds918.jpg)
 
@@ -8,7 +8,7 @@ In the present [Wiki](https://github.com/mbarnig/RadioLogic/wiki/Docker-Interfac
 
 Informations about Orthanc running in Docker are provided in the [OrthancBook](https://book.orthanc-server.com/users/docker.html). Free Docker images are hosted in the [DockerHub](https://hub.docker.com/u/jodogne/), the related DockerFiles are available on [GitHub](https://github.com/jodogne/OrthancDocker). Additional Docker images are published by [Osimis](https://osimis.atlassian.net/wiki/spaces/OKB/pages/26738689/How+to+use+osimis+orthanc+Docker+images), the commercial Orthanc partner.
 
-You may ask why build a new Docker image if multiple Orthanc Docker images for all purposes are ready for use? One reason is that I need some specific features for the RadioLogicArchive. The main reason is however that I want to help non-technical users to better understand how to set up a complete small RadioLogic system on a Synology disk-station. Consider the present repository as a sort of tutorial. 
+You may ask why build a new Docker image if multiple Orthanc Docker images for all purposes are ready for use? One reason is that I need some specific features for the RadioLogicArchive. The main reason is however that I want to help non-technical users to better understand how to set up a complete small RadioLogic system on a Synology diskstation. Consider the present repository as a sort of tutorial. 
 
 If you prefer to use a Windows or Mac computer or another [network-attached storage](https://en.wikipedia.org/wiki/Network-attached_storage) (NAS) instead of the Synology diskstation, you are also welcome. I will give some hints in the tutorial where you need to adapt the commands or configurations.
 
