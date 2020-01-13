@@ -30,7 +30,7 @@ To download the package lists from the repositories and to get information on th
 
 `apt-get  update`   
 
-To download and install the packages run the second command. **apt-get install** up to **bzip2** is a single line command. Copy the full sequence, paste it into the SSL shell and press the `Enter` key to launch the installation process.
+To download and install the packages run the second command. **apt-get install -y** up to **bzip2** is a single line command. Copy the full sequence, paste it into the SSL shell and press the `Enter` key to launch the installation process.
 
 `apt-get install -y \`    
 `build-essential \`    
