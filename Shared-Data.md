@@ -7,7 +7,7 @@ The *config* folder should contain 3 files:
 * [radiologic-dictionary.json](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/config/radiologic-dictionary.json)
 * [radiologic-metadata.json](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/config/radiologic-metadata.json)  
 
-The following screenshot shows the the first lines of the *radiologicarchive.json* file. The comments are highlighted red because [comments in JSON are not supported](https://stackoverflow.com/questions/244777/can-comments-be-used-in-json) and that the code is not valid JSON. The comments are added to help users with the configuration. (see thread [Orthanc Json contains comment](https://groups.google.com/forum/#!searchin/orthanc-users/configuration$20comments%7Csort:date/orthanc-users/_w0f4xd_X00/-wxOOpAbAQAJ) in the Orthanc fuser forum)  
+The following screenshot shows the the first lines of the *radiologicarchive.json* file. The comments are highlighted red because [comments in JSON are not supported](https://stackoverflow.com/questions/244777/can-comments-be-used-in-json) and therefore the code is not valid JSON. The comments are added to help users with the configuration. (see thread [Orthanc Json contains comment](https://groups.google.com/forum/#!searchin/orthanc-users/configuration$20comments%7Csort:date/orthanc-users/_w0f4xd_X00/-wxOOpAbAQAJ) in the Orthanc fuser forum)  
 
 ![red-syntax-json](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/red-syntax-json.jpg)
 
