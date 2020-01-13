@@ -1,4 +1,4 @@
-In the present tutorial lesson 10 we will develop our second Orthanc plugin for our RadioLogicArchive. The C++ code is contained in the file [MicroPlugin.cpp](https://github.com/mbarnig/RadioLogic/blob/master/OrthancPlugins/MicroPlugin/MicroPlugin.cpp), saved in the folder */OrthancPlugins/MicroPlugin/* in the present repository.
+In the present tutorial lesson 11 we will develop our second Orthanc plugin for our RadioLogicArchive. The C++ code is contained in the file [MicroPlugin.cpp](https://github.com/mbarnig/RadioLogic/blob/master/OrthancPlugins/MicroPlugin/MicroPlugin.cpp), saved in the folder */OrthancPlugins/MicroPlugin/* in the present repository.
 
 If we compare the code with the [NanoPlugin](https://github.com/mbarnig/RadioLogic/blob/master/OrthancPlugins/NanoPlugin/NanoPlugin.cpp) code we discover the following changes:
 
@@ -38,7 +38,7 @@ and restored to the server:
 
 `OrthancPluginErrorCode storeError = OrthancPluginRestApiPost()`   
 
-If an error (read, write, store, ...) happens during the process, the callback function returns with the related error-code. If the process ended well, the memory buffers are freed and the temporary files are removed. The callback function returns with a success message.
+If an error (read, write, store, ...) happens during the process, the callback function returns with the related error-code. If the process terminates well, the memory buffers are freed and the temporary files are removed. The callback function returns with a success message.
 
 If we compile this code, no issue will be raised, but if we run the code, the plugin will turn in an endless loop. When the modified instance is uploaded to the server, the `OnStoredInstanceCallback`is called again, and the whole scaling process is repeated. The image gets smaller and smaller and the process will probably stop once, due to a miscalculation.
 
@@ -56,16 +56,11 @@ You probably wonder how the **gdcmconv** and **dcmscale** executables are poppin
 
 1. run a new development container
 
-In [lesson 9](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin) we learned how to create a development container. We use the same procedure for the MicroPlugin. The only difference is the run command, because we must add two environment variables:
+In [lesson 10](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin) we learned how to create a development container. We use the same procedure for the MicroPlugin. 
 
+`docker container run -it --name RadioLogicDevelopment dev-snapshot /bin/bash` 
 
-```sh  
-docker container run -it --name PluginDevelopment -e LD_LIBRARY_PATH=/GDCM-3.0.3-Linux-x86_64/lib  -e DCMDICTPATH=/dcmtk-3.6.4-linux-x86_64-static/share/dcmtk/dicom.dic clean-snapshot /bin/bash
-```        
- 
-  
 2. install DCMTK
-
 
 ```sh
 cd /    
@@ -75,9 +70,7 @@ rm -r dcmtk-3.6.4-linux-x86_64-static.tar.bz2
 chmod -R 777 dcmtk-3.6.4-linux-x86_64-static 
 ```       
 
-
 3. install GDCM
-
 
 ```sh
 wget https://github.com/malaterre/GDCM/releases/download/v3.0.3/GDCM-3.0.3-Linux-x86_64.tar.gz       
@@ -86,18 +79,15 @@ rm -r GDCM-3.0.3-Linux-x86_64.tar.gz
 chmod -R 777 GDCM-3.0.3-Linux-x86_64  
 ```   
 
-
 Meanwhile we know how to build a plugin inside a Docker container. The next figure shows that building the MicroPlugin is also a success story.
 
 ![microplugin-build](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/microplugin-build.jpg)
 
 We know also how to commit an image with the embedded **DCMTK** and **GDCM** libraries, how to copy the MiniPlugin into the plugins folder and how to run a new RadioLogicArchive container from this image. Feel free to go back to earlier lessons if you are not sure what to do. If the container is running, you can upload a DICOM instance with a HTTP POST request to scale the image to half-size. Here is the curl command to send a file to the archive:    
 
-
 ```sh
 curl -u username:password -X POST https://<orthanc-ip-address:8042>/instances/ --data-binary @test.dcm
 ```     
-
 
 ![microplugin-curl](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/microplugin-curl.jpg)
 
