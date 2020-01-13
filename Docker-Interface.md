@@ -8,9 +8,9 @@ For Windows we can use the free [PuTTY SSH and Telnet client](https://www.putty.
 
 ![putty](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/putty.jpg)
 
-We must enter the IP address of the disk-station in the local network and the port number for the SSH service. The default port number is 22.
+We must enter the IP address of the diskstation in the local network and the port number for the SSH service. The default port number is 22.
 
-To access the disk-station with an SSH client, we must first enable the SSH service in the Synology terminal configuration.
+To access the diskstation with an SSH client, we must first enable the SSH service in the Synology terminal configuration.
 
 ![terminal-syno](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/terminal-syno.jpg)
 
@@ -20,7 +20,7 @@ At the first access PuTTY displays a popup-window with a security alert.
 
 Click **Yes** to trust the new key.
 
-To enter the Docker system in the Synology disk-station manager we must enter the command 
+To enter the Docker system in the Synology diskstation manager we must enter the command 
   
 `sudo su -` 
 
@@ -37,16 +37,17 @@ We are now logged-in as **root** in the Synology OS and can enter [docker comman
 The same list can be viewed with the GUI.
 
 ![docker-images-gui](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/docker-images-gui.jpg)
+
 On Mac computers a SSH client is integrated in the native terminal. To start enter the command     
 
 `ssh -l <user-name> -p <port-number> <IP-address>`      
 
 ![mac-ssh](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/mac-ssl-security.png)
 
-OS X displays also a security alert at the first visit, but without a simple **Yes** button to trust the service.  After settingt the correct key we can also login to the disk-station with the Mac terminal and run linux or docker commands.
+OS X displays also a security alert at the first visit, but without a simple **Yes** button to trust the service.  After settingt the correct key we can also login to the diskstation with the Mac terminal and run linux or docker commands.
 
 ![mac-terminal](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/mac-ssl-terminal-2.png)
 
-By entering `cd /`, followed by `ls`, we can view the content of the disk-station at root.
+By entering `cd /`, followed by `ls`, we can view the content of the diskstation at root.
 
 In the [next lesson](https://github.com/mbarnig/RadioLogic/wiki/Union-File-System) we will get details about Docker images and introduce Docker volumes and shared folders.
