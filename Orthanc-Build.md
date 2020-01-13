@@ -80,7 +80,7 @@ mkdir OrthancStore
 mkdir serve-folders  
 ```   
 
-I hope you have learned meanwhile some stuff to understand what happened above. We created and entered a folder *orthanc*, cloned the repository  with the Orthanc source code from BitBucket inside a new folder *Orthanc* and created four folders with the same name as the folders created in [lesson 3](https://github.com/mbarnig/RadioLogic/wiki/Union-File-System). It's not required to use the same names, but it's convenient when starting later a container with the --volume flags.
+I hope you have learned meanwhile some stuff to understand what happened above. We created and entered a folder *orthanc*, cloned the repository  with the Orthanc source code from BitBucket inside a new folder *Orthanc* and created four folders with the same name as the folders created in [lesson 3](https://github.com/mbarnig/RadioLogic/wiki/Union-File-System). It's not required to use the same names, but it's convenient when starting later a container with the -v (or `--volume`) flags.
 
 ## Make Orthanc   
  
