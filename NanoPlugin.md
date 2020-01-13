@@ -1,4 +1,4 @@
-Welcome to the RadioLogic tutorial lesson 9. In this lesson we will develop a very simple plugin to add to our RadioLogicArchive. The plugin returns a webpage displaying the message "Moien Orthanc" when we call the URL `http://<RadioLogicArchive IP>:8042/moien`. "Moien" is the luxembourgish word for "Hello". 
+Welcome to the RadioLogic tutorial lesson 10. In this lesson we will develop a very simple plugin to add to our RadioLogicArchive. The plugin returns a webpage displaying the message "Moien Orthanc" when we call the URL `http://<RadioLogicArchive IP>:8042/moien`. "Moien" is the luxembourgish word for "Hello". 
 
 This call can be established inside your browser or with the `curl` command inside a terminal.
 
@@ -58,7 +58,7 @@ Let's first explore the extern "C" section of the [Orthanc SDK](https://sdk.orth
 
 The first function initializes the internal Logger, sets the global context, defines the description of the plugin and registrates the callback function *Moien*. The second function adds the message "NanoPlugin is finalizing" to the log file. The third function defines the plugin name as "NanoPlugin". The last function sets the plugin version to 1.0.0. That's all.
 
-The code of the registrated callback function *Moien* is above the extern "C" section. The data related to the incoming HTTP *.../moien* request are provided as parameters to this function. A very simple HTML webpage is assigned to a string which is returned by the SDK function [OrthancPluginAnswerBuffer](https://sdk.orthanc-server.com/group__REST.html#ga607252c3721a5fef8a0a9117b85c409e).
+The code of the registrated callback function *Moien* is above the extern "C" section. The data related to the incoming HTTP *.../moien* request is provided as parameters to this function. A very simple HTML webpage is assigned to a string which is returned by the SDK function [OrthancPluginAnswerBuffer](https://sdk.orthanc-server.com/group__REST.html#ga607252c3721a5fef8a0a9117b85c409e).
 
 At the top of the C++ script are some include files to embed the needed Orthanc source files for the plugin.
 
@@ -104,17 +104,17 @@ add_library(NanoPlugin SHARED
 )  
 ```    
 
-Bottom up. We explore first the bottom of the CMake script. The last command *add_library* specifies to build a library with the name *NanoPlugin* and to share three sources. Among them the *CORE_SOURCES* which are defined in the second-last-command. Going up step by step to top we see that two definitions have been added and three directories have been included into the build.
+Bottom up. We explore first the bottom of the CMake script. The command *add_library* specifies how to build a library with the name *NanoPlugin* by sharing three sources. Among them the *CORE_SOURCES* which are defined in the second-last-command. Going up step by step to the top of the *CMakeLists.txt* file we see that two definitions have been added and three directories have been included into the build.
 
 The preceding commands are a key sequence. The CMake script `OrthancFrameworkParameters.cmake` sets numerous parameters to default values, which are modified with set commands and applied with `OrthancFrameworkConfiguration.cmake`.    
 
-Before, the python script `SyncOrthancFolder.py` is run with the command `execute_process(COMMAND...)`, then the framework is downloaded and enabled. The top commands are setting the name of the project, the versions and source of the framework and the version of the SDK.
+The python script `SyncOrthancFolder.py` is run with the command `execute_process(COMMAND...)`, then the framework is downloaded and enabled. The top commands are setting the name of the project, the versions and source of the framework and the version of the SDK.
 
 The code and scripts are now ready and the reader hopefully understands what they are doing. Question: how to progress ? We must install the files inside our development environment and launch the build process.
 
 ### Development Container
 
-If you followed this tutorial lesson by lesson you remember that we created a Docker image called **clean-snapshot** which contains the linux development tools. To login to our Docker system we enter the known commands in our SSH shell and check if the *clean-snapshot* image is still present.
+If you followed this tutorial lesson by lesson you remember that we created a Docker image called **dev-snapshot** which contains the linux development tools. To login to our Docker system we enter the known commands in our SSH shell and check if the *dev-snapshot* image is still present.
 
 `docker images`  
 
@@ -122,9 +122,9 @@ If you followed this tutorial lesson by lesson you remember that we created a Do
 
 If not, you are not lost. I saved this image to the DockerHub with the name **mbarnig/radiologic-development**. I explained earlier [how to download an image](https://github.com/mbarnig/RadioLogic/wiki/Run-Docker-Container) from the DockerHub. The command to create and start the container is very simple:     
 
-`docker container run -it --name RadioLogicDevelopment clean-snapshot /bin/bash`     
+`docker container run -it --name RadioLogicDevelopment dev-snapshot /bin/bash`     
 
-The lazy readers who used the development image from the DockerHub must replace the image name **clean-snapshot** in the above command by the name **mbarnig/radiologic-development**.
+The lazy readers who used the development image from the DockerHub must replace the image name **dev-snapshot** in the above command by the name **mbarnig/radiologic-development**.
 
 We create a new directory at container root with the command     
 
@@ -158,7 +158,7 @@ And the result is ?
 
 Yuppy! Everything worked as expected. 
 
-Now we stop the container with `Ctrl c` and copy the plugin library into the shared plugins folder of the RadioLogicArchive container with the single command  (one line)   
+Now we stop the container with `Ctrl c` and copy the plugin library into the shared plugins folder of the RadioLogicArchive container with the single command (one line)   
 
 ```sh
 docker cp RadioLogicDevelopment:/PluginDevelopment/NanoPlugin/Build/libNanoPlugin.so /volume1/radiologicarchive/plugins/libNanoPlugin.so
@@ -176,8 +176,8 @@ the NanoPlugin is loaded and visible in the list of Orthanc plugins in the serve
 
 ![nanoplugin](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/nanoplugin.jpg)
 
-We change the URL-suffix */app/explorer.html* with */moien* in the browser and enjoy the fruits of lesson 9:    
+We change the URL-suffix */app/explorer.html* with */moien* in the browser and enjoy the fruits of lesson 10:    
 
 ![moien-orthanc](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/moien-orthanc.jpg)
 
-This was hard work. After a short break we are going to create our second plugin. Instead of simply saying "Hello" we will execute a useful task. Scaling a DICOM image is our goal. If you like this idea, go to [lesson 10 > MicroPlugin](https://github.com/mbarnig/RadioLogic/wiki/MicroPlugin).
+This was hard work. After a short break we are going to create our second plugin. Instead of simply saying "Hello" we will execute a useful task. Scaling a DICOM image is our goal. If you like this idea, go to [lesson 11 > MicroPlugin](https://github.com/mbarnig/RadioLogic/wiki/MicroPlugin).
