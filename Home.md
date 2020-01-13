@@ -38,6 +38,7 @@
 * 6 [Run Docker Container](https://github.com/mbarnig/RadioLogic/wiki/Run-Docker-Container)
 * 7 [Internet Access](https://github.com/mbarnig/RadioLogic/wiki/Internet-Access)
 * 8 [Security & TLS](https://github.com/mbarnig/RadioLogic/wiki/Security-&-TLS)
+* 9 WiFi USB-Stick
 
 ### RadioLogicCreator
 * [RadioLogicCreator Overview](https://github.com/mbarnig/RadioLogic/wiki/RadioLogicCreator-Overview)
