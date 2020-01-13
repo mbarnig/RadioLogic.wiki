@@ -73,6 +73,6 @@ If you click the `welcome.html` link the RadioLogic animation will be displayed.
 
 So far everything works as expected. Yuppy!
 
-The next three lessons are optional. You will learn how to access your Docker container from Internet in a secure way and how to install an SSL certificate. Please go to the lessons 7 [(Internet Access)](https://github.com/mbarnig/RadioLogic/wiki/Internet-Access) and 8 [(Security & SSL)](https://github.com/mbarnig/RadioLogic/wiki/Security-&-SSL) if you are interested in these topics. Lesson 9 explains how to add a WiFi stick to the diskstation.
+The next three lessons are optional. You will learn how to access your Docker container from Internet in a secure way and how to install an SSL certificate. Please go to the lessons 7 [(Internet Access)](https://github.com/mbarnig/RadioLogic/wiki/Internet-Access) and 8 [(Security & SSL)](https://github.com/mbarnig/RadioLogic/wiki/Security-&-SSL) if you are interested in these topics. Lesson 9 explains how to add a WiFi USB-tick to the diskstation.
 
 If you prefer to dive promptly into the plugin development, jump swiftly to lesson 10 [(NanoPlugin)](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin).
