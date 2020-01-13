@@ -2,7 +2,7 @@ If you read this introduction to lesson 6 of our small RadioLogic tutorial, I ho
 
 `docker pull mbarnig/radiologicarchive`  
 
-You can even use the graphical user interface of Docker to download the image and to configure the container without using line commands. More information about this topic is available in the present [Docker chapter](https://github.com/mbarnig/RadioLogic/wiki/Docker).
+You can even use the graphical user interface of Docker to download the image and to configure the container without using line commands.
 
 The regular readers don't need to download the **radiologicarchive Docker image**, they have it already stored in their local Docker system. The next steps are equal for everybody.
 
@@ -69,8 +69,10 @@ By opening the folder *radiologic* we should find the following files:
 
 ![radiologicarchive-servefolders](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/radiologic-archive-serve-folders.jpg)
 
+If you click the `welcome.html` link the RadioLogic animation will be displayed. Use the mouse to disturb the bullets.
+
 So far everything works as expected. Yuppy!
 
-The next two lessons are optional. You will learn how to access your Docker container from Internet in a secure way and how to install an SSL certificate. Please go to the lessons 7 [(Internet Access)](https://github.com/mbarnig/RadioLogic/wiki/Internet-Access) and 8 [(Security & SSL)](https://github.com/mbarnig/RadioLogic/wiki/Security-&-SSL) if you are interested in these topics.
+The next three lessons are optional. You will learn how to access your Docker container from Internet in a secure way and how to install an SSL certificate. Please go to the lessons 7 [(Internet Access)](https://github.com/mbarnig/RadioLogic/wiki/Internet-Access) and 8 [(Security & SSL)](https://github.com/mbarnig/RadioLogic/wiki/Security-&-SSL) if you are interested in these topics. Lesson 9 explains how to add a WiFi stick to the diskstation.
 
-If you prefer to dive promptly into the plugin development, jump swiftly to lesson 9 [(NanoPlugin)](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin).
+If you prefer to dive promptly into the plugin development, jump swiftly to lesson 10 [(NanoPlugin)](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin).
