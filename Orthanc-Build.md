@@ -120,7 +120,7 @@ After the successful building of the Orthanc server it's wise to look at the con
 
 The */Orthanc* folder contains the source code of the server. The */OrthancBuild* folder contains the executable **Orthanc**, the **libServeFolders.so** plugin and several system libraries and build files. 
 
-Let's take a closer look at the Orthanc executable. It has a size of 14,4 MBytes and has no dependencies to external libraries. The cmake flag -DSTATIC_BUILD=ON specified to build the target as a stand-alone program.
+Let's take a closer look at the Orthanc executable. It has a size of 14,4 MBytes and has no dependencies to external libraries. The cmake flag `-DSTATIC_BUILD=ON` specifies to build the target as a stand-alone program.
 
 In the next step we will copy the *libServeFolders.so* file to the shared folder */radiologicarchive/plugins* in the Synology file-system with the `docker cp` command. To do this we must first exit the running container. This can be done with `Ctrl d`. The container confirms with an exit message. Then we run the command   
 
