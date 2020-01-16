@@ -41,6 +41,7 @@ The *serve-folders* should contain initially the following files and folders:
 * favicon.ico
 * [welcome.js](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/serve-folders/welcome.js)
 * [welcome.css](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/serve-folders/welcome.css)
+* [images/ajax-loader.gif](https://github.com/mbarnig/RadioLogic/blob/master/RadioLogicArchive/serve-folders/images/ajax-loader.gif)
 
 This welcome animation is an adaptation from [Google Instant Launch](https://www.google.com/doodles/google-instant-launch), the Google doodle displayed on September 6, 2010.
 
