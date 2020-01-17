@@ -8,7 +8,7 @@ To do so, we use a new function. In the Orthanc webpage showing the list of DICO
 
 Adding a button in the Orthanc Explorer code can be done with a few lines of Javacsript. This script is embedded into the plugin and the existing [explorer.js](https://bitbucket.org/sjodogne/orthanc/src/default/OrthancExplorer/explorer.js) code is extended with the Orthanc SDK function [OrthancPluginExtendOrthancExplorer](https://sdk.orthanc-server.com/group__Toolbox.html#ga5e116d4099c329148e3ae2f9e59726ee).
 
-Here comes the [script](https://github.com/mbarnig/RadioLogic/blob/master/OrthancPlugins/MiniPlugin/Resources/OrthancExplorer.js) to add a button which initiates a REST call to the `CallbackScaleSeries()` function via the URL `/scale-series`.
+Here comes the [script](https://github.com/mbarnig/RadioLogic/blob/master/OrthancPlugins/MiniPlugin/Resources/OrthancExplorer.js) to add a button which initiates a REST call to the `CallbackScaleSeries()` function via the URL `/series/<seriesID>/scale`.
 
 ```javascript
 $('#series').live('pagebeforecreate', function() {
