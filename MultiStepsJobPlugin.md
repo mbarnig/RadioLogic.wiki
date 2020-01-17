@@ -171,6 +171,8 @@ The next two figures show the inactive job panel with the successfully completed
 
 ![multiple-steps-job-7](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/multiple-steps-job-7..jpg)
 
+The runtime of the completed job is indicated as 100 seconds. The job was taken ten times a sleep for 10 seconds. That makes a total of 100 seconds. Awesome: 
+ 
 A job terminated with failure is shown in the next figure.
 
 ![multiple-steps-job-8](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/multiple-steps-job-8..jpg)
