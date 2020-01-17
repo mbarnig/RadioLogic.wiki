@@ -55,7 +55,7 @@
 ### Orthanc Plugin Development
 * 10 [NanoPlugin](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin)
 * 11 [MicroPlugin](https://github.com/mbarnig/RadioLogic/wiki/MicroPlugin)
-* 12 MiniPlugin
+* 12 [MiniPlugin](https://github.com/mbarnig/RadioLogic/wiki/MiniPlugin)
 * 13 OneStepJobPlugin
 * 14 MultiStepsJobPlugin
 * 15 YourPlugin
