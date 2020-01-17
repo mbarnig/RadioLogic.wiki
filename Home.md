@@ -57,8 +57,8 @@
 * 11 [MicroPlugin](https://github.com/mbarnig/RadioLogic/wiki/MicroPlugin)
 * 12 [MiniPlugin](https://github.com/mbarnig/RadioLogic/wiki/MiniPlugin)
 * 13 [OneStepJobPlugin](https://github.com/mbarnig/RadioLogic/wiki/OneStepJobPlugin)
-* 14 MultiStepsJobPlugin
-* 15 YourPlugin
+* 14 [MultiStepsJobPlugin](https://github.com/mbarnig/RadioLogic/wiki/MultiStepsJobPlugin)
+* 15 [YourPlugin](https://github.com/mbarnig/RadioLogic/wiki/YourPlugin)
 
 ### Development Tools 
 * [Source Code Editors](https://github.com/mbarnig/RadioLogic/wiki/Source-Code-Editors)
