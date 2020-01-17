@@ -243,7 +243,7 @@ Awesome! 😃😀😄
 
 #### Log Files
 
-Before leaving the present lesson, we should have a look at the log files. Printing messages to the log system or the console doesn't make sense if we ignore them. Let's first view the output in the Javascript console opened for the DICOM Series webpage where we started the Scale process:
+Before leaving the present lesson, we should have a look at the log files. Printing messages to the log system or to the console doesn't make sense if we ignore them. Let's first view the output in the Javascript console opened for the DICOM Series webpage where we started the Scale process:
 
 ![miniplugin-javascript-console](https://github.com/mbarnig/RadioLogic/blob/master/Pictures/mini-plugin-js-console.jpg)
 
