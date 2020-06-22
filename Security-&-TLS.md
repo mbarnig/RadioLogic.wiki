@@ -44,8 +44,6 @@ Select countries which are allowed to access the diskstation (or countries which
 If you arrive here at the end of lesson 8, you have learned how to install and operate a performant and secure RadioLogicArchive, based on the Orthanc ecosystem for medical imaging. In the next lesson you will learn how to [develop some plugins](https://github.com/mbarnig/RadioLogic/wiki/NanoPlugin) for your archive.
 
 ### Cybersecurity
-Cybersecurity
-
 In June 2020, the helpdesk of my Internet provider, [POST Luxembourg](https://www.post.lu/particuliers/internet/securite-web), informed me that [CIRCL](https://www.circl.lu/) (Computer Incident Response Center Luxembourg) reported a potential security risk on my Internet access, because an open port 4242 was detected during their regular threat tests. CIRCL is is a government-driven initiative designed to gather, review, report and respond to computer security threats and incidents in Luxembourg. CIRCL is operated by the economic interest group [SECURITYMADEIN.LU](https://securitymadein.lu/), which is also the host organization for [CASES](https://www.cases.lu/) (Cyberworld Awareness and Security Enhancement Services - Luxembourg) and for [C3](https://www.c-3.lu/) (Cyber Competence Center of Luxembourg). I informed the multidisciplinary CIRCL team that I run an Orthanc server in a diskstation connected to Internet, which uses ports 8042 and 4242 for incoming and outgoing communications. The experts were grateful for the valuable feedback and concluded that no sensitive personal data are at risk.
 
 I appreciate the great work done by the luxembourgish public cybersecurity actors. IT security is of great importance for the medical sector.
